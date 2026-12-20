@@ -1,0 +1,7 @@
+__pycache__/
+/results/
+/.venv/
+/.ruff_cache/
+/.pytest_cache/
+/.mise.local.toml
+/.streamlit/secrets.toml

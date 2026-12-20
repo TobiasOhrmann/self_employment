@@ -1,0 +1,1966 @@
+{
+  "metadata": {
+    "title": "Historical cases for the business opportunity catalogue",
+    "language": "en",
+    "catalogue": "business_opportunities.json",
+    "guide": "business_opportunities.md",
+    "counts": {
+      "cases": 93,
+      "distinct_types": 78,
+      "source_links": 138,
+      "distinct_urls": 137,
+      "region": {
+        "Europe": 20,
+        "Latin America and the Caribbean": 9,
+        "Asia": 22,
+        "Northern America": 25,
+        "Oceania": 5,
+        "Africa": 12
+      },
+      "outcome": {
+        "scale": 17,
+        "uptake": 13,
+        "mixed": 13,
+        "sales": 25,
+        "profit": 17,
+        "setback": 8
+      },
+      "period": {
+        "before 1900": 22,
+        "1900–1979": 17,
+        "1980–1999": 17,
+        "2000 onwards": 37
+      },
+      "source_kind": {
+        "academic": 36,
+        "participant": 52,
+        "public": 29,
+        "independent": 21
+      }
+    },
+    "selection": "Purposive historical comparisons. Searches across regions and periods included ordinary work, established firms, cooperatives, technical and cultural changes, public programs, failures and field studies. English-language sources, durable organizations, surviving archives and firms with public accounts are easier to find. The sample is neither random nor independent. The additional comparisons target early entry, failed preparation and field experiments on ordinary firms. They help distinguish effects on customers from attainable supplier revenue.",
+    "interpretation": "Each case supplies one possible reading of an episode. Only the observation is a summary of sourced facts. The path, hypothesis and rival are analytical judgments. Check original units, period, comparators and beneficiaries before transferring a claim. A legal or financial outcome can coexist with exploitation or environmental damage. Project exclusions still apply.",
+    "fields": {
+      "year": "Year anchoring this episode, which can differ from formation, launch or the later outcome date.",
+      "region": "One geographic grouping for the focal operation, including the origin of a cross-border episode. Northern America covers the United States and Canada here.",
+      "outcome": "One headline measure for navigation. Read the observation for whose result it was, over what period and at what level.",
+      "path": "One main mechanism for the stated hypothesis, including the mechanism that failed in a setback. Additional explanations can be tested independently.",
+      "sources": "One or more links supporting the observation. Kinds describe the author or publisher. A source may quote a participant or rely on another source in the list."
+    },
+    "outcomes": {
+      "profit": "Profit, surplus distributed to members or measured change in earnings for a named party. Figures can be estimates and can cover a whole company or just a single transaction.",
+      "sales": "Reported purchases, sales volume, fees or revenue. Costs can exceed receipts.",
+      "uptake": "Observed use, enrolment, adoption, occupancy, contracting or completed transfer. Users may have paid nothing.",
+      "scale": "Production, reach, process performance or another indirect measure. Sales and earnings remain open.",
+      "mixed": "Conflicting outcomes, a reversal or an important recorded trade-off.",
+      "setback": "A material failure, loss, suspension or withdrawal. The mechanism may still work in another setting."
+    },
+    "source_kinds": {
+      "academic": "Scholarly paper, research institution or research synthesis.",
+      "independent": "External reporting, specialist institution or collection.",
+      "public": "Government, public institution or intergovernmental publication.",
+      "participant": "Operator, representative, company filing, testimony or commissioned account, including when published by a regulator."
+    }
+  },
+  "cases": [
+    {
+      "name": "Aldine pocket classics",
+      "year": 1501,
+      "market": "Venice, Italy",
+      "region": "Europe",
+      "outcome": "scale",
+      "path": "Capability and performance / Breaking trade-offs / Simultaneous properties / Mobility no longer sacrifices function",
+      "observation": "Aldus Manutius began issuing pocket editions of classical texts in 1501. Print runs reached 3,000 copies even though these were expensive books.",
+      "hypothesis": "Affluent readers could carry a personal library one volume at a time.",
+      "rival": "Editions could also attract buyers through editorial quality or prestige. Print runs alone leave sales unknown.",
+      "sources": [
+        {
+          "title": "Schreiter and Lorenzoni, Aldus Manutius and the printing industry in Renaissance Italy",
+          "url": "https://kclpure.kcl.ac.uk/portal/files/299814312/BH_Schreiter_Lorenzoni_Ecosystem_Emergence_Aldus_Manutius.pdf",
+          "kind": "academic"
+        }
+      ]
+    },
+    {
+      "name": "Oaxacan cochineal dye",
+      "year": 1526,
+      "market": "Mexico and Spain",
+      "region": "Latin America and the Caribbean",
+      "outcome": "scale",
+      "path": "Capability and performance / Better output / Performance per unit / More useful effect fits in the same quantity",
+      "observation": "A Tlaxcala–Oaxaca shipment of cochineal reached Spain in 1526. Oaxaca’s registry recorded over 1.55 million pounds of the dye in 1774.",
+      "hypothesis": "A more concentrated source of scarlet could displace Mediterranean kermes for European textile dyers.",
+      "rival": "Colonial trade power shaped access, and output cannot reveal what Indigenous producers retained.",
+      "sources": [
+        {
+          "title": "Hamnett, Oaxaca, environment and trade, Cambridge University Press",
+          "url": "https://www.cambridge.org/core/books/abs/politics-and-trade-in-mexico-17501821/oaxacaenvironment-and-trade/5F23B717B63C715F174FB250111351DA",
+          "kind": "academic"
+        },
+        {
+          "title": "Gatto, From Cochineal to Coffee, table 1.2",
+          "url": "https://knowledge.uchicago.edu/record/2643/files/Gatto_uchicago_0330D_15436.pdf#page=40",
+          "kind": "academic"
+        }
+      ]
+    },
+    {
+      "name": "New Julfa silk merchants",
+      "year": 1629,
+      "market": "Safavid Iran",
+      "region": "Asia",
+      "outcome": "scale",
+      "path": "Rules and entitlements / Market access / Permission to compete / An exclusive position opens to outsiders",
+      "observation": "After the crown's silk monopoly weakened in 1629, Armenian merchants in New Julfa bought silk more cheaply from producers and increased exports to Europe. The community had endured forced resettlement earlier in the century.",
+      "hypothesis": "A change in trading rights let merchants with existing overseas contacts bypass a costly purchasing restriction.",
+      "rival": "Established family capital and prior royal privileges may explain who gained, and export growth says little about producers' welfare.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Iranica, Julfa in the Safavid period",
+          "url": "https://www.iranicaonline.org/articles/julfa-i-safavid-period/",
+          "kind": "academic"
+        }
+      ]
+    },
+    {
+      "name": "Mitsui Echigoya's fabric shop",
+      "year": 1736,
+      "market": "Edo, Japan",
+      "region": "Asia",
+      "outcome": "scale",
+      "path": "Payment and incentives / Commitment and affordability / Payment timing / Changing when payment occurs reduces collection costs",
+      "observation": "Echigoya promoted cash purchases at fixed prices while credit sales were common. Its Edo shop expanded from 12 sales areas in 1736 to 29 in 1766, although the shop also sold on credit.",
+      "hypothesis": "Immediate payment could reduce the risk and cost of collecting customers' debts.",
+      "rival": "An expanding city could support more sales areas regardless of payment terms, and the share of storefront sales fell in the 1790s.",
+      "sources": [
+        {
+          "title": "Mitsui Bunko, Storefront sales and large kimono shops",
+          "url": "https://mitsui-bunko.or.jp/archives/eng_story13/",
+          "kind": "participant"
+        }
+      ]
+    },
+    {
+      "name": "Lloyd’s Register of Shipping",
+      "year": 1764,
+      "market": "London, Britain",
+      "region": "Europe",
+      "outcome": "uptake",
+      "path": "Trust and accountability / Hidden attributes / Hidden quality / Buyers cannot assess condition before commitment",
+      "observation": "The 1764 register listed over 3,000 ships and subscribers could get updates stamped into their copies. Subscribers to the underwriters’ register rose from 144 in 1778 to 268 in 1799.",
+      "hypothesis": "Merchants could share the expense of checking vessels before committing cargo or underwriting voyages.",
+      "rival": "Many subscribers handled both shipping and insurance, so the lists cannot identify which decision justified payment.",
+      "sources": [
+        {
+          "title": "Solar and Kane, The first rating agency, Lloyd’s Register’s first century",
+          "url": "https://doi.org/10.1080/00076791.2025.2513646",
+          "kind": "academic"
+        }
+      ]
+    },
+    {
+      "name": "Tudor’s ice trade",
+      "year": 1810,
+      "market": "United States and Caribbean",
+      "region": "Northern America",
+      "outcome": "mixed",
+      "path": "Matching and trade / Separation across markets / Spatial gaps / Conditions differ enough to justify moving supply",
+      "observation": "Early shipments lost money, including a delivery to Martinique where storage was missing. A shipment in 1810 turned a profit, but Frederic Tudor remained in debt until 1849.",
+      "hypothesis": "Winter ice could command enough in warmer ports to pay for transport and melting losses.",
+      "rival": "Storage, packing, trading restrictions and credit determined whether any particular route could work.",
+      "sources": [
+        {
+          "title": "City of Boston, Stories Behind the Stones, Tudor family, p. 16",
+          "url": "https://www.boston.gov/sites/default/files/embed/h/historic-burying-ground-march.pdf#page=16",
+          "kind": "public"
+        },
+        {
+          "title": "History Cambridge, Commercial Ice",
+          "url": "https://historycambridge.org/innovation/Ice.html",
+          "kind": "independent"
+        }
+      ]
+    },
+    {
+      "name": "Veuve Clicquot’s Russian shipment",
+      "year": 1814,
+      "market": "France and Russia",
+      "region": "Europe",
+      "outcome": "sales",
+      "path": "Early positioning / Preparing for a threshold / Limited windows / Demand will peak before a late entrant is ready",
+      "observation": "In 1814 Barbe-Nicole Clicquot sent roughly 10,000 bottles toward the Russian market without a shipping licence. A historical account reports that the consignment sold at 5.5 francs a bottle.",
+      "hypothesis": "If rivals would quickly fill the gap after trade resumed, sending stock ahead of the reopening could capture a brief window of demand.",
+      "rival": "Local tastes and court influence may explain demand. The reported smuggling makes this an excluded historical example.",
+      "sources": [
+        {
+          "title": "Wine and France, A Brief History",
+          "url": "https://doi.org/10.1017/S1062798722000370",
+          "kind": "academic"
+        },
+        {
+          "title": "Smithsonian, The Widow Who Created the Champagne Industry",
+          "url": "https://www.smithsonianmag.com/arts-culture/the-widow-who-created-the-champagne-industry-180947570/",
+          "kind": "independent"
+        }
+      ]
+    },
+    {
+      "name": "Hokusai's Mount Fuji series",
+      "year": 1831,
+      "market": "Japan",
+      "region": "Asia",
+      "outcome": "sales",
+      "path": "Culture, identity and experience / Participation and feeling / Agency and enjoyment / Progress becomes rewarding in itself",
+      "observation": "The publisher advertised Hokusai's series featuring Prussian blue for New Year 1831. Sales led to a reprint of the original 36 designs and ten additional views in 1833.",
+      "hypothesis": "Successive views of a sacred landmark gave an audience attached to the same cultural symbol a reason to collect several prints.",
+      "rival": "Distinctive blue printing and the artist's reputation may also explain demand, and extra designs reveal no exact sales volume.",
+      "sources": [
+        {
+          "title": "Château des ducs de Bretagne, Hokusai exhibition, p. 10",
+          "url": "https://www.chateaunantes.fr/wp-content/uploads/2025/04/EXE-DP-A4-HOKUSAI_GB_250409-TBD.pdf#page=10",
+          "kind": "independent"
+        },
+        {
+          "title": "University of Michigan Museum of Art, The Great Wave off Kanagawa",
+          "url": "https://umma.umich.edu/objects/36-views-of-mt-fuji-the-great-wave-off-kanagawa-1948-1-149/",
+          "kind": "academic"
+        },
+        {
+          "title": "Metropolitan Museum of Art, The Great Wave, Anatomy of an Icon",
+          "url": "https://www.metmuseum.org/essays/hokusai-great-wave",
+          "kind": "independent"
+        }
+      ]
+    },
+    {
+      "name": "Gore Mutual fire insurance",
+      "year": 1839,
+      "market": "Ontario, Canada",
+      "region": "Northern America",
+      "outcome": "uptake",
+      "path": "Funding and risk transfer / Loss concentration / Pooling exposures / Occasional large losses overwhelm individuals",
+      "observation": "The mutual insurer began in 1839. Its commissioned history records 4,589 policies in force in 1880 and 13,170 in 1899.",
+      "hypothesis": "Pooling fire losses could protect households against costs they could not individually absorb.",
+      "rival": "Expanding the agency network and excluding less desirable risks also changed the portfolio.",
+      "sources": [
+        {
+          "title": "Gore Mutual, Our story",
+          "url": "https://www.goremutual.ca/ourstory/",
+          "kind": "participant"
+        },
+        {
+          "title": "Gore Mutual Insurance Company, Stability, Trust and Innovation",
+          "url": "https://www.historicalbranding.com/wp-content/uploads/2015/05/Gore-Mutual-Insurance-Company.pdf",
+          "kind": "participant"
+        }
+      ]
+    },
+    {
+      "name": "Thonet No. 14 chair",
+      "year": 1859,
+      "market": "Austria and export markets",
+      "region": "Europe",
+      "outcome": "sales",
+      "path": "Cost and productivity / Movement and storage / Movement costs / Greater density lowers the cost per movement",
+      "observation": "Thonet shipped standard parts in boxes for assembly by dealers. Introduced around 1859, the No. 14 chair sold over 50 million units by 1930.",
+      "hypothesis": "Deferring assembly until arrival made shipping bulky furniture economically viable over longer distances.",
+      "rival": "Bentwood production, low prices and a global retail network could also account for volume.",
+      "sources": [
+        {
+          "title": "Victoria and Albert Museum, Thonet and the invention of bentwood furniture",
+          "url": "https://www.vam.ac.uk/articles/thonet-and-the-invention-of-bentwood-furniture",
+          "kind": "public"
+        },
+        {
+          "title": "Vitra Design Museum, Chair No. 14",
+          "url": "https://collection.design-museum.de/en/collection/item/40829/",
+          "kind": "independent"
+        }
+      ]
+    },
+    {
+      "name": "Bank of Twente export credit",
+      "year": 1861,
+      "market": "Netherlands",
+      "region": "Europe",
+      "outcome": "profit",
+      "path": "Funding and risk transfer / Gaps in funding / Working capital / Payment arrives too late to sustain operations",
+      "observation": "The bank opened in 1861 and advanced funds to regional textile firms trading with the Dutch East Indies. Annual reports through 1909 show its net profits pulling ahead of its two main domestic rivals.",
+      "hypothesis": "When a trading monopoly loosened, knowledge of local exporters helped the bank extend credit that distant banks struggled to assess.",
+      "rival": "Later profits cover the whole bank and depended in part on colonial trade. The comparison omits costs borne by colonized people.",
+      "sources": [
+        {
+          "title": "Exploring the Limits of the Limited Partnership, The Case of the Bank of Twente",
+          "url": "https://doi.org/10.1017/eso.2021.20",
+          "kind": "academic"
+        }
+      ]
+    },
+    {
+      "name": "Swiss Re fire reinsurance",
+      "year": 1861,
+      "market": "Switzerland",
+      "region": "Europe",
+      "outcome": "uptake",
+      "path": "Funding and risk transfer / Loss concentration / Pooling exposures / Shared exposure defeats local diversification",
+      "observation": "Swiss Re reports that the 1861 Glarus fire left some insurers with claims five times their reserves. In May 1864 it signed its first fire reinsurance treaty with Helvetia Fire.",
+      "hypothesis": "Local insurers needed a counterparty able to spread losses from a single disaster across a broader pool.",
+      "rival": "A founding proposal emphasized keeping premiums in Switzerland. The fire alone cannot explain why a domestic provider emerged.",
+      "sources": [
+        {
+          "title": "Swiss Re, A History of Insurance",
+          "url": "https://www.swissre.com/dam/jcr%3A33dbf3af-5be9-468d-a624-ed86ceda7ef8/150_history_of_insurance.pdf#page=30",
+          "kind": "participant"
+        },
+        {
+          "title": "Swiss Re, Established 1863",
+          "url": "https://www.swissre.com/about-us/history/established-1863.html",
+          "kind": "participant"
+        }
+      ]
+    },
+    {
+      "name": "Harrison's frozen cargo on the Norfolk",
+      "year": 1873,
+      "market": "Australia to Britain",
+      "region": "Oceania",
+      "outcome": "setback",
+      "path": "Capability and performance / New functions / Extended reach / Useful performance lasts beyond a previous time limit",
+      "observation": "Shore trials kept meat cold for longer than the expected journey. On the Norfolk's 1873 voyage the ice ran out faster than planned and the crew discarded the meat.",
+      "hypothesis": "Preserving meat on long voyages could connect Australian producers with distant buyers.",
+      "rival": "A successful stationary trial failed to capture operating conditions at sea, leaving willingness to pay untested.",
+      "sources": [
+        {
+          "title": "Australian Academy of Technological Sciences and Engineering, Technology in Australia 1788–1988, p. 89",
+          "url": "https://www.austehc.unimelb.edu.au/tia/089.html",
+          "kind": "academic"
+        }
+      ]
+    },
+    {
+      "name": "The Dunedin's refrigerated cargo",
+      "year": 1882,
+      "market": "New Zealand to Britain",
+      "region": "Oceania",
+      "outcome": "profit",
+      "path": "Capability and performance / New functions / Extended reach / Useful performance lasts beyond a previous time limit",
+      "observation": "The Dunedin used onboard mechanical refrigeration in 1882. The World Bank reports £4,700 in profit on the voyage, and New Zealand's Ministry for Culture and Heritage records nine further successful voyages.",
+      "hypothesis": "Cooling throughout the voyage let exporters sell a perishable product in a distant market where meat was scarce.",
+      "rival": "The first journey nearly failed when air stopped circulating, and wider expansion required insurance and marketing.",
+      "sources": [
+        {
+          "title": "World Bank, The New Zealand Food Safety System in Case Studies",
+          "url": "https://documents1.worldbank.org/curated/en/099415408082231428/pdf/IDU04d9aee150596b04d4e0bb2407444cfd70530.pdf#page=19",
+          "kind": "public"
+        },
+        {
+          "title": "NZHistory, First frozen meat shipment leaves New Zealand",
+          "url": "https://nzhistory.govt.nz/first-shipment-of-frozen-meat-leaves-nz",
+          "kind": "public"
+        }
+      ]
+    },
+    {
+      "name": "Farmer-owned creameries",
+      "year": 1882,
+      "market": "Denmark",
+      "region": "Europe",
+      "outcome": "uptake",
+      "path": "Coordination and compatibility / Collective action / Governance / A shared dependency lacks effective oversight",
+      "observation": "Cooperative creameries emerged in 1882. By 1903, farmers supplying cooperatives owned about 80% of Denmark’s dairy cows.",
+      "hypothesis": "Farmer ownership reduced the risk of relying on a single local processor for perishable milk.",
+      "rival": "Shared processing equipment could deliver economies of scale even under private ownership. Compare similar privately owned dairies.",
+      "sources": [
+        {
+          "title": "Henriksen, Avoiding lock-in, Cooperative creameries in Denmark, 1882–1903",
+          "url": "https://doi.org/10.1017/S1361491699000039",
+          "kind": "academic"
+        }
+      ]
+    },
+    {
+      "name": "Durand-Ruel’s Monet exhibitions",
+      "year": 1883,
+      "market": "Paris, France",
+      "region": "Europe",
+      "outcome": "mixed",
+      "path": "Culture, identity and experience / Taste and expression / Emerging tastes / Acceptance spreads beyond early enthusiasts",
+      "observation": "Critics praised Monet’s 1883 solo exhibition, yet none of its nearly 60 paintings sold. By the end of Durand-Ruel’s 1892 exhibition all 15 paintings from Monet’s Poplars series had sold.",
+      "hypothesis": "A dealer with access to works in an initially divisive style could find buyers as the style gained acceptance.",
+      "rival": "Monet’s reputation, the specific works and the buyer pool all changed. The dealer’s carrying costs remain unknown.",
+      "sources": [
+        {
+          "title": "Philadelphia Museum of Art, Discovering the Impressionists, Paul Durand-Ruel and the New Painting",
+          "url": "https://pmalibrary.org/exhibitionlabels/wp-content/uploads/2018/09/Durand-RuelFINALmaterialsrev7-9-15_000013753.pdf",
+          "kind": "independent"
+        }
+      ]
+    },
+    {
+      "name": "Cape fruit exports",
+      "year": 1888,
+      "market": "South Africa and Britain",
+      "region": "Africa",
+      "outcome": "mixed",
+      "path": "Capability and performance / New functions / Extended reach / Useful performance lasts beyond a previous time limit",
+      "observation": "Poor storage spoiled a Cape export attempt in 1888. A 14-tray peach shipment succeeded in 1892, and exporters sent 15,000 cases of assorted fruit in 1893.",
+      "hypothesis": "Keeping fruit in saleable condition all the way to port could open a distant market to Cape growers.",
+      "rival": "The trials used different fruit, so the change in results cannot isolate the effect of refrigeration.",
+      "sources": [
+        {
+          "title": "Agricultural Research Council, Economic returns to plum research in South Africa, section 2.4",
+          "url": "https://www.arc.agric.za/Economic%20Impact%20Assessment%20Studies/Estimating%20the%20Economic%20Rate%20of%20Return%20to%20Plum%20Research%20Investments%20in%20South%20Africa.pdf#page=18",
+          "kind": "public"
+        }
+      ]
+    },
+    {
+      "name": "Pittsburgh Reduction Company",
+      "year": 1888,
+      "market": "United States",
+      "region": "Northern America",
+      "outcome": "scale",
+      "path": "Cost and productivity / Input requirements / Conversion efficiency / The same result takes fewer resources",
+      "observation": "Commercial aluminium production began in 1888. Ingot prices fell from US$4.86 per pound that year to US$0.78 in 1893 as the process improved.",
+      "hypothesis": "Electrolytic production could bring a formerly costly metal within reach of ordinary manufacturers.",
+      "rival": "Prices are an indirect measure of production costs. Energy supply, promotion of new uses and the environmental costs of power and mining matter.",
+      "sources": [
+        {
+          "title": "American Chemical Society, Hall Process and Commercialization of Aluminum",
+          "url": "https://www.acs.org/education/whatischemistry/landmarks/aluminumprocess.html",
+          "kind": "independent"
+        }
+      ]
+    },
+    {
+      "name": "McKay's Sunshine harvester",
+      "year": 1893,
+      "market": "Victoria, Australia",
+      "region": "Oceania",
+      "outcome": "scale",
+      "path": "Cost and productivity / Work organization / Repetitive work / Separate steps can be combined",
+      "observation": "McKay built an improved harvesting machine in 1893 and tested it across two harvests. Production rose from 12 machines in 1895 to 500 in 1901.",
+      "hypothesis": "Combining several harvest operations could cut labour costs and save time during the brief harvest season.",
+      "rival": "Field demonstrations, dealer coverage, credit and repairs may have mattered as much as the design, and a competitor had patented a similar machine earlier.",
+      "sources": [
+        {
+          "title": "Australian Dictionary of Biography, Hugh Victor McKay",
+          "url": "https://adb.anu.edu.au/biography/mckay-hugh-victor-699",
+          "kind": "academic"
+        }
+      ]
+    },
+    {
+      "name": "Sears mail order",
+      "year": 1895,
+      "market": "United States",
+      "region": "Northern America",
+      "outcome": "sales",
+      "path": "Access and convenience / Spatial reach / Distance to users / Distance excludes willing users",
+      "observation": "Sears concentrated on rural mail orders in the 1890s. The firm reached US$40 million in sales in 1910 after experiencing financial trouble in 1908.",
+      "hypothesis": "A catalogue could extend the selection available to rural households without a trip to a city.",
+      "rival": "Advertising and prices could also explain orders, while costly promotions undermined the finances.",
+      "sources": [
+        {
+          "title": "Historic American Buildings Survey, Sears, Roebuck and Company Mail Order Plant",
+          "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/mo/mo1800/mo1806/data/mo1806data.pdf#page=36",
+          "kind": "public"
+        }
+      ]
+    },
+    {
+      "name": "Industrial synthetic indigo",
+      "year": 1897,
+      "market": "Germany and export markets",
+      "region": "Europe",
+      "outcome": "sales",
+      "path": "Capability and performance / Better output / Precision and consistency / Results become repeatable enough for a new use",
+      "observation": "BASF launched synthetic indigo in 1897. In 1913 BASF and Hoechst together exported 10,000 tonnes worth 53.3 million marks, while Indian cultivation of natural indigo contracted.",
+      "hypothesis": "A reproducible chemical process gave textile dyers a more consistent input than variable plant extracts.",
+      "rival": "BASF already had customers for refined natural dye. Sales leave producer displacement and environmental costs unmeasured.",
+      "sources": [
+        {
+          "title": "Schmidt, Indigo, 100 years of industrial synthesis",
+          "url": "https://asso-acit.fr/wp-content/uploads/2018/12/BASF-100-ans-de-synth%C3%A8se-industrielle-INDIGO.pdf",
+          "kind": "participant"
+        },
+        {
+          "title": "Financial History Review, Secret reserves and internal financing in the German chemical industry",
+          "url": "https://doi.org/10.1017/S0968565022000245",
+          "kind": "academic"
+        }
+      ]
+    },
+    {
+      "name": "El Reloj consumer cooperative",
+      "year": 1900,
+      "market": "Barcelona, Spain",
+      "region": "Europe",
+      "outcome": "profit",
+      "path": "Payment and incentives / Aligning rewards / Results and participation / Contributors lack a share in the gains",
+      "observation": "El Reloj paid an average member dividend of 105.4 pesetas in 1900. In 1912 nearly half of Barcelona’s 81 consumer cooperatives distributed at least 80% of profits as dividends.",
+      "hypothesis": "Returning trading surpluses to households in proportion to purchases rewarded regular shopping at the same store.",
+      "rival": "People able to buy most groceries from the cooperative may have been better off to begin with. Dividends measure member returns only.",
+      "sources": [
+        {
+          "title": "Social Economy and Living Standards, Consumer Cooperatives in Barcelona, 1891–1935",
+          "url": "https://doi.org/10.1017/S0020859021000481",
+          "kind": "academic"
+        }
+      ]
+    },
+    {
+      "name": "Cocoa along new rail lines",
+      "year": 1901,
+      "market": "Gold Coast (Ghana)",
+      "region": "Africa",
+      "outcome": "scale",
+      "path": "Cost and productivity / Movement and storage / Movement costs / A different location or route lowers the cost of movement",
+      "observation": "Cocoa output rose from very little in 1901 to about 250,000 tons in 1931. Researchers found stronger production near early railway lines than along routes planned but still unbuilt.",
+      "hypothesis": "Cheaper transport to port could bring inland farms within the profitable export area.",
+      "rival": "Route placement and suitable land matter even with the comparison, and aggregate output obscures how colonial trade distributed gains.",
+      "sources": [
+        {
+          "title": "Jedwab and Moradi, Revolutionizing Transport in Ghana",
+          "url": "https://files.ehs.org.uk/wp-content/uploads/2020/11/29060828/MoradiFullPaper.pdf#page=1",
+          "kind": "academic"
+        },
+        {
+          "title": "Historical Association, The railroad age in Ghana, 1901–1931",
+          "url": "https://www.history.org.uk/files/download/30367/1759239006/6._The_Railroad_Age_in_Ghana.pdf#page=2",
+          "kind": "independent"
+        }
+      ]
+    },
+    {
+      "name": "Madam C. J. Walker’s hair care",
+      "year": 1905,
+      "market": "United States",
+      "region": "Northern America",
+      "outcome": "scale",
+      "path": "Underserved users and settings / Human variation / Physical fit / Individual physical variation calls for a different approach",
+      "observation": "Walker began door-to-door sales in 1905. The National Park Service describes a workforce of about 3,000 making and selling hair care and beauty products for Black women.",
+      "hypothesis": "Products designed around the customers’ own hair care routines could win business from poorly fitting alternatives.",
+      "rival": "Trusted sales agents and training could account for adoption. Other Black entrepreneurs already served this market.",
+      "sources": [
+        {
+          "title": "National Park Service, Two American Entrepreneurs, Walker and Penney",
+          "url": "https://home.nps.gov/articles/two-american-entrepreneurs-madam-c-j-walker-and-j-c-penney-teaching-with-historic-places.htm",
+          "kind": "public"
+        },
+        {
+          "title": "National Park Service, Madam C. J. Walker, entrepreneur and activist",
+          "url": "https://www.nps.gov/articles/000/-h-our-history-lesson-madam-c-j-walker-african-american-millionaire-philanthropist-activist.htm",
+          "kind": "public"
+        }
+      ]
+    },
+    {
+      "name": "Ford’s moving assembly line",
+      "year": 1913,
+      "market": "Michigan, United States",
+      "region": "Northern America",
+      "outcome": "scale",
+      "path": "Cost and productivity / Work organization / Organization of work / Changes in task allocation reduce wasted effort",
+      "observation": "The Henry Ford museum reports that assembly time fell from about 12½ hours to 93 minutes by early 1914 after the introduction of the moving line.",
+      "hypothesis": "Bringing parts and work to each station could reduce the labor needed for a finished car.",
+      "rival": "Task subdivision and interchangeable parts changed too. Time savings alone do not measure profitability or conditions for workers.",
+      "sources": [
+        {
+          "title": "The Henry Ford, Assembly Line research guide",
+          "url": "https://askus.thehenryford.org/K12/faq/433848",
+          "kind": "independent"
+        }
+      ]
+    },
+    {
+      "name": "Baťa’s shoe price cut",
+      "year": 1922,
+      "market": "Zlín, Czechoslovakia",
+      "region": "Europe",
+      "outcome": "uptake",
+      "path": "Payment and incentives / Commitment and affordability / Minimum commitment / A price threshold excludes willing buyers",
+      "observation": "After postwar demand fell, Baťa halved footwear prices in September 1922. Zlín’s municipal history credits the move with attracting thousands of customers.",
+      "hypothesis": "A steep price cut could unlock deferred purchases by households for whom ordinary footwear had become unaffordable.",
+      "rival": "A short clearance surge could explain customer numbers. Repeat sales and margins at the new price would be decisive.",
+      "sources": [
+        {
+          "title": "City of Zlín, The centre of the Baťa shoemaking empire",
+          "url": "https://www.zlin.eu/en/the-centre-of-the-bata-shoemaking-empire",
+          "kind": "public"
+        }
+      ]
+    },
+    {
+      "name": "María Elena nitrate works",
+      "year": 1926,
+      "market": "Chile",
+      "region": "Latin America and the Caribbean",
+      "outcome": "mixed",
+      "path": "Cost and productivity / Input requirements / Conversion efficiency / The same result takes fewer resources",
+      "observation": "The new extraction process helped raise plant capacity from 260,000 tons in 1926 to 500,000 in 1927. Falling operating profits constrained further expansion, and nitrate sales slumped in 1930.",
+      "hypothesis": "Lower labour costs per ton could keep mineral nitrate competitive against synthetic alternatives.",
+      "rival": "Price declines and weak agricultural demand could erase savings, while labour displacement imposed a separate cost.",
+      "sources": [
+        {
+          "title": "Business History Conference, The Guggenheims and the Coming of the Great Depression in Chile",
+          "url": "https://thebhc.org/sites/default/files/beh/BEHprint/v024n1/p0176-p0185.pdf#page=3",
+          "kind": "academic"
+        }
+      ]
+    },
+    {
+      "name": "Conaprole dairy cooperative",
+      "year": 1935,
+      "market": "Uruguay",
+      "region": "Latin America and the Caribbean",
+      "outcome": "scale",
+      "path": "Coordination and compatibility / Collective action / Collective strength / Separate efforts cannot deliver a common standard or scale",
+      "observation": "A 1935 law created Conaprole to receive and process members’ milk. In 1937 the cooperative produced 146,000 litres per day for drinking, in addition to milk for industrial use.",
+      "hypothesis": "Shared pasteurisation plants could give dispersed dairies a route into Montevideo’s regulated milk market.",
+      "rival": "Public financing and administered prices limit what these volumes say about a cooperative operating on ordinary commercial terms.",
+      "sources": [
+        {
+          "title": "Conaprole, History of the cooperative",
+          "url": "https://www.conaprole.uy/historia/",
+          "kind": "participant"
+        },
+        {
+          "title": "Bertino and Tajam, Uruguay’s dairy industry, 1911–1943",
+          "url": "https://iecon.fcea.udelar.edu.uy/images/publicaciones/87/dt-04-00.pdf#page=28",
+          "kind": "academic"
+        }
+      ]
+    },
+    {
+      "name": "Penguin sixpenny paperbacks",
+      "year": 1935,
+      "market": "Britain",
+      "region": "Europe",
+      "outcome": "sales",
+      "path": "Access and convenience / Channels of participation / Available routes / Activity moves to a different point of access",
+      "observation": "Penguin launched ten paperback titles in 1935 and sold them through variety stores, newsagents and bookshops for sixpence each. The company reported three million copies sold within a year.",
+      "hypothesis": "Selling books where people already ran errands could reach readers who rarely entered a bookshop.",
+      "rival": "The low price, familiar authors and distinctive covers may have mattered more than the retail channel.",
+      "sources": [
+        {
+          "title": "Hornsey, The Penguins Are Coming, Brand Mascots and Utopian Mass Consumption in Interwar Britain",
+          "url": "https://doi.org/10.1017/jbr.2018.116",
+          "kind": "academic"
+        }
+      ]
+    },
+    {
+      "name": "Kaira dairy union (Amul)",
+      "year": 1946,
+      "market": "Gujarat, India",
+      "region": "Asia",
+      "outcome": "scale",
+      "path": "Coordination and compatibility / Collective action / Collective strength / Acting alone weakens participants’ bargaining position",
+      "observation": "Farmers organized in 1946 after contractors set their milk prices. By 1955 the union linked 107 village cooperatives with 27,000 producers supplying roughly 39,000 litres daily.",
+      "hypothesis": "Pooling supply and processing let small producers negotiate collectively for access to an urban market.",
+      "rival": "Public procurement helped establish demand, and throughput alone cannot establish the gain per farmer.",
+      "sources": [
+        {
+          "title": "National Dairy Development Board, Cooperative Dairying Movement",
+          "url": "https://www.nddb.coop/hi/node/1349",
+          "kind": "public"
+        },
+        {
+          "title": "FAO, Agro-industries characterization and appraisal of dairy in India, section 2.1",
+          "url": "https://www.fao.org/4/ap299e/ap299e.pdf#page=16",
+          "kind": "public"
+        }
+      ]
+    },
+    {
+      "name": "Pan-Atlantic container service",
+      "year": 1956,
+      "market": "Newark to Houston, United States",
+      "region": "Northern America",
+      "outcome": "scale",
+      "path": "Bottlenecks and scarce capacity / Capacity limits / Flow constraints / Transfers tie up the limiting resource",
+      "observation": "In 1956 Pan-Atlantic tested a route with 62 containers. A historical study documents shorter port handling and orders for more ships and containers before the trial ended.",
+      "hypothesis": "Reducing the time vessels spent at the dock could release capacity for more revenue-earning voyages.",
+      "rival": "Cargo handling costs fell too. A faster turnaround generates additional revenue only if shippers fill the released capacity.",
+      "sources": [
+        {
+          "title": "Carliss Baldwin, Design Rules, Volume 2, section 7.7 on container shipping",
+          "url": "https://www.hbs.edu/ris/download.aspx?name=21-040.pdf#page=15",
+          "kind": "academic"
+        }
+      ]
+    },
+    {
+      "name": "Lijjat Papad",
+      "year": 1959,
+      "market": "India",
+      "region": "Asia",
+      "outcome": "sales",
+      "path": "Coordination and compatibility / Collective action / Collective strength / Separate efforts cannot deliver a common standard or scale",
+      "observation": "Seven women began with four packets of papad in Mumbai in 1959. With home production and central quality checks, their cooperative reached annual turnover of about ₹6.5 billion by 2013, according to WIPO.",
+      "hypothesis": "Central quality checks could allow many home producers to supply a consistent product to retailers.",
+      "rival": "Preferential financing followed registration, and turnover reveals little about members' earnings per hour.",
+      "sources": [
+        {
+          "title": "WIPO, Pappadums and the Path to Empowerment",
+          "url": "https://www.wipo.int/en/web/ip-advantage/w/stories/pappadums-and-the-path-to-empowerment",
+          "kind": "public"
+        }
+      ]
+    },
+    {
+      "name": "Mattel’s Barbie launch",
+      "year": 1959,
+      "market": "United States",
+      "region": "Northern America",
+      "outcome": "sales",
+      "path": "Culture, identity and experience / Social meaning / Status and aspiration / Choices express an imagined future self",
+      "observation": "Smithsonian reports 300,000 dolls sold in the first year following the 1959 introduction.",
+      "hypothesis": "An adult figure could let children imagine future roles in a way that caring for baby dolls did not.",
+      "rival": "Competing origin stories, fashion marketing and narrow beauty ideals complicate any claim about what children valued or how they benefited.",
+      "sources": [
+        {
+          "title": "Smithsonian Magazine, A Cultural History of Barbie",
+          "url": "https://www.smithsonianmag.com/arts-culture/cultural-history-barbie-180982115/",
+          "kind": "independent"
+        }
+      ]
+    },
+    {
+      "name": "Millie Small’s My Boy Lollipop",
+      "year": 1964,
+      "market": "Jamaica and Britain",
+      "region": "Latin America and the Caribbean",
+      "outcome": "sales",
+      "path": "Culture, identity and experience / Taste and expression / Taste cycles / Reinterpretation reaches a different audience",
+      "observation": "Jamaican singer Millie Small recorded a new version of a 1956 song in London. Her 1964 release sold over 600,000 copies in Britain, according to the National Portrait Gallery.",
+      "hypothesis": "Pairing a familiar pop song with a Jamaican dance rhythm could attract listeners unfamiliar with the style.",
+      "rival": "A hit could also reflect the singer or producer’s reach, and record sales leave artist earnings uncertain.",
+      "sources": [
+        {
+          "title": "National Portrait Gallery, Millie Small",
+          "url": "https://www.npg.org.uk/whatson/exhibitions/2007/devotional/millie-small",
+          "kind": "public"
+        }
+      ]
+    },
+    {
+      "name": "Papunya Tula Artists",
+      "year": 1972,
+      "market": "Western Desert, Australia",
+      "region": "Oceania",
+      "outcome": "profit",
+      "path": "Matching and trade / Counterparty search / Fragmented supply / Small providers lack direct access to buyers",
+      "observation": "Aboriginal artists incorporated their company in 1972. A 2007 study reported support for around 180 artists, reinvestment of profits and distributions to about 33 artist shareholders.",
+      "hypothesis": "By arranging gallery sales and transport, an artist-owned firm could connect remote communities directly with collectors.",
+      "rival": "Collector interest in this particular movement may have driven sales, and many participating artists were outside the shareholder group.",
+      "sources": [
+        {
+          "title": "Australian Institute of Aboriginal and Torres Strait Island Studies, Maps to Success, Papunya Tula Artists",
+          "url": "https://aiatsis.gov.au/sites/default/files/research_pub/maps_p_66-end_3.pdf#page=11",
+          "kind": "academic"
+        },
+        {
+          "title": "National Museum of Australia, Papunya Tula",
+          "url": "https://www.nma.gov.au/defining-moments/resources/papunya-tula",
+          "kind": "public"
+        }
+      ]
+    },
+    {
+      "name": "Jaipur Foot",
+      "year": 1975,
+      "market": "India",
+      "region": "Asia",
+      "outcome": "uptake",
+      "path": "Underserved users and settings / Specific uses / Rules of practice / Local practices conflict with default assumptions",
+      "observation": "In 1975 BMVSS began providing prostheses free of charge. The WHO reports 59 limbs fitted in the first year and describes a design allowing users to squat and sit cross-legged.",
+      "hypothesis": "Accommodating everyday postures could make a prosthesis more useful in local living and working conditions.",
+      "rival": "Uptake at no charge leaves the paying sponsor's budget and users' willingness to pay unresolved.",
+      "sources": [
+        {
+          "title": "WHO, Local Production and Technology Transfer, Jaipur Foot",
+          "url": "https://iris.who.int/bitstream/handle/10665/336774/9789241504546-eng.pdf#page=61",
+          "kind": "public"
+        },
+        {
+          "title": "WHO, World Health, December 1981, account of the Jaipur limb",
+          "url": "https://iris.who.int/bitstream/handle/10665/369480/WH-1981-Dec-eng.pdf?isAllowed=y&sequence=1#page=5",
+          "kind": "public"
+        }
+      ]
+    },
+    {
+      "name": "Aravind's eye clinics",
+      "year": 1976,
+      "market": "India",
+      "region": "Asia",
+      "outcome": "scale",
+      "path": "Bottlenecks and scarce capacity / Workforce constraints / Specialist availability / Routine work consumes scarce expertise",
+      "observation": "Aravind started in 1976 and reported over five million patients receiving surgery or laser treatment in 36 years. In 2014 its staff estimated that suitable support staffing could more than quadruple one ophthalmologist’s productivity.",
+      "hypothesis": "Freeing scarce specialist time could let clinics treat more patients without adding a proportional number of specialists.",
+      "rival": "This was the operator's estimate of potential productivity. Check actual additional completed cases, quality of care and the effect of outreach on attendance.",
+      "sources": [
+        {
+          "title": "Ravilla and Ramasamy, Efficient high-volume cataract services, Community Eye Health Journal (2014)",
+          "url": "https://www.cehjournal.org/wp-content/uploads/efficient-high-volume-cataract-services-the-aravind-model.pdf#page=2",
+          "kind": "participant"
+        }
+      ]
+    },
+    {
+      "name": "Vestas turbine exports",
+      "year": 1980,
+      "market": "Denmark and California, United States",
+      "region": "Europe",
+      "outcome": "setback",
+      "path": "Rules and entitlements / Public demand and price signals / Financial incentives / An expiring incentive moves commitments forward",
+      "observation": "US incentives in the early 1980s drew orders for hundreds of Vestas turbines. A late shipment went unaccepted, subsidies fell and Vestas suspended payments in October 1986.",
+      "hypothesis": "Time-limited tax relief could make wind projects financially attractive long enough to create a surge in turbine orders.",
+      "rival": "Dependence on one large customer and shipping delays also exposed the manufacturer to losses even with strong orders.",
+      "sources": [
+        {
+          "title": "Danmarkshistorien, Vestas, 1898–",
+          "url": "https://danmarkshistorien.lex.dk/Vestas%2C_1898-",
+          "kind": "academic"
+        },
+        {
+          "title": "Vestas, From 1971–1986",
+          "url": "https://www.vestas.com/en/about/this-is-vestas/history/from-1971-1986",
+          "kind": "participant"
+        }
+      ]
+    },
+    {
+      "name": "Acorn BBC Micro",
+      "year": 1980,
+      "market": "Britain",
+      "region": "Europe",
+      "outcome": "sales",
+      "path": "Coordination and compatibility / Interfaces / Common rules / Complementary contributions lack a common framework",
+      "observation": "Acorn won the computer contract for the BBC’s 1980 Computer Literacy Project. By 1986 half a million units had sold and 92% of British secondary schools used the machine.",
+      "hypothesis": "A common computer let teachers and learners run the same exercises as a national education programme.",
+      "rival": "Institutional endorsement and school purchasing could generate high adoption even with little independent household demand.",
+      "sources": [
+        {
+          "title": "Science Museum, Celebrating Sophie Wilson and 40 years of the ARM microprocessor",
+          "url": "https://blog.sciencemuseum.org.uk/celebrating-sophie-wilson-and-40-years-of-the-arm-microprocessor/",
+          "kind": "public"
+        }
+      ]
+    },
+    {
+      "name": "Swatch fashion watches",
+      "year": 1983,
+      "market": "Switzerland and export markets",
+      "region": "Europe",
+      "outcome": "sales",
+      "path": "Culture, identity and experience / Taste and expression / Sensory preferences / Functionally similar choices become means of expression",
+      "observation": "Swatch introduced 12 models in Zurich in March 1983 and marketed the watch as a fashion accessory. Sales reached about 3.5 million watches by the end of 1984.",
+      "hypothesis": "People who already owned a watch might buy more designs to match changing styles.",
+      "rival": "Low prices could explain first purchases. Repeat purchases by existing watch owners would distinguish the fashion hypothesis.",
+      "sources": [
+        {
+          "title": "SWI swissinfo.ch, The Swatch celebrates its 20th birthday",
+          "url": "https://www.swissinfo.ch/eng/archive-banking-fintech/the-swatch-celebrates-its-20th-birthday/3183378",
+          "kind": "independent"
+        }
+      ]
+    },
+    {
+      "name": "TSMC's dedicated chip foundry",
+      "year": 1987,
+      "market": "Taiwan",
+      "region": "Asia",
+      "outcome": "profit",
+      "path": "Cost and productivity / Scale and scope / Shared overhead / More activity spreads fixed costs",
+      "observation": "Founded in 1987, TSMC fabricated chips to customers' designs. Reported net income fell from NT$19.4 billion in 1996 to NT$14.4 billion in 1998, then reached NT$65.1 billion in 2000.",
+      "hypothesis": "Sharing plant capacity across many chip designers could spare each customer the cost of building and filling its own fabrication plant.",
+      "rival": "Government and industrial investors supplied capital at launch, and an industry upswing could inflate endpoint comparisons.",
+      "sources": [
+        {
+          "title": "TSMC, Form 20-F for 2000, business and operating results",
+          "url": "https://investor.tsmc.com/sites/ir/sec-filings/20F-2000.pdf#page=32",
+          "kind": "participant"
+        }
+      ]
+    },
+    {
+      "name": "Fagor appliance acquisitions",
+      "year": 1989,
+      "market": "Spain and European markets",
+      "region": "Europe",
+      "outcome": "setback",
+      "path": "Cost and productivity / Scale and scope / Shared overhead / More activity spreads fixed costs",
+      "observation": "Fagor began acquiring rivals in 1989 and became Europe’s fifth-largest major appliance manufacturer in 2006. Debt-financed expansion and thin margins preceded a 2008 demand collapse and bankruptcy proceedings in 2013.",
+      "hypothesis": "Consolidating plants and back offices after acquisitions could spread fixed costs over more appliances.",
+      "rival": "Several divisions already lost money in 2005. A larger sales base could multiply losses if integration failed to lower costs.",
+      "sources": [
+        {
+          "title": "Intercooperation, flexicurity and their impact on workers, The case of Fagor Electrodomésticos",
+          "url": "https://doi.org/10.1111/apce.12329",
+          "kind": "academic"
+        }
+      ]
+    },
+    {
+      "name": "Nana-Benz wax-print traders",
+      "year": 1992,
+      "market": "Togo and West Africa",
+      "region": "Africa",
+      "outcome": "mixed",
+      "path": "Rules and entitlements / Market access / Control of rights / Exclusivity protects an investment in serving a market",
+      "observation": "Women traders held exclusive retail rights and controlled Lomé’s regional fabric market for decades. In 1992, strikes and fear of repression drove many to Benin, and cheap imports later eroded their position.",
+      "hypothesis": "Exclusive retail rights could give a merchant a reason to invest in supplying locally valued prints across the region.",
+      "rival": "Political patronage and preferential taxes could explain the traders’ margins, making them poor benchmarks for an independent entrant.",
+      "sources": [
+        {
+          "title": "Sylvanus, The declining power of Togo’s Nana-Benzes, African Studies Review",
+          "url": "https://www.cambridge.org/core/journals/african-studies-review/article/chinese-devils-the-global-market-and-the-declining-power-of-togos-nanabenzes/1150C73F61D7A080A581CCC60BDFE21F",
+          "kind": "academic"
+        }
+      ]
+    },
+    {
+      "name": "Living in Bondage on VHS",
+      "year": 1992,
+      "market": "Nigeria",
+      "region": "Africa",
+      "outcome": "sales",
+      "path": "Access and convenience / Channels of participation / Available routes / Activity moves to a different point of access",
+      "observation": "The Igbo-language film went straight to video in 1992. The Guardian reported over 500,000 copies sold within weeks, and the producer sold remake rights in 2015.",
+      "hypothesis": "A direct sale to households with video players let a local-language production earn money outside the cinema circuit.",
+      "rival": "Copy counts are retrospective estimates, and the appeal of this particular story could outweigh the format.",
+      "sources": [
+        {
+          "title": "The Guardian, Welcome to Nollywood",
+          "url": "https://www.theguardian.com/film/2007/jul/31/observerfilmmagazine.observerfilmmagazine5",
+          "kind": "independent"
+        },
+        {
+          "title": "VICE, The Making of Nigeria’s Film Empire",
+          "url": "https://www.vice.com/en/article/lights-camera-power-outage-v24n7/",
+          "kind": "independent"
+        }
+      ]
+    },
+    {
+      "name": "Embraer ERJ 145",
+      "year": 1992,
+      "market": "Brazil and international routes",
+      "region": "Latin America and the Caribbean",
+      "outcome": "profit",
+      "path": "Funding and risk transfer / Sharing variability / Joint upside and downside / An uncertain outcome requires several risk bearers",
+      "observation": "Embraer arranged risk sharing with suppliers in 1992–93. In 2001 it delivered 104 commercial ERJ 145s and reported company-wide net income of 1.10 billion reais.",
+      "hypothesis": "Dividing development costs and subsystem responsibilities among specialist suppliers could unlock a regional jet programme that lacked financing.",
+      "rival": "Public bank credit and earlier engineering work also mattered, and the accounts do not isolate this model’s profit.",
+      "sources": [
+        {
+          "title": "UNCTAD, A case study of Embraer in Brazil, box III",
+          "url": "https://unctad.org/system/files/official-document/iteipcmisc20_en.pdf",
+          "kind": "public"
+        },
+        {
+          "title": "Embraer, Fourth-quarter and full-year results for 2001",
+          "url": "https://www.sec.gov/Archives/edgar/vprr/0202/02024810.pdf#page=6",
+          "kind": "participant"
+        }
+      ]
+    },
+    {
+      "name": "BancoSol microenterprise lending",
+      "year": 1992,
+      "market": "Bolivia",
+      "region": "Latin America and the Caribbean",
+      "outcome": "profit",
+      "path": "Funding and risk transfer / Gaps in funding / Access to capital / Conventional evidence of repayment ability is missing",
+      "observation": "BancoSol opened in 1992 with 14,300 clients transferred from a grant-funded predecessor. The bank reported net profit of 19.3 million bolivianos in 1998.",
+      "hypothesis": "A lending process designed for informal businesses could bring small borrowers excluded by conventional banks into a paying market.",
+      "rival": "The inherited portfolio lowered acquisition costs, while lender profit alone cannot establish borrower welfare.",
+      "sources": [
+        {
+          "title": "CGAP, The BancoSol Experience",
+          "url": "https://www.cgap.org/sites/default/files/CGAP-Focus-Note-The-Challenge-of-Growth-for-Microfinance-The-BancoSol-Experience-Mar-1997.pdf#page=1",
+          "kind": "public"
+        },
+        {
+          "title": "Robinson, The Microfinance Revolution, volume 1, World Bank",
+          "url": "https://documents1.worldbank.org/curated/en/226941468049448875/pdf/232500v10REPLA18082134524501PUBLIC1.pdf#page=118",
+          "kind": "public"
+        }
+      ]
+    },
+    {
+      "name": "Monteverde Cloud Forest Reserve",
+      "year": 1993,
+      "market": "Costa Rica",
+      "region": "Latin America and the Caribbean",
+      "outcome": "sales",
+      "path": "Payment and incentives / Differences in willingness to pay / Differences between groups / Some groups can sustain access for others",
+      "observation": "In 1993 entrance fees supplied US$376,000, or 45% of the reserve’s income. In 1995 the nonstudent prices were US$1.50 for Costa Rican nationals and residents and US$8 for independent foreign tourists.",
+      "hypothesis": "Different admission rates could fund conservation from overseas visitors while preserving affordable local access.",
+      "rival": "Price schedules from 1995 cannot explain 1993 receipts. Check how fees affect local access and visits within ecological limits.",
+      "sources": [
+        {
+          "title": "Convention on Biological Diversity, Sustainable use and tourism, case study 1",
+          "url": "https://www.cbd.int/doc/meetings/sbstta/sbstta-04/official/sbstta-04-11-en.pdf#page=15",
+          "kind": "public"
+        }
+      ]
+    },
+    {
+      "name": "Havaianas sandals",
+      "year": 1993,
+      "market": "Brazil",
+      "region": "Latin America and the Caribbean",
+      "outcome": "sales",
+      "path": "Culture, identity and experience / Social meaning / Affiliation and representation / Visible affiliation becomes valuable",
+      "observation": "After sales fell to 65 million pairs in 1993, Alpargatas added colours, packaging and celebrity campaigns. The company reported delivering 110 million pairs in 2000.",
+      "hypothesis": "Buyers could use a familiar everyday sandal to express a relaxed Brazilian identity in public.",
+      "rival": "Wider distribution or advertising alone could explain the recovery, and total pairs include budget models.",
+      "sources": [
+        {
+          "title": "Business Today, How Havaianas transformed into a premium brand",
+          "url": "https://www.businesstoday.in/magazine/lbs-case-study/story/havaianas-case-study-33451-2012-08-23",
+          "kind": "independent"
+        },
+        {
+          "title": "São Paulo Alpargatas, Management report for 2000",
+          "url": "https://www.sec.gov/Archives/edgar/vprr/0304/03045289.pdf#page=73",
+          "kind": "participant"
+        }
+      ]
+    },
+    {
+      "name": "King Arthur Flour succession",
+      "year": 1996,
+      "market": "Vermont, United States",
+      "region": "Northern America",
+      "outcome": "uptake",
+      "path": "Ownership and succession / Business continuity / Succession / Insiders can preserve relationships during succession",
+      "observation": "The owner began selling to employees in 1996. Company testimony records full ownership through an employee stock ownership plan by 2004.",
+      "hypothesis": "Employees could preserve a viable operation and its know-how when the family owner wanted to sell.",
+      "rival": "Completion documents a transfer. The borrowing burden and the risk of concentrating jobs and savings in one company require separate assessment.",
+      "sources": [
+        {
+          "title": "King Arthur Flour testimony, US Senate hearing on employee ownership, pp. 16–18",
+          "url": "https://www.govinfo.gov/content/pkg/CHRG-111shrg78227/pdf/CHRG-111shrg78227.pdf#page=20",
+          "kind": "participant"
+        }
+      ]
+    },
+    {
+      "name": "Grameen Village Phone operators",
+      "year": 1997,
+      "market": "Bangladesh",
+      "region": "Asia",
+      "outcome": "profit",
+      "path": "Payment and incentives / Commitment and affordability / Minimum commitment / Minimum commitments exceed expected use",
+      "observation": "From a 1997 start, the program reached 20,000 shared phones by October 2002. A World Bank case study estimated operators' average daily profit at US$2 after costs.",
+      "hypothesis": "Selling individual calls let households share the expense of a handset while a local operator earned a margin on bulk airtime.",
+      "rival": "The program selected operators with existing income and subsidized rural operations, and cheaper personal phones could displace the service.",
+      "sources": [
+        {
+          "title": "World Bank, Grameen Telecom and the Village Phone Program",
+          "url": "https://documents1.worldbank.org/curated/en/369261468336676323/pdf/514210WP0BD0Gr10Box342027B01PUBLIC1.pdf#page=2",
+          "kind": "public"
+        }
+      ]
+    },
+    {
+      "name": "Kerala fishers using mobile phones",
+      "year": 1997,
+      "market": "India",
+      "region": "Asia",
+      "outcome": "profit",
+      "path": "Information and decisions / Observation / Usable evidence / Information arrives after the decision",
+      "observation": "Mobile service spread across Kerala from 1997 to 2001. Survey research found less variation in fish prices across markets and an estimated average profit gain of 8% for fishers.",
+      "hypothesis": "Receiving prices before landing could change where crews sold a perishable catch.",
+      "rival": "The gains accrued to fishers. Free sharing of prices or competition between services could limit the revenue a separate information provider could earn.",
+      "sources": [
+        {
+          "title": "Jensen, The Digital Provide, Quarterly Journal of Economics",
+          "url": "https://academic.oup.com/qje/article-abstract/122/3/879/1879540",
+          "kind": "academic"
+        },
+        {
+          "title": "Rodrik, New Technologies, Global Value Chains, and Developing Economies, p. 4",
+          "url": "https://www.nber.org/system/files/working_papers/w25164/w25164.pdf#page=4",
+          "kind": "academic"
+        }
+      ]
+    },
+    {
+      "name": "Iridium’s original consumer launch",
+      "year": 1998,
+      "market": "United States and global markets",
+      "region": "Northern America",
+      "outcome": "setback",
+      "path": "Capability and performance / New functions / Extended reach / A functional limit on distance falls",
+      "observation": "The original Iridium business launched commercial service in November 1998 and filed for Chapter 11 in August 1999.",
+      "hypothesis": "Consumers might pay for calls outside terrestrial coverage.",
+      "rival": "A technically distinctive service can fail at the price and volume needed to carry infrastructure costs.",
+      "sources": [
+        {
+          "title": "Iridium transaction proxy, history of the original network",
+          "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010309001370/dp13732_prer14a.htm",
+          "kind": "participant"
+        }
+      ]
+    },
+    {
+      "name": "Argan oil for export",
+      "year": 1999,
+      "market": "Morocco",
+      "region": "Africa",
+      "outcome": "mixed",
+      "path": "Trust and accountability / Hidden attributes / Hidden quality / Buyers cannot assess condition before commitment",
+      "observation": "From 1999 to 2007, surveyed households in Essaouira province tripled average argan oil output as prices rose. Researchers found gains for some households and signs of possible forest degradation.",
+      "hypothesis": "Evidence of purity could give distant cosmetics buyers confidence in a regional oil.",
+      "rival": "Promotion and distribution changed at the same time, and higher prices alone gave little assurance of forest regeneration.",
+      "sources": [
+        {
+          "title": "Lybbert et al., Rural households and the argan oil boom, PNAS",
+          "url": "https://www.epa.gov/sites/production/files/2014-04/documents/morocco_econ_published.pdf#page=2",
+          "kind": "academic"
+        }
+      ]
+    },
+    {
+      "name": "Webvan grocery delivery",
+      "year": 2000,
+      "market": "United States",
+      "region": "Northern America",
+      "outcome": "setback",
+      "path": "Access and convenience / Timing of access / Elapsed time / Travel consumes most of the available time",
+      "observation": "Webvan reported a US$132.2 million net loss in the first half of 2000 while building a network of automated distribution centers.",
+      "hypothesis": "Home delivery could win purchases from households seeking to avoid time spent travelling to a store.",
+      "rival": "Construction and expansion costs obscure mature delivery economics. Check paid orders per route and the margin left after picking.",
+      "sources": [
+        {
+          "title": "Webvan and HomeGrocer, 2000 merger filing, operating losses and distribution centers",
+          "url": "https://www.sec.gov/Archives/edgar/data/1092657/000109581100002278/s-4a.txt",
+          "kind": "participant"
+        }
+      ]
+    },
+    {
+      "name": "IDCOL solar home system providers",
+      "year": 2003,
+      "market": "Bangladesh",
+      "region": "Asia",
+      "outcome": "mixed",
+      "path": "Access and convenience / Spatial reach / Distance to users / Distance excludes willing users",
+      "observation": "The program began installing systems in 2003. Annual installations reached 861,172 in 2013 and then dropped to 3,455 in 2018 as the electricity grid expanded.",
+      "hypothesis": "Off-grid households might pay for electricity while the public network still fell short of their homes.",
+      "rival": "Defaults and competing free government systems also mattered. Financed installations do not establish unsubsidized demand.",
+      "sources": [
+        {
+          "title": "World Bank, Living in the Light, The Bangladesh Solar Home Systems Story",
+          "url": "https://documents1.worldbank.org/curated/en/153291616567928411/pdf/Living-in-the-Light-The-Bangladesh-Solar-Home-Systems-Story.pdf",
+          "kind": "participant"
+        }
+      ]
+    },
+    {
+      "name": "Coinstar loose change",
+      "year": 2003,
+      "market": "United States and other markets",
+      "region": "Northern America",
+      "outcome": "profit",
+      "path": "Access and convenience / Effort of use / Recurring effort / Small repeated tasks deter use",
+      "observation": "Coinstar reported a 13.1% rise in coin processing revenue in 2003 and US$19.6 million in company net income.",
+      "hypothesis": "Turning accumulated coins into a voucher during a routine supermarket visit could justify a fee for avoiding manual sorting.",
+      "rival": "More machines and retail partnerships could drive the increase even with flat use per existing location.",
+      "sources": [
+        {
+          "title": "Coinstar, 2003 Form 10-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/941604/000119312504025356/d10k.htm",
+          "kind": "participant"
+        }
+      ]
+    },
+    {
+      "name": "Netflix DVD subscriptions",
+      "year": 2003,
+      "market": "United States",
+      "region": "Northern America",
+      "outcome": "profit",
+      "path": "Payment and incentives / Commitment and affordability / Price uncertainty / Exposure to unexpected charges deters use",
+      "observation": "Netflix offered rentals without due dates or late fees. Its 2003 accounts show US$6.5 million net income after a US$20.9 million loss the previous year.",
+      "hypothesis": "Frequent renters could prefer a predictable monthly charge to exposure to late fees.",
+      "rival": "The range of titles, DVD adoption and postal convenience changed the value of membership too.",
+      "sources": [
+        {
+          "title": "Netflix, 2003 annual report",
+          "url": "https://www.sec.gov/Archives/edgar/vprr/0402/04020253.pdf",
+          "kind": "participant"
+        }
+      ]
+    },
+    {
+      "name": "Alipay escrow",
+      "year": 2004,
+      "market": "China",
+      "region": "Asia",
+      "outcome": "uptake",
+      "path": "Trust and accountability / Performance of promises / Exchange safeguards / Each side fears performing first",
+      "observation": "Alibaba established Alipay in 2004 and used escrow to delay payment to sellers until buyers confirmed delivery. Alipay handled settlement for 78.1% of gross merchandise value on Alibaba's Chinese retail marketplaces in the year to June 2014.",
+      "hypothesis": "Conditional release of payment could make shoppers more willing to buy from unfamiliar sellers.",
+      "rival": "The figure includes payments beyond escrow, and integration into Alibaba's own platforms also encouraged adoption.",
+      "sources": [
+        {
+          "title": "World Bank and People's Bank of China, Toward Universal Financial Inclusion in China",
+          "url": "https://documents1.worldbank.org/curated/en/281231518106429557/pdf/123323-FinancialInclusionChina-9Aug18.pdf#page=54",
+          "kind": "public"
+        },
+        {
+          "title": "Alibaba Group, 2014 registration statement, risks related to Alipay",
+          "url": "https://www.sec.gov/Archives/edgar/data/1577552/000119312514333674/d709111df1a.htm",
+          "kind": "participant"
+        }
+      ]
+    },
+    {
+      "name": "H&R Block tax preparation",
+      "year": 2004,
+      "market": "United States",
+      "region": "Northern America",
+      "outcome": "sales",
+      "path": "Rules and entitlements / New obligations / Evidence and reporting / A new or recurring obligation requires evidence",
+      "observation": "H&R Block reported that US tax operations revenue reached US$2.1 billion in fiscal 2004, up 12.5%.",
+      "hypothesis": "Recurring filing obligations could sustain paid help where taxpayers find preparation burdensome.",
+      "rival": "Taxpayers can prepare returns themselves. The division included multiple products and acquisitions.",
+      "sources": [
+        {
+          "title": "H&R Block, fiscal 2004 annual report, US tax operations",
+          "url": "https://www.sec.gov/Archives/edgar/vprr/0403/04038891.pdf",
+          "kind": "participant"
+        }
+      ]
+    },
+    {
+      "name": "WEBTOON episode passes",
+      "year": 2005,
+      "market": "South Korea and international markets",
+      "region": "Asia",
+      "outcome": "mixed",
+      "path": "Payment and incentives / Differences in willingness to pay / Timing and intensity / Different urgency supports different terms",
+      "observation": "WEBTOON began in 2005 and later offered paid access to upcoming or locked episodes alongside free reading. In 2023 it reported about US$1 billion in paid content revenue and a company-wide net loss of US$144.8 million.",
+      "hypothesis": "Some readers of serialized stories may pay to find out what happens sooner while others wait for free access.",
+      "rival": "Reported paid content combines early access and locked titles, so those sales cannot isolate the value of avoiding a wait.",
+      "sources": [
+        {
+          "title": "WEBTOON Entertainment, 2024 Form S-1, paid content and financial data",
+          "url": "https://www.sec.gov/Archives/edgar/data/1997859/000119312524151708/d396527ds1.htm",
+          "kind": "participant"
+        }
+      ]
+    },
+    {
+      "name": "CarMax used vehicles",
+      "year": 2005,
+      "market": "United States",
+      "region": "Northern America",
+      "outcome": "sales",
+      "path": "Trust and accountability / Hidden attributes / Hidden quality / Buyers cannot assess condition before commitment",
+      "observation": "CarMax described inspections and reconditioning before resale. It reported 253,168 used vehicles sold at retail in the year to February 2005.",
+      "hypothesis": "Buyers could prefer a screened car when the vehicle's true condition was hard to judge.",
+      "rival": "Selection, financing and fixed prices could account for purchases even without a premium for inspection.",
+      "sources": [
+        {
+          "title": "CarMax, fiscal 2005 Form 10-K, inspection practices",
+          "url": "https://www.sec.gov/Archives/edgar/data/1170010/000119312505106899/d10k.htm",
+          "kind": "participant"
+        },
+        {
+          "title": "CarMax, fiscal 2005 results",
+          "url": "https://www.sec.gov/Archives/edgar/data/1170010/000117001005000022/exhibit.txt",
+          "kind": "participant"
+        }
+      ]
+    },
+    {
+      "name": "Copart salvage auctions",
+      "year": 2005,
+      "market": "United States and other markets",
+      "region": "Northern America",
+      "outcome": "profit",
+      "path": "Matching and trade / Price discovery / Uncertainty about value / A thin market obscures what others would pay",
+      "observation": "Copart auctioned salvage vehicles for suppliers including insurers. It reported US$25 million of net income on US$112.6 million in revenue in the fourth quarter of fiscal 2005.",
+      "hypothesis": "Reaching additional qualified bidders could improve net recoveries on unusual lots.",
+      "rival": "The company also managed transport and processing. Its profit cannot establish what sellers gained from another bidder.",
+      "sources": [
+        {
+          "title": "Copart, fiscal 2005 fourth quarter results",
+          "url": "https://www.sec.gov/Archives/edgar/data/900075/000110465905046239/a05-16959_1ex99d1.htm",
+          "kind": "participant"
+        },
+        {
+          "title": "Copart, fiscal 2005 Form 10-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/900075/000110465905048573/a05-17564_110k.htm",
+          "kind": "participant"
+        }
+      ]
+    },
+    {
+      "name": "Morningstar investment research",
+      "year": 2005,
+      "market": "United States and online markets",
+      "region": "Northern America",
+      "outcome": "uptake",
+      "path": "Information and decisions / Interpretation / Comparison / A common benchmark is missing",
+      "observation": "Morningstar reported 147,010 premium subscriptions at the end of 2005 and 180,366 at the end of 2007 for a site offering analysis and portfolio tools.",
+      "hypothesis": "Individual investors could pay to compare holdings without doing all the research themselves.",
+      "rival": "Subscribers also received tools and recommendations. The counts leave the value of independent comparisons unresolved.",
+      "sources": [
+        {
+          "title": "Morningstar, 2007 annual report, individual investor segment",
+          "url": "https://www.sec.gov/Archives/edgar/vprr/0804/08045480.pdf",
+          "kind": "participant"
+        },
+        {
+          "title": "Morningstar, 2006 Form 10-K, premium content",
+          "url": "https://www.sec.gov/Archives/edgar/data/1289419/000110465907020018/a07-5934_110k.htm",
+          "kind": "participant"
+        }
+      ]
+    },
+    {
+      "name": "Buurtzorg home nursing",
+      "year": 2006,
+      "market": "Netherlands",
+      "region": "Europe",
+      "outcome": "mixed",
+      "path": "Coordination and compatibility / Work across boundaries / Handoffs / Responsibility falls between participants",
+      "observation": "Founded in 2006, Buurtzorg organized home nursing through self-managing teams. Revenue rose from €308 million in 2015 to €362 million in 2016, while a surplus of over €11 million became a loss above €4.8 million.",
+      "hypothesis": "Giving local nurses responsibility for the whole care plan could reduce coordination work and provide more continuity for clients.",
+      "rival": "Reimbursement limits and back pay affected the result. Financial statements alone cannot establish care quality or productivity.",
+      "sources": [
+        {
+          "title": "Journal of Organization Design, Buurtzorg and its self-managing teams",
+          "url": "https://link.springer.com/article/10.1007/s41469-024-00184-y",
+          "kind": "academic"
+        },
+        {
+          "title": "Skipr, Buurtzorg krijgt miljoenennaheffing van fiscus",
+          "url": "https://www.skipr.nl/nieuws/buurtzorg-krijgt-miljoenennaheffing-van-fiscus/",
+          "kind": "independent"
+        }
+      ]
+    },
+    {
+      "name": "M-Pesa remittances in Kenya",
+      "year": 2007,
+      "market": "Kenya",
+      "region": "Africa",
+      "outcome": "uptake",
+      "path": "Access and convenience / Spatial reach / Completion of access / Collection or return imposes an extra journey",
+      "observation": "Safaricom launched M-Pesa in 2007. Kenya’s 2009 FinAccess survey found that 39.9% of adults used it for money transfers.",
+      "hypothesis": "Mobile transfers and nearby cash agents could spare recipients a journey to a distant collection point.",
+      "rival": "Compare adoption where incumbent transfer services were equally accessible and where the mobile operator had less reach.",
+      "sources": [
+        {
+          "title": "FinAccess National Survey 2009, section 7",
+          "url": "https://www.centralbank.go.ke/uploads/financial_inclusion/2025116444_FinAccess%20%20Household%202009%20Key%20Results%20Report.pdf#page=16",
+          "kind": "public"
+        },
+        {
+          "title": "World Bank, The New Microfinance Handbook, mobile money in Kenya",
+          "url": "https://documents1.worldbank.org/curated/en/233251468182337007/pdf/The-new-microfinance-handbook-a-financial-market-system-perspective.pdf#page=311",
+          "kind": "public"
+        }
+      ]
+    },
+    {
+      "name": "Realty Income retail sites",
+      "year": 2008,
+      "market": "United States",
+      "region": "Northern America",
+      "outcome": "uptake",
+      "path": "Ownership and succession / Persistence of value / Continuing use / Recurring use can support the cost of retaining control",
+      "observation": "Realty Income held properties primarily under long leases. At the end of 2008 it reported 97% occupancy across 2,348 properties.",
+      "hypothesis": "An owner willing to commit capital for years could earn rent from retailers that preferred using sites to owning them.",
+      "rival": "Occupancy says little about rent collection, financing costs, tenant concentration or reletting after expiry.",
+      "sources": [
+        {
+          "title": "Realty Income, 2008 Form 10-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/726728/000072672809000015/ric10k_2008yr.htm",
+          "kind": "participant"
+        },
+        {
+          "title": "Realty Income, 2008 results, portfolio occupancy",
+          "url": "https://www.sec.gov/Archives/edgar/data/726728/000072672809000012/exhibit_99-1.htm",
+          "kind": "participant"
+        }
+      ]
+    },
+    {
+      "name": "Costco warehouse memberships",
+      "year": 2010,
+      "market": "United States and international markets",
+      "region": "Northern America",
+      "outcome": "sales",
+      "path": "Payment and incentives / Differences in willingness to pay / Timing and intensity / Frequency changes the preferred commitment",
+      "observation": "Costco reported US$1.691 billion in membership fees in fiscal 2010. The year-on-year increase was 8.4% after excluding a settlement charge from the previous year.",
+      "hypothesis": "Frequent shoppers could pay an annual charge for access to lower unit prices.",
+      "rival": "New sites and upgrades to a higher fee tier contributed to growth. Households with little storage or cash may not benefit.",
+      "sources": [
+        {
+          "title": "Costco, fiscal 2010 Form 10-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312510230379/d10k.htm",
+          "kind": "participant"
+        }
+      ]
+    },
+    {
+      "name": "First Solar module costs",
+      "year": 2010,
+      "market": "United States and international markets",
+      "region": "Northern America",
+      "outcome": "mixed",
+      "path": "Cost and productivity / Scale and scope / Shared overhead / More activity spreads fixed costs",
+      "observation": "First Solar reported module cost falling to US$0.75 per watt in 2011. Company net income went from US$664.2 million in 2010 to a loss of US$39.5 million in 2011.",
+      "hypothesis": "Increasing manufacturing scale could lower cost per watt and allow competitive pricing while preserving a margin.",
+      "rival": "Falling selling prices, exceptional charges and the wider project business can change earnings independently of factory cost.",
+      "sources": [
+        {
+          "title": "First Solar, 2011 annual report, module cost per watt",
+          "url": "https://www.sec.gov/Archives/edgar/vprr/1202/12026346.pdf#page=10",
+          "kind": "participant"
+        },
+        {
+          "title": "First Solar, 2012 annual report, consolidated statements of operations",
+          "url": "https://www.sec.gov/Archives/edgar/vprr/1300/13000955.pdf#page=96",
+          "kind": "participant"
+        }
+      ]
+    },
+    {
+      "name": "Small rug producers offered export orders",
+      "year": 2011,
+      "market": "Egypt",
+      "region": "Africa",
+      "outcome": "profit",
+      "path": "Matching and trade / Separation across markets / Spatial gaps / Exchange stops at a boundary despite demand beyond it",
+      "observation": "In a randomized study covering 2011–14, small rug firms offered export opportunities earned 26% higher monthly profits than the comparison group. Their owners worked about 5% more hours.",
+      "hypothesis": "Linking local producers to overseas buyers could both raise realized prices and help them learn how to meet higher quality requirements.",
+      "rival": "The intervention included an intermediary and buyer feedback. The profit gain for producers does not establish a commercial return for the intermediary.",
+      "sources": [
+        {
+          "title": "J-PAL, Improving Rug Firm Performance through Exporting in Egypt",
+          "url": "https://www.povertyactionlab.org/evaluation/improving-rug-firm-performance-through-exporting-egypt?lang=en",
+          "kind": "academic"
+        }
+      ]
+    },
+    {
+      "name": "Swarna-Sub1 in flooded rice fields",
+      "year": 2011,
+      "market": "Odisha, India",
+      "region": "Asia",
+      "outcome": "scale",
+      "path": "Reliability and protection / Preventing damage / Wider exposure / Changing external conditions threaten future output",
+      "observation": "After the 2011 floods a randomized field study estimated a 45% yield advantage over the conventional variety at ten days of submergence. Unflooded plots showed no significant difference that season.",
+      "hypothesis": "Preventing large losses in flood years could justify changing varieties even without an immediate yield advantage in ordinary conditions.",
+      "rival": "The study measured farm outcomes. Seed distribution in a trial leaves commercial seed margins and repeat purchases unknown.",
+      "sources": [
+        {
+          "title": "J-PAL, Reducing Farmers’ Risk through Flood-Tolerant Rice in India",
+          "url": "https://www.povertyactionlab.org/evaluation/reducing-farmers-risk-through-flood-tolerant-rice-india",
+          "kind": "academic"
+        }
+      ]
+    },
+    {
+      "name": "Iridium commercial services after restructuring",
+      "year": 2012,
+      "market": "United States and global markets",
+      "region": "Northern America",
+      "outcome": "sales",
+      "path": "Capability and performance / New functions / Extended reach / A functional limit on distance falls",
+      "observation": "The successor reported 560,000 billable commercial subscribers at the end of 2012 and US$51.6 million in commercial service revenue for the fourth quarter. Customers included maritime and aviation users.",
+      "hypothesis": "Operators working away from terrestrial networks could pay for coverage even if most consumers would not.",
+      "rival": "The ownership structure and equipment changed, and the subscriber base included machine communications. Comparison with 1998 cannot isolate targeting.",
+      "sources": [
+        {
+          "title": "Iridium, fourth quarter and full year 2012 results",
+          "url": "https://www.sec.gov/Archives/edgar/data/1418819/000119312513081896/d493906dex991.htm",
+          "kind": "participant"
+        },
+        {
+          "title": "Iridium, 2012 Form 10-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1418819/000114420413012838/v329740_10k.htm",
+          "kind": "participant"
+        }
+      ]
+    },
+    {
+      "name": "Suica and reciprocal fare acceptance",
+      "year": 2013,
+      "market": "Japan",
+      "region": "Asia",
+      "outcome": "scale",
+      "path": "Coordination and compatibility / Interfaces / Information exchange / One participant rejects another’s credentials",
+      "observation": "In March 2013 transit operators replaced bilateral agreements with common terms covering ten fare cards. By March 2014 passengers could use Suica at 4,403 stations and on about 23,445 buses.",
+      "hypothesis": "A common acceptance agreement could make a commuter's existing card useful across otherwise separate transport networks.",
+      "rival": "Coverage counts include existing routes and say little about incremental journeys or fee income.",
+      "sources": [
+        {
+          "title": "JR East, Annual Report 2014, p. 45",
+          "url": "https://www.jreast.co.jp/e/investor/ar/2014/pdf/ar_2014_11.pdf#page=6",
+          "kind": "participant"
+        }
+      ]
+    },
+    {
+      "name": "Sareteknika appliance repairs",
+      "year": 2014,
+      "market": "Spain and Portugal",
+      "region": "Europe",
+      "outcome": "sales",
+      "path": "Supplier gaps and competitive entry / Vacated positions / Supplier withdrawal / Failure leaves existing users without support",
+      "observation": "Former Fagor employees formed a cooperative in October 2014 and initially serviced Fagor appliances after the manufacturer entered bankruptcy proceedings. Sareteknika reported €20.1 million in 2018 revenue.",
+      "hypothesis": "Appliances outlast their manufacturer, leaving households and brands in need of technicians familiar with older models.",
+      "rival": "A 2019 account attributed two thirds of the business to insurers and energy companies. The original repair opportunity explains only part of its scale.",
+      "sources": [
+        {
+          "title": "Intercooperation, flexicurity and their impact on workers, The case of Fagor Electrodomésticos",
+          "url": "https://doi.org/10.1111/apce.12329",
+          "kind": "academic"
+        },
+        {
+          "title": "ISEA, Sareteknika espera crecer con más servicios y su acuerdo con Amica",
+          "url": "https://www.elkarbide.com/sites/default/files/ISEA_N%C2%BA52.pdf#page=6",
+          "kind": "participant"
+        },
+        {
+          "title": "Sonitrón, Sareteknika celebra su quinto aniversario con un negocio consolidado",
+          "url": "https://sonitron.net/sareteknika-quinto-aniversario/",
+          "kind": "independent"
+        }
+      ]
+    },
+    {
+      "name": "Intuitive Surgical instruments",
+      "year": 2014,
+      "market": "United States and international markets",
+      "region": "Northern America",
+      "outcome": "sales",
+      "path": "Follow-on demand / Consequences of adoption / Recurring use / Each use creates another paid task",
+      "observation": "In 2014 the company reported about 9% more procedures, 4% higher instrument and accessory revenue and 24% lower system sales revenue.",
+      "hypothesis": "Use of installed systems could sustain orders for instruments even in a downturn in new equipment sales.",
+      "rival": "Initial stocking orders fell. Proprietary compatibility may reserve this opportunity for the incumbent, and volume says nothing about clinical benefit.",
+      "sources": [
+        {
+          "title": "Intuitive Surgical, 2014 Form 10-K, revenue by product",
+          "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526715000014/isrg-20141231x10k.htm",
+          "kind": "participant"
+        }
+      ]
+    },
+    {
+      "name": "Mobisol home solar instalments",
+      "year": 2015,
+      "market": "Tanzania, Rwanda and Kenya",
+      "region": "Africa",
+      "outcome": "mixed",
+      "path": "Funding and risk transfer / Gaps in funding / Investment funding / Returns arrive too late to cover initial outlays",
+      "observation": "By 2015 Mobisol offered three-year instalments by mobile money. Its German parent filed for insolvency in April 2019, and prospective buyer Engie reported over 150,000 systems installed that September.",
+      "hypothesis": "A provider able to advance the initial cost and wait for repayment could serve households unable to finance the purchase upfront.",
+      "rival": "Installations reveal little about arrears, funding and servicing costs, and the filing alone cannot distinguish their effects.",
+      "sources": [
+        {
+          "title": "Lighting Global and Bloomberg New Energy Finance, Off-Grid Solar Market Trends Report 2016",
+          "url": "https://documents1.worldbank.org/curated/en/197271494913864880/pdf/115049-WP-PUBLIC-OffGridSolarTrendsReport2016.pdf#page=49",
+          "kind": "public"
+        },
+        {
+          "title": "BRL, Mobisol insolvency and investor search",
+          "url": "https://www.brl.de/de/news/engie-uebernimmt-insolventes-berliner-solarsystem-start-mobisol",
+          "kind": "participant"
+        },
+        {
+          "title": "Engie, Mobisol acquisition announcement, September 2019",
+          "url": "https://en.newsroom.engie.com/news/engie-acquires-mobisol-and-becomes-market-leader-in-the-off-grid-solar-in-africa-7a38-314df.html",
+          "kind": "participant"
+        }
+      ]
+    },
+    {
+      "name": "Rollins termite services",
+      "year": 2015,
+      "market": "United States and other markets",
+      "region": "Northern America",
+      "outcome": "profit",
+      "path": "Reliability and protection / Preventing damage / Direct harm / Recurring exposure damages assets",
+      "observation": "Rollins reported termite revenue up 4.6% and company net income of US$152.1 million in 2015.",
+      "hypothesis": "Avoiding costly property damage could justify paying for recurring protection.",
+      "rival": "The company also sold other services. Actual prevention, treatment exposure and effects on other species require separate evidence.",
+      "sources": [
+        {
+          "title": "Rollins, 2015 Form 10-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/84839/000155278116001318/e00081_rol-10k.htm",
+          "kind": "participant"
+        }
+      ]
+    },
+    {
+      "name": "M-Pesa withdrawal in South Africa",
+      "year": 2016,
+      "market": "South Africa",
+      "region": "Africa",
+      "outcome": "setback",
+      "path": "Access and convenience / Spatial reach / Completion of access / Collection or return imposes an extra journey",
+      "observation": "Vodacom announced a June 2016 withdrawal, citing broad existing financial access and insufficient prospects for reaching enough users.",
+      "hypothesis": "Mobile transfers could save journeys and enable local cash collection where existing transfer services were sparse.",
+      "rival": "The operator’s explanation leaves open whether pricing, local distribution or execution discouraged adoption.",
+      "sources": [
+        {
+          "title": "Vodacom, Decision to discontinue M-Pesa in South Africa",
+          "url": "https://www.vodacom.com/news-article.php?articleID=3268",
+          "kind": "participant"
+        },
+        {
+          "title": "Bloomberg via Moneyweb, Vodacom to stop mobile-banking product in SA",
+          "url": "https://www.moneyweb.co.za/news/companies-and-deals/vodacom-stop-mobile-banking-product-sa/",
+          "kind": "independent"
+        }
+      ]
+    },
+    {
+      "name": "ÖBB Nightjet expansion",
+      "year": 2016,
+      "market": "Austria and Germany",
+      "region": "Europe",
+      "outcome": "uptake",
+      "path": "Supplier gaps and competitive entry / Vacated positions / Supplier withdrawal / A voluntary exit leaves demand behind",
+      "observation": "ÖBB expanded onto former Deutsche Bahn night train routes in December 2016. Reported overnight ridership grew from 1.4 million in 2017 to 1.6 million in 2018.",
+      "hypothesis": "Passenger demand might survive a carrier's withdrawal where another operator could integrate those routes into an existing network.",
+      "rival": "Network totals include other routes. Isolate ticket revenues, track charges, equipment and public support on the inherited services.",
+      "sources": [
+        {
+          "title": "Der Standard, ÖBB setzt auf Nightjets",
+          "url": "https://www.derstandard.at/2000054306556/oebb-setzt-auf-nightjets-flotten-modernisierung-geplant",
+          "kind": "independent"
+        },
+        {
+          "title": "TÜV NORD, Comeback des Nachtzugs",
+          "url": "https://www.tuev-nord.de/de/wissen/explore/comeback-des-nachtzugs/",
+          "kind": "independent"
+        }
+      ]
+    },
+    {
+      "name": "oBike's dockless rentals",
+      "year": 2018,
+      "market": "Singapore",
+      "region": "Asia",
+      "outcome": "setback",
+      "path": "Access and convenience / Spatial reach / Completion of access / Collection or return imposes an extra journey",
+      "observation": "In June 2018 oBike announced its exit from Singapore, citing difficulties with new rules on parking and fleet licensing.",
+      "hypothesis": "Letting riders return bicycles near their destination could eliminate a separate trip to a rental station.",
+      "rival": "The operator's explanation cannot establish why the business failed, and parking burdens on other street users can change the cost of service.",
+      "sources": [
+        {
+          "title": "The Straits Times, oBike ceases operations in Singapore, 25 June 2018",
+          "url": "https://www.straitstimes.com/singapore/obike-ceases-operations-in-singapore-citing-difficulty-in-meeting-new-lta-regulations",
+          "kind": "independent"
+        }
+      ]
+    },
+    {
+      "name": "Giant Group's bicycle production",
+      "year": 2020,
+      "market": "Taiwan and export markets",
+      "region": "Asia",
+      "outcome": "mixed",
+      "path": "Bottlenecks and scarce capacity / Variable load / Temporary shortfalls / Synchronized demand exceeds normal capacity",
+      "observation": "Giant reported a bicycle demand surge starting in 2020 and higher factory utilization. Net profit after tax rose 19.8% to NT$5.93 billion in 2021 but stood at NT$3.4 billion in 2023 amid excess inventory.",
+      "hypothesis": "A sudden demand surge could reward manufacturers able to fill orders from existing production lines.",
+      "rival": "A shift toward own-brand electric bicycles also affected margins, and input and freight costs rose.",
+      "sources": [
+        {
+          "title": "Giant Group, 2021 earnings announcement, 28 March 2022",
+          "url": "https://www.giantgroup-cycling.com/en-US/news/3ab3ee17-f49c-43e0-9a27-f1f860d189c1",
+          "kind": "participant"
+        },
+        {
+          "title": "Giant Group, 2023 earnings announcement",
+          "url": "https://www.giantgroup-cycling.com/en-US/news/29318186-29df-4b18-8243-39a0878b9278",
+          "kind": "participant"
+        }
+      ]
+    },
+    {
+      "name": "Ethiopian Airlines freight conversions",
+      "year": 2020,
+      "market": "Ethiopia and international routes",
+      "region": "Africa",
+      "outcome": "sales",
+      "path": "Waste and idle resources / Idle capacity / Idle assets / A different use fills a temporary vacancy",
+      "observation": "By April 2020 the airline reported modifying 22 passenger aircraft for cargo. Group freight revenue rose from 26.4 billion birr in fiscal 2020 to 53.6 billion in fiscal 2021.",
+      "hypothesis": "Reassigning idle aircraft could meet urgent freight demand while ordinary passenger traffic was disrupted.",
+      "rival": "Freight rates and exchange rates could raise nominal revenue even without the conversions, whose separate profit remains unclear.",
+      "sources": [
+        {
+          "title": "Ethiopian Airlines, April 2020 newsletter, maintenance and engineering",
+          "url": "https://corporate.ethiopianairlines.com/docs/default-source/what-s-up-%40-et-monthly-newsletter/whats-up-%40-et-april-2020.pdf#page=8",
+          "kind": "participant"
+        },
+        {
+          "title": "Ethiopian Airlines Group, Financial statements to June 2021, note 4",
+          "url": "https://audit.et/audits/ethiopian-airlines/2013.pdf#page=62",
+          "kind": "participant"
+        }
+      ]
+    },
+    {
+      "name": "El Ceibo recycling cooperative",
+      "year": 2021,
+      "market": "Argentina",
+      "region": "Latin America and the Caribbean",
+      "outcome": "scale",
+      "path": "Matching and trade / Transaction size / Aggregation / Small supplies fall below a viable volume",
+      "observation": "Buenos Aires named El Ceibo among 12 cooperatives in a 2021 public procurement programme covering separate collection, sorting and marketing of dry waste. The city recorded an average intake of 372.6 tonnes for its Retiro centre in 2021.",
+      "hypothesis": "A cooperative could pool small collections into sorted lots large enough to sell to industrial recyclers.",
+      "rival": "The report gives no clear averaging interval, saleable yield or net earnings per member.",
+      "sources": [
+        {
+          "title": "City of Buenos Aires, Recycling department responses, questions 4 and 6",
+          "url": "https://buenosaires.gob.ar/sites/default/files/2023-06/Respuestas%20de%20Sujetos%20Obligados.pdf#page=9",
+          "kind": "public"
+        }
+      ]
+    },
+    {
+      "name": "Pool Corporation maintenance supplies",
+      "year": 2022,
+      "market": "United States and other markets",
+      "region": "Northern America",
+      "outcome": "sales",
+      "path": "Follow-on demand / Consequences of adoption / Recurring use / A growing base needs continuing support",
+      "observation": "Pool Corporation attributed about 60% of 2022 sales and gross profit to maintenance and minor repair products. It estimated new domestic in-ground pool construction fell 16% that year.",
+      "hypothesis": "Each additional pool in use could generate recurring maintenance purchases for years.",
+      "rival": "Price inflation and acquisitions affect revenue. Water and energy demands can limit both use and the desirability of expansion.",
+      "sources": [
+        {
+          "title": "Pool Corporation, 2022 Form 10-K, industry and operations",
+          "url": "https://www.sec.gov/Archives/edgar/data/945841/000094584123000015/pool-20221231.htm",
+          "kind": "participant"
+        }
+      ]
+    },
+    {
+      "name": "WM landfill gas recovery",
+      "year": 2024,
+      "market": "North America",
+      "region": "Northern America",
+      "outcome": "profit",
+      "path": "Waste and idle resources / Residual flows / Unused flows / A dissipating flow retains useful potential",
+      "observation": "In 2024 WM reported US$318 million in external revenue and US$99 million of operating income for its renewable energy segment, which used landfill gas and sold environmental credits.",
+      "hypothesis": "Capturing gas from existing waste could generate revenue from a stream otherwise lost or flared.",
+      "rival": "Credit prices contributed to earnings. Check methane leakage and whether the business would discourage waste prevention.",
+      "sources": [
+        {
+          "title": "Waste Management, 2024 Form 10-K, segment information",
+          "url": "https://www.sec.gov/Archives/edgar/data/823768/000155837025001132/wm-20241231x10k.htm",
+          "kind": "participant"
+        }
+      ]
+    },
+    {
+      "name": "London and North Western Railway exhibition excursions",
+      "year": 1851,
+      "market": "England",
+      "region": "Europe",
+      "outcome": "sales",
+      "path": "Early positioning / Preparing for a threshold / Limited windows / Demand will peak before a late entrant is ready",
+      "observation": "In March 1851 the railway appointed an agent to organize traffic for the Great Exhibition. He later reported 90,000 passengers on 145 trains and £61,805 in receipts for the railway.",
+      "hypothesis": "Organizing excursions before a short, predictable surge could secure group bookings that would disappear when the exhibition closed.",
+      "rival": "The event itself attracted travelers. Some might have used the railway anyway, and receipts give no measure of additional profit.",
+      "sources": [
+        {
+          "title": "Rae, Visitors by railway to the Great Exhibition of 1851, notes 47–48",
+          "url": "https://oro.open.ac.uk/63778/1/27775882.pdf#page=64",
+          "kind": "academic"
+        }
+      ]
+    },
+    {
+      "name": "Suntory’s Shirofuda and Kakubin whisky launches",
+      "year": 1937,
+      "market": "Japan",
+      "region": "Asia",
+      "outcome": "mixed",
+      "path": "Early positioning / Learning before demand grows / Customer learning / Early trials reveal preferences that take time to learn",
+      "observation": "Torii opened the Yamazaki distillery in 1924. The 1929 Shirofuda blend sold poorly. He adjusted the flavor for local buyers and found success with Kakubin in 1937.",
+      "hypothesis": "Starting years before broad acceptance gave the producer time to learn which tastes would travel and to mature alternative blends.",
+      "rival": "A later entrant could have learned from the first failure without financing the intervening years. The product changed too.",
+      "sources": [
+        {
+          "title": "The Oxford Companion to Spirits & Cocktails, Suntory",
+          "url": "https://www.spiritsanddistilling.com/dictionary/acref-9780199311132-e-187",
+          "kind": "independent"
+        },
+        {
+          "title": "Suntory, How Our Story Begins",
+          "url": "https://www.suntory.com/stories/how-our-story-begins.html",
+          "kind": "participant"
+        }
+      ]
+    },
+    {
+      "name": "Toyota’s hybrid engineering program",
+      "year": 1997,
+      "market": "Japan and export markets",
+      "region": "Asia",
+      "outcome": "sales",
+      "path": "Early positioning / Learning before demand grows / Operational learning / Partners must learn to deliver together",
+      "observation": "Toyota began its G21 project in 1993 and formed a battery joint venture in 1996. The Prius launched in 1997. By June 2013 Toyota reported over three million cumulative Prius sales worldwide.",
+      "hypothesis": "Developing components and supplier capabilities ahead of mass demand could shorten the time needed to scale successive generations.",
+      "rival": "An established manufacturing base, distribution and later redesigns could account for sales. Cumulative volume leaves the return on early development uncertain.",
+      "sources": [
+        {
+          "title": "Toyota, Development of Prius and Hybrid Strategy",
+          "url": "https://www.toyota-global.com/company/history_of_toyota/75years/text/leaping_forward_as_a_global_corporation/chapter4/section8/item1_a.html",
+          "kind": "participant"
+        },
+        {
+          "title": "Toyota, Worldwide Prius Sales Top 3-Million Mark",
+          "url": "https://global.toyota/en/detail/71735",
+          "kind": "participant"
+        }
+      ]
+    },
+    {
+      "name": "MTN Nigeria’s first licensing round",
+      "year": 2001,
+      "market": "Nigeria",
+      "region": "Africa",
+      "outcome": "uptake",
+      "path": "Early positioning / Preparing for a threshold / Limited windows / Access closes between rounds of admission",
+      "observation": "MTN was among three operators licensed for GSM in 2001. A fourth was licensed in September 2002. MTN reports reaching 500,000 Nigerian subscribers in 2002 and one million active subscribers in 2003.",
+      "hypothesis": "Joining the first licensing round let an operator build a customer base while later applicants still awaited entry.",
+      "rival": "Sparse fixed-line access gave several entrants room to grow. Falling prices and later competition could erode any early advantage.",
+      "sources": [
+        {
+          "title": "International Telecommunication Union, Nigeria licensing case study",
+          "url": "https://www.itu.int/ITU-D/treg/case_studies/licensing/nigeria_cs.pdf#page=8",
+          "kind": "public"
+        },
+        {
+          "title": "MTN Group, Integrated Report 2023, milestones",
+          "url": "https://mtn-investor.com/reporting-suite/pdf/MTN_FY23_Integrated_Report.pdf#page=8",
+          "kind": "participant"
+        }
+      ]
+    },
+    {
+      "name": "Zespri SunGold’s unexpected role",
+      "year": 2010,
+      "market": "New Zealand and export markets",
+      "region": "Oceania",
+      "outcome": "sales",
+      "path": "Early positioning / Keeping options open / Reversible preparation / An early trial preserves the ability to respond to a shock",
+      "observation": "Zespri initially licensed SunGold to a few growers in 2010. After disease damaged the main gold variety, it expanded licensing in 2012. Sales exceeded 27 million trays of SunGold in 2015/16.",
+      "hypothesis": "Having another variety ready for limited release let growers switch years sooner than if development had started after the disruption.",
+      "rival": "The initial aim was to extend the selling season. The value in a crisis was fortuitous, and growers also received favorable access to replacement licenses.",
+      "sources": [
+        {
+          "title": "Zespri, Our history",
+          "url": "https://www.zespri.com/en-NZ/our-history",
+          "kind": "participant"
+        },
+        {
+          "title": "New Zealand Crown, opening submissions in the kiwifruit claim, paragraphs 194–196",
+          "url": "https://www.mpi.govt.nz/dmsdocument/20384/direct#page=63",
+          "kind": "public"
+        }
+      ]
+    },
+    {
+      "name": "Better Place’s battery exchange network",
+      "year": 2013,
+      "market": "Israel",
+      "region": "Asia",
+      "outcome": "setback",
+      "path": "Early positioning / Preparing for a threshold / Long lead times / Early coverage makes later adoption possible",
+      "observation": "Better Place opened 31 stations in Israel and sold about 900 electric cars there after sales began in 2012. In May 2013 it asked a court to appoint a liquidator.",
+      "hypothesis": "Building coverage before widespread adoption could reassure drivers about range and give the network a head start as demand grew.",
+      "rival": "Only specially designed cars could use the stations. Limited compatibility could have constrained use even with a later launch.",
+      "sources": [
+        {
+          "title": "Policy and Society, Entrepreneurial failure in the transition to electric vehicles",
+          "url": "https://academic.oup.com/policyandsociety/article/36/4/595/6401205",
+          "kind": "academic"
+        }
+      ]
+    },
+    {
+      "name": "Small change in Busia shops",
+      "year": 2009,
+      "market": "Western Kenya",
+      "region": "Africa",
+      "outcome": "profit",
+      "path": "Bottlenecks and scarce capacity / Critical inputs / Essential inputs / A scarce input holds up otherwise ready work",
+      "observation": "A 2009–2011 study of 508 small firms found that over half initially reported losing a sale in the previous week for want of change. Researchers estimated that behavior changes following surveys and feedback raised profits by 5–10%.",
+      "hypothesis": "A missing input at the point of payment could prevent an otherwise agreed sale. Keeping more change available could release those sales.",
+      "rival": "The surveys themselves drew attention to losses. Owners could adjust without paying a supplier, and some recovered sales might come from neighboring shops.",
+      "sources": [
+        {
+          "title": "J-PAL, Credit, Change, and Lost Sales in Kenya",
+          "url": "https://www.povertyactionlab.org/evaluation/credit-change-and-lost-sales-field-experiment-among-firms-kenya",
+          "kind": "academic"
+        }
+      ]
+    },
+    {
+      "name": "Management practices in Indian weaving plants",
+      "year": 2013,
+      "market": "Maharashtra, India",
+      "region": "Asia",
+      "outcome": "scale",
+      "path": "Cost and productivity / Input requirements / Yield and quality / Better yield reduces waste per accepted result",
+      "observation": "A randomized study published in 2013 estimated a first-year productivity gain of 17% following management support. Defects and inventories fell. Only half the firms initially approached agreed to commit management time to free consulting.",
+      "hypothesis": "Detecting recurring defects and changing routine work could reduce the inputs needed per acceptable unit.",
+      "rival": "The intervention combined several changes. The contribution of any one practice and willingness to pay a commercial fee remain uncertain.",
+      "sources": [
+        {
+          "title": "J-PAL, Supporting firm growth through consulting and business training",
+          "url": "https://www.povertyactionlab.org/policy-insight/supporting-firm-growth-through-consulting-and-business-training",
+          "kind": "academic"
+        },
+        {
+          "title": "Stanford King Center, Management intervention has lasting impact on firm performance",
+          "url": "https://kingcenter.stanford.edu/news/management-intervention-has-lasting-impact-firm-performance",
+          "kind": "academic"
+        }
+      ]
+    },
+    {
+      "name": "Nanchang business meetings",
+      "year": 2013,
+      "market": "Jiangxi, China",
+      "region": "Asia",
+      "outcome": "profit",
+      "path": "Matching and trade / Counterparty search / Fragmented supply / Small providers lack direct access to buyers",
+      "observation": "In a randomized study starting in 2013, young firms invited to regular meetings gained new business partners. Researchers estimated an 8.1% revenue gain and a significant profit increase. Gains persisted a year after the meetings ended.",
+      "hypothesis": "Repeated introductions could help small firms find clients they would otherwise miss.",
+      "rival": "Managers also shared knowledge. Some benefits could come from learning, and the experiment does not establish a viable fee for an organizer.",
+      "sources": [
+        {
+          "title": "Cai and Szeidl, Interfirm Relationships and Business Performance",
+          "url": "https://www.nber.org/papers/w22951",
+          "kind": "academic"
+        },
+        {
+          "title": "J-PAL, Interfirm Relationships and Business Performance in China",
+          "url": "https://www.povertyactionlab.org/evaluation/interfirm-relationships-and-business-performance-china",
+          "kind": "academic"
+        }
+      ]
+    }
+  ]
+}

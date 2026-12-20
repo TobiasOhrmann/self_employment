@@ -1,0 +1,177 @@
+[
+  {
+    "id": "a",
+    "niche": "Finance and insurance / Payments and transfers / Money transfers / Mobile money transfers",
+    "market": "Kenya",
+    "cutoff": "2006-12-31",
+    "evidence": [
+      {
+        "id": "e1",
+        "date": "2006",
+        "observation": "Between June 2005 and June 2006 mobile subscriptions increased 40.6% to about 6.48 million, versus growth of 7.9% in fixed lines.",
+        "url": "https://www.centralbank.go.ke/uploads/1493736122_2006%20Annual%20Report.pdf#page=27"
+      },
+      {
+        "id": "e2",
+        "date": "2005",
+        "observation": "A microfinance pilot tested phone balances funded via airtime dealers. Possible uses included loan repayment, transfers and cash redemption. The report noted a large dealer network and limited banking infrastructure.",
+        "url": "https://www.vodafone.com/content/dam/vodcom/sustainability/pdfs/2004-05_vodafonecr.pdf#page=19"
+      },
+      {
+        "id": "e3",
+        "date": "2006",
+        "observation": "Tourism increased 17.4% in fiscal 2005/06.",
+        "url": "https://www.centralbank.go.ke/uploads/1493736122_2006%20Annual%20Report.pdf"
+      }
+    ],
+    "holdout": {
+      "signal": [
+        "mobile",
+        "phone",
+        "cellular",
+        "airtime"
+      ],
+      "mechanism": [
+        [
+          "remit",
+          "transfer",
+          "send money",
+          "send funds"
+        ],
+        [
+          "dealer",
+          "cash",
+          "agent",
+          "journey",
+          "travel",
+          "distance",
+          "local",
+          "nearby"
+        ]
+      ],
+      "rival": [
+        "microfinance",
+        "loan"
+      ],
+      "outcome": "Safaricom reported KSh 11.8 billion in M-Pesa revenue for FY2011. The network operator's sales do not establish achievable income for a local founder.",
+      "date": "2011",
+      "url": "https://www.safaricom.co.ke/images/Investorrelation/FY_11PressCommentaryAnnualResults.pdf#page=1"
+    }
+  },
+  {
+    "id": "b",
+    "niche": "Finance and insurance / Payments and transfers / Money transfers / Mobile money transfers",
+    "market": "South Africa",
+    "cutoff": "2010-07-31",
+    "evidence": [
+      {
+        "id": "e1",
+        "date": "2010-03-30",
+        "observation": "A network operator and a bank announced a planned domestic phone transfer service for users without bank accounts.",
+        "url": "https://www.vodacom.com/news-article.php?articleID=563&pid=press-releases"
+      },
+      {
+        "id": "e2",
+        "date": "2010-07-01",
+        "observation": "An established supermarket chain charged R9.99 per transfer and reported 115% more transfers in its half-year comparison. A second retailer began charging R9.90 at selected stores.",
+        "url": "https://iol.co.za/business-report/companies/2010-07-01-spar-offers-money-transfer-kiosks/"
+      },
+      {
+        "id": "e3",
+        "date": "2006-04-27",
+        "observation": "Supermarket branches already offered cash transfers to people without bank accounts in 2006.",
+        "url": "https://iol.co.za/news/south-africa/2006-04-27-top-retail-outlet-offering-money-transfers/"
+      }
+    ],
+    "holdout": {
+      "signal": [
+        "transfer",
+        "remit",
+        "send money"
+      ],
+      "mechanism": [
+        [
+          "transfer",
+          "remit",
+          "cash"
+        ],
+        [
+          "retail",
+          "shop",
+          "store",
+          "supermarket",
+          "grocery"
+        ]
+      ],
+      "rival": [
+        "retail",
+        "supermarket",
+        "store",
+        "shop",
+        "grocery"
+      ],
+      "outcome": "Vodacom discontinued M-Pesa in South Africa in 2016, citing insufficient scale prospects and existing inclusion. Retail competition was a contemporaneous rival explanation, not a proven single cause.",
+      "date": "2016-05-09",
+      "url": "https://www.vodacom.com/news-article.php?articleID=3268"
+    }
+  },
+  {
+    "id": "c",
+    "niche": "Transport and logistics / Air transport / Airline operations / Time-critical air cargo",
+    "market": "Ethiopia and international routes",
+    "cutoff": "2020-03-20",
+    "evidence": [
+      {
+        "id": "e1",
+        "date": "2020-03-20",
+        "observation": "Ethiopia announced temporary flight suspensions affecting 30 countries. A shipment of medical supplies was expected for onward distribution.",
+        "url": "https://ambaddisabeba.esteri.it/en/news/dall_ambasciata/2020/03/covid-19-comunicato-stampa-del_0-2/"
+      },
+      {
+        "id": "e2",
+        "date": "2020-03-20",
+        "observation": "Industry groups reported rising reliance on dedicated freighters as passenger networks shut down. IATA counted over 185,000 passenger flight cancellations globally since late January.",
+        "url": "https://www.freightwaves.com/news/industry-asks-for-looser-all-cargo-flight-rules-during-pandemic"
+      },
+      {
+        "id": "e3",
+        "date": "2020-03-20",
+        "observation": "The same committee announced a fourteen-day quarantine for passengers entering Ethiopia.",
+        "url": "https://ambaddisabeba.esteri.it/en/news/dall_ambasciata/2020/03/covid-19-comunicato-stampa-del_0-2/"
+      }
+    ],
+    "holdout": {
+      "signal": [
+        "flight",
+        "passenger",
+        "aircraft",
+        "airline"
+      ],
+      "mechanism": [
+        [
+          "idle",
+          "unused",
+          "grounded",
+          "passenger",
+          "repurpos",
+          "convert"
+        ],
+        [
+          "cargo",
+          "freight",
+          "shipments"
+        ]
+      ],
+      "rival": [
+        "freighter",
+        "rate",
+        "price",
+        "exchange",
+        "existing fleet"
+      ],
+      "outcome": "The airline reported converting 22 passenger aircraft by April 2020. Conversion-specific profit remains unknown.",
+      "date": "2020-04",
+      "url": "https://corporate.ethiopianairlines.com/docs/default-source/what-s-up-%40-et-monthly-newsletter/whats-up-%40-et-april-2020.pdf#page=8"
+    }
+  }
+]

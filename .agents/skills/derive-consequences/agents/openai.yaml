@@ -1,0 +1,3 @@
+interface:
+  display_name: "Derive Consequences"
+  short_description: "Trace direct and indirect effects of a selected signal"

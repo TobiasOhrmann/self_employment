@@ -1,0 +1,3 @@
+interface:
+  display_name: "Assess Signal Substantiality"
+  short_description: "Score magnitude, persistence, reach and evidence quality"

@@ -1,0 +1,17 @@
+[project]
+name = "self-employment"
+version = "0.1.0"
+description = "Generate and assess sustainable business ideas from observed market changes."
+requires-python = ">=3.11"
+dependencies = [
+    "streamlit>=1.52,<2",
+]
+
+[dependency-groups]
+dev = ["ruff>=0.14,<1"]
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 105

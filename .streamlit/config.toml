@@ -1,0 +1,22 @@
+[server]
+address = "127.0.0.1"
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#0B705E"
+linkColor = "#096252"
+backgroundColor = "#F5F7F6"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#18322F"
+borderColor = "#D5E0DC"
+dataframeHeaderBackgroundColor = "#E8F0EC"
+codeBackgroundColor = "#EFF4F1"
+showWidgetBorder = true
+baseRadius = "0.65rem"
+buttonRadius = "0.55rem"

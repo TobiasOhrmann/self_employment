@@ -1,0 +1,147 @@
+{
+  "type": "object",
+  "properties": {
+    "signals": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string"
+          },
+          "observation": {
+            "type": "string"
+          },
+          "affected": {
+            "type": "string"
+          },
+          "horizon": {
+            "type": "string"
+          },
+          "uncertainty": {
+            "type": "string"
+          },
+          "origin": {
+            "type": "object",
+            "properties": {
+              "family": {
+                "type": "string"
+              },
+              "url": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "family",
+              "url"
+            ],
+            "additionalProperties": false
+          },
+          "evidence_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "maxItems": 6
+          }
+        },
+        "required": [
+          "title",
+          "observation",
+          "affected",
+          "horizon",
+          "uncertainty",
+          "origin",
+          "evidence_ids"
+        ],
+        "additionalProperties": false
+      },
+      "maxItems": 8
+    },
+    "coverage": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string"
+          },
+          "reason": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "status",
+          "reason"
+        ],
+        "additionalProperties": false
+      },
+      "maxItems": 30
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string"
+          },
+          "family": {
+            "type": "string"
+          },
+          "published": {
+            "type": "string"
+          },
+          "observed": {
+            "type": "string"
+          },
+          "geography": {
+            "type": "string"
+          },
+          "fact": {
+            "type": "string"
+          },
+          "baseline": {
+            "type": "string"
+          },
+          "unit": {
+            "type": "string"
+          },
+          "event": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "url",
+          "family",
+          "published",
+          "observed",
+          "geography",
+          "fact",
+          "baseline",
+          "unit",
+          "event"
+        ],
+        "additionalProperties": false
+      },
+      "maxItems": 24
+    }
+  },
+  "required": [
+    "signals",
+    "coverage",
+    "evidence"
+  ],
+  "additionalProperties": false
+}

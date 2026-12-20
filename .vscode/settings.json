@@ -1,0 +1,16 @@
+{
+    "terminal.integrated.profiles.windows": {
+        "Self-employment (.venv)": {
+            "path": "pwsh.exe",
+            "args": [
+                "-NoExit",
+                "-File",
+                "${workspaceFolder}\\.venv\\Scripts\\Activate.ps1"
+            ],
+            "icon": "terminal-powershell"
+        }
+    },
+    "terminal.integrated.defaultProfile.windows": "Self-employment (.venv)",
+    "terminal.integrated.cwd": "${workspaceFolder}",
+    "python.defaultInterpreterPath": "${workspaceFolder}/.venv"
+}

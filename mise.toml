@@ -1,0 +1,23 @@
+[tools]
+# The standalone codex.exe archive omits the host needed for live web search.
+"github:openai/codex" = { version = "rust-v0.179.0", asset_pattern = "codex-package-x86_64-pc-windows-msvc.tar.gz" }
+uv = "0.10.7"
+
+[env]
+PYTHONUTF8 = "1"
+
+[tasks.setup]
+description = "Create .venv and install locked dependencies"
+run = "uv sync --locked"
+
+[tasks.ui]
+description = "Open the local screening workspace"
+run = "uv run --locked python -m streamlit run app/main.py"
+
+[tasks.test]
+description = "Run offline tests with simulated research"
+run = "uv run --locked python -m unittest discover -s tests"
+
+[tasks.check]
+description = "Check Python code and run the offline suite"
+run = ["uv run --locked ruff check", "mise run test"]

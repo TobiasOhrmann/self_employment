@@ -1,0 +1,3350 @@
+{
+  "metadata": {
+    "title": "Business idea categories for self-employment",
+    "language": "en",
+    "levels": [
+      "category",
+      "family",
+      "group",
+      "type"
+    ],
+    "counts": {
+      "categories": 18,
+      "families": 103,
+      "groups": 404,
+      "types": 1918
+    },
+    "scope": "Each path describes a promise to a payer or a source of return. Classify the offer independently of the industry where the need arises and the opportunity pattern that explains it. A business can combine several offers.",
+    "coverage": "Original working taxonomy. The aim is one primary path per offer, with broad coverage across sectors. The leaves are representative business types. Some hybrids require judgment and new types may need to be added.",
+    "companion": {
+      "file": "industries.json",
+      "industry_question": "Where is a change happening and whom does it affect?",
+      "opportunity_file": "business_opportunities.json",
+      "opportunity_question": "What condition makes action worthwhile?",
+      "idea_question": "What could be supplied, performed, made available or owned to create lasting value?",
+      "use": "An offer can be a starting point on its own. A domain-specific deliverable describes what is sold, without prescribing the customer's industry or the reason for demand. An identical label in another catalogue has no effect on a selection."
+    },
+    "classification": {
+      "unit": "One separable promise to one payer, or one source of return on capital. Classify from the perspective of the business being considered.",
+      "rules": [
+        "Describe who receives what, who pays and what triggers payment. Separate independently purchasable offers and distinct revenue streams, including both sides of a platform.",
+        "For an inseparable bundle, choose what the buyer would most miss if removed. If still tied, use the primary contractual obligation, then the part responsible for the largest share of the expected gross margin. Mark assumptions.",
+        "Use the category index to choose one primary category. Follow the main function down the tree. Prefer the most specific applicable group over a general one. Classify a complete system by its main purpose and a separately sold part by its own function.",
+        "For a license, subscription or commission, identify the underlying benefit first. A work, method, design or executable keeps its category across delivery channels. Use commercial rights for a transfer of intellectual property ownership or a standalone entitlement.",
+        "For retained property, distinguish use or utility output from returns on financial claims or appreciation. Separate rent, asset management fees and eventual gains if they are independently material.",
+        "If the payer or deliverable is unclear, record the missing fact before assigning a path. For a genuine coverage gap, record the nearest parent and propose a new type. Do not count the same offer under multiple paths."
+      ],
+      "path_format": "Use the four labels in order, joined by ' / '. Examples below use the same path format.",
+      "within_category_ties": [
+        "Use the controlling mechanism for a technical operation and the objective for a multistep workflow.",
+        "For software with multiple capabilities, use the primary task the customer selects it for. A probabilistic time series forecaster belongs with time series forecasting. A separate tool that calibrates uncertainty in existing forecasts belongs with calibration.",
+        "For tangible goods, use the state at sale. Distinguish bulk input, functional component, finished article and completed site. Dedicated uses such as protective footwear take precedence over general apparel.",
+        "For media, use the primary work and format sold. A paid recording, a ticket, a course and an advertiser's placement can all come from the same production.",
+        "For services, distinguish judgment, independent verification, practical execution and management of an ongoing responsibility. Classify by the contracted result even when payment is hourly."
+      ]
+    },
+    "secondary_dimensions": {
+      "use": "Optional descriptors of the same offer. Pick the applicable values independently. They do not create extra tree paths.",
+      "innovation": [
+        "New scientific principle",
+        "New technical implementation",
+        "Improved performance or cost",
+        "New combination of existing capabilities",
+        "Adaptation for an underserved group",
+        "Established offering"
+      ],
+      "origin": [
+        "Created in-house",
+        "Made by a partner",
+        "Purchased for resale",
+        "Recovered or refurbished",
+        "Licensed from a third party",
+        "Owned or leased for operation",
+        "Acquired as an investment"
+      ],
+      "delivery": [
+        "Physical delivery",
+        "On site",
+        "Remote human service",
+        "Self-service digital access",
+        "Embedded in another offering",
+        "Hybrid delivery"
+      ],
+      "payment_basis": [
+        "Sale price",
+        "Project fee",
+        "Time-based fee",
+        "Retainer",
+        "Subscription",
+        "Rent or lease payment",
+        "Metered usage",
+        "Royalty",
+        "Commission",
+        "Advertising fee",
+        "Performance payment",
+        "Shared savings",
+        "Interest or spread",
+        "Premium",
+        "Profit distribution",
+        "Capital gain",
+        "Grant or patron support"
+      ],
+      "payer": [
+        "Individual or household",
+        "Business",
+        "Public institution",
+        "Nonprofit or cooperative",
+        "Sponsor or donor",
+        "Investor or capital market"
+      ],
+      "role_of_ai": [
+        "Research",
+        "Design",
+        "Testing",
+        "Operations",
+        "Customer-facing capability"
+      ],
+      "capital_needs": [
+        "Limited equipment or working capital",
+        "Specialized equipment or inventory",
+        "Major infrastructure or property",
+        "Capital or reserves committed to financial risk"
+      ]
+    },
+    "project_screen": {
+      "instructions": "AGENTS.md",
+      "status": "These are categories and illustrative questions. A place in the tree does not establish a trend, legal permission, commercial viability or ethical suitability.",
+      "policy": "instructions/policy.md",
+      "founder": "instructions/founder.md",
+      "owned_assets": "Check professional permissions and rights. Include financing, downtime, maintenance, replacement, end-of-life costs and downside risk."
+    },
+    "category_index": [
+      {
+        "category": "Processes and methods",
+        "types": 161,
+        "inclusion_test": "The buyer can repeat a procedure or implement a rule to produce a result.",
+        "boundary": "Use the dominant mechanism for a single operation and the overall objective for an integrated workflow. A formula stating what goes into a material is a specification. Performing the process on a customer's material is physical work.",
+        "question_to_test": "If input quality becomes more variable, would an operator pay for a procedure that keeps output quality stable with fewer rejected batches?"
+      },
+      {
+        "category": "Designs and specifications",
+        "types": 138,
+        "inclusion_test": "The buyer receives a definition of what to build, make, organize or comply with.",
+        "boundary": "Use designs for a plan, formula, pattern or standard, including commissioned designs. Use methods for the sequence of actions, creative works for expression and physical goods for the built object.",
+        "question_to_test": "If more components enter a second life, would fabricators pay for adaptable interface designs that let them reuse parts safely?"
+      },
+      {
+        "category": "Software and computational tools",
+        "types": 121,
+        "inclusion_test": "The buyer can run an executable function, model, workflow or application on chosen inputs.",
+        "boundary": "Include standard, hosted and commissioned software that buyers run independently. Use information for precomputed results, methods for a non-executable algorithm and creative works for games bought as entertainment. Supplying engineering capacity or taking responsibility for the workflow is managed work.",
+        "question_to_test": "If more loads become flexible, would an operator pay to recalculate feasible schedules whenever demand or prices change?"
+      },
+      {
+        "category": "Data and information products",
+        "types": 79,
+        "inclusion_test": "The buyer consumes factual observations, reference material, a prepared analysis or educational content.",
+        "boundary": "Classify by the information delivered, even through an API. A bespoke expert judgment for a particular decision is advice. Using a tool to generate one's own results is software. Teaching with feedback is instruction.",
+        "question_to_test": "As asset fleets age, would repair businesses pay for a regularly updated parts compatibility database?"
+      },
+      {
+        "category": "Creative works and media",
+        "types": 95,
+        "inclusion_test": "The buyer values a particular expressive work, performance recording, game or reusable creative asset.",
+        "boundary": "The work takes priority over its physical or digital carrier and how it is licensed. Live attendance belongs to experiences, commissioned processing of an existing work to operations, and a production blueprint to designs.",
+        "question_to_test": "If an underserved audience starts organizing its own events, would listeners pay for recordings in the emerging style?"
+      },
+      {
+        "category": "Physical goods and structures",
+        "types": 502,
+        "inclusion_test": "The buyer takes ownership of a tangible good, living product, plot or completed structure.",
+        "boundary": "Include new, resold and refurbished items. Classify by the unit sold and its primary use. Use the content category for an artistic or factual work, physical work for labor on customer property and assets for retained rental property.",
+        "question_to_test": "If customers keep footwear longer, would they pay for shoes designed for repeated repair?"
+      },
+      {
+        "category": "Income-producing assets and infrastructure",
+        "types": 114,
+        "inclusion_test": "The operator retains control of a scarce asset or contracted capacity and sells occupancy, use, availability or metered utility output.",
+        "boundary": "Include owned and leased assets. A plant delivering electricity qualifies. A factory selling finished goods belongs to goods. Managing someone else's plant for a fee is an operation. Holding shares for dividends is an investment.",
+        "question_to_test": "If electricity use shifts toward midday, would a long-term buyer contract justify owning a solar park after financing, maintenance and end-of-life costs?"
+      },
+      {
+        "category": "Professional advice and research",
+        "types": 70,
+        "inclusion_test": "The buyer commissions an investigation, interpretation or recommendation for a particular decision.",
+        "boundary": "Use assurance for an independent test or attestation, a design for a buildable specification, information for a reusable publication and operations when the provider implements the decision.",
+        "question_to_test": "If buyers face more competing retrofit choices, would they pay for a decision study using their own building and cost data?"
+      },
+      {
+        "category": "Testing, verification and assurance",
+        "types": 46,
+        "inclusion_test": "The buyer needs measurements, an inspection, evidence of conformity or a trusted independent verdict.",
+        "boundary": "A published dataset is information. A protocol others can adopt is a method. Interpreting a failure and advising what to change is professional research. Patient care stays under health.",
+        "question_to_test": "If used equipment changes hands more often, would buyers pay for an independent condition test before accepting it?"
+      },
+      {
+        "category": "Physical work and logistics",
+        "types": 107,
+        "inclusion_test": "The provider changes, installs, maintains, protects, stores or moves physical property, materials or passengers.",
+        "boundary": "The payer buys the completed task. Use goods for a newly supplied article, assets for unstaffed access, operations for coordinating contractors and personal services for care of people or animals.",
+        "question_to_test": "If equipment makers stop stocking older assemblies, would operators pay to restore the parts they already own?"
+      },
+      {
+        "category": "Managed business and technical operations",
+        "types": 108,
+        "inclusion_test": "The provider takes responsibility for a workflow, a support function, specified labor capacity or the execution of a project.",
+        "boundary": "Include one-time and recurring work. Use software for a finished executable, advice for a recommendation, physical work for hands-on tasks and intermediation for placing people with another employer.",
+        "question_to_test": "If reporting obligations change frequently, would a cooperative pay an external team to maintain its data and submit the required reports?"
+      },
+      {
+        "category": "Health, care and personal services",
+        "types": 59,
+        "inclusion_test": "The immediate result is care, treatment, assistance or personal wellbeing for a person or animal.",
+        "boundary": "Use education for developing a skill, physical work for cleaning a dwelling and experiences for leisure participation. A place to live with essential personal support belongs here.",
+        "question_to_test": "If family caregivers have less flexibility at work, would households or institutions fund reliable short periods of respite care?"
+      },
+      {
+        "category": "Teaching, coaching and training",
+        "types": 58,
+        "inclusion_test": "The provider helps learners gain a skill or capability through instruction, practice, supervision or feedback.",
+        "boundary": "Use information for self-study materials, software for a standalone practice tool, assurance for an independent exam and experiences when participation is the main purpose.",
+        "question_to_test": "If technicians increasingly work with sensor data, would employers fund supervised practice interpreting uncertain measurements?"
+      },
+      {
+        "category": "Experiences and communities",
+        "types": 58,
+        "inclusion_test": "The customer buys attendance, hospitality, participation, relationships within a group or a hosted experience.",
+        "boundary": "Use assets for bare access to a facility, education for a planned learning outcome, creative works for recordings and intermediation for arranging a particular introduction.",
+        "question_to_test": "If an online music community grows locally, would members pay to attend small live performances or recurring listening sessions?"
+      },
+      {
+        "category": "Intermediation and representation",
+        "types": 69,
+        "inclusion_test": "The provider brings parties together, acts for a client, resolves a dispute or administers a transaction between parties.",
+        "boundary": "Matchmaking and brokerage belong here. A merchant who owns the goods being resold supplies goods. Promoting an offer to an audience is advertising. Assuming default risk is finance.",
+        "question_to_test": "If surplus components accumulate at small workshops, would buyers or sellers pay an intermediary to match compatible lots?"
+      },
+      {
+        "category": "Advertising and audience access",
+        "types": 39,
+        "inclusion_test": "The payer buys visibility, association, promotion or qualified audience responses.",
+        "boundary": "Classify the advertiser's purchase separately from what readers or attendees buy. Use operations for managing a campaign, creative works for making the advertisement and intermediation for arranging the transaction itself.",
+        "question_to_test": "If buyers gather around a specialist publication, would relevant suppliers pay for clearly labeled placements without compromising editorial independence?"
+      },
+      {
+        "category": "Capital and risk bearing",
+        "types": 44,
+        "inclusion_test": "Returns come from lending principal, holding a financial claim, bearing a defined risk or realizing appreciation.",
+        "boundary": "Classify a passive holding by the return sought. Use assets for direct operating or rental income, goods for ordinary inventory sales and intermediation for arranging financing without providing it.",
+        "question_to_test": "If otherwise viable repair businesses lack working capital, could financing orders on fair terms support customers and cover defaults and funding costs?"
+      },
+      {
+        "category": "Commercial rights and enterprises",
+        "types": 50,
+        "inclusion_test": "The buyer acquires control of exploitation rights, a standalone entitlement, a transferable commercial position or an operating business.",
+        "boundary": "A license to use a process or work stays with the underlying offer. An assignment of ownership, or a franchise combining rights and an operating system, belongs here. A claim to cash flow alone belongs to capital.",
+        "question_to_test": "If more owners retire without successors, could an operating business be transferred with its customer commitments and staff continuity intact?"
+      }
+    ],
+    "classification_examples": [
+      {
+        "offer": "License a new chemical separation process based on selective precipitation.",
+        "path": "Processes and methods / Chemical processes / Chemical separation and purification / Selective precipitation methods"
+      },
+      {
+        "offer": "License a physical process for recovering industrial waste heat.",
+        "path": "Processes and methods / Physical processes / Heat and energy transfer / Waste heat recovery methods"
+      },
+      {
+        "offer": "Supply a non-executable mathematical rule for predicting time series.",
+        "path": "Processes and methods / Mathematical methods / Inference and prediction methods / Time series forecasting methods"
+      },
+      {
+        "offer": "Sell the pattern from which a manufacturer can cut a shoe upper.",
+        "path": "Designs and specifications / Consumer product designs and patterns / Apparel and accessory patterns / Footwear patterns"
+      },
+      {
+        "offer": "Sell a material recipe specifying the proportions of a polymer blend.",
+        "path": "Designs and specifications / Material specifications and formulations / Bulk material compositions / Polymer blend specifications"
+      },
+      {
+        "offer": "Give a utility a data science application that forecasts demand from its own inputs.",
+        "path": "Software and computational tools / Data science and mathematical software / Prediction and estimation / Time series forecasting tools"
+      },
+      {
+        "offer": "Sell a daily forecast of regional demand through a subscription API.",
+        "path": "Data and information products / Derived indicators and intelligence / Forecast publications / Demand forecasts"
+      },
+      {
+        "offer": "Release a music album on vinyl and streaming services.",
+        "path": "Creative works and media / Music and audio works / Recorded music / Music albums"
+      },
+      {
+        "offer": "Manufacture and sell a new everyday shoe with a replaceable sole.",
+        "path": "Physical goods and structures / Clothing, footwear and accessories / Footwear and shoe accessories / Shoes"
+      },
+      {
+        "offer": "Buy solar panels wholesale and resell them to installers.",
+        "path": "Physical goods and structures / Energy, water and resource recovery equipment / Energy generation equipment / Solar panels"
+      },
+      {
+        "offer": "Sell a completed solar park as physical infrastructure.",
+        "path": "Physical goods and structures / Land, completed buildings and civil works / Utility and environmental infrastructure / Completed renewable power plants"
+      },
+      {
+        "offer": "Own apartments and receive rent from tenants.",
+        "path": "Income-producing assets and infrastructure / Real estate and land / Housing rentals / Apartment rentals"
+      },
+      {
+        "offer": "Retain a solar park and sell its electricity under a long-term contract.",
+        "path": "Income-producing assets and infrastructure / Energy assets / Electricity generation / Solar parks"
+      },
+      {
+        "offer": "Rent out a laboratory spectrometer by the hour for customers to use themselves.",
+        "path": "Income-producing assets and infrastructure / Equipment and mobile assets / Specialist equipment access / Laboratory instrument rentals"
+      },
+      {
+        "offer": "Investigate why a particular supplier's forecasts have become unreliable.",
+        "path": "Professional advice and research / Quantitative analysis for a specific decision / Commissioned statistical investigations / Forecast error investigations"
+      },
+      {
+        "offer": "Perform a calibration and document the result for an instrument owner.",
+        "path": "Testing, verification and assurance / Measurements and testing / Metrology and surveys / Instrument calibration"
+      },
+      {
+        "offer": "Use a proprietary process to recover material from feedstock the client owns.",
+        "path": "Physical work and logistics / Contract processing and production / Material processing for customers / Contract separation and recovery"
+      },
+      {
+        "offer": "Repair the customer's worn shoes.",
+        "path": "Physical work and logistics / Maintenance, repair and recovery / Restoration of objects / Footwear repair"
+      },
+      {
+        "offer": "Take responsibility for a utility's recurring forecasting workflow.",
+        "path": "Managed business and technical operations / Computing and managed analytics / Analytical operations / Managed forecasting workflows"
+      },
+      {
+        "offer": "Operate a solar park on behalf of its owner for a management fee.",
+        "path": "Managed business and technical operations / Supply and asset management / Asset operations / Renewable plant operations for owners"
+      },
+      {
+        "offer": "Provide scheduled relief to a family caregiver.",
+        "path": "Health, care and personal services / Daily support and social care / Assisted living / Respite care"
+      },
+      {
+        "offer": "Teach a live workshop on forecasting and give feedback on participants' models.",
+        "path": "Teaching, coaching and training / Professional skill development / Scientific and technical training / Data science training"
+      },
+      {
+        "offer": "Sell tickets for an album release concert.",
+        "path": "Experiences and communities / Live arts and entertainment / Performance attendance / Concerts"
+      },
+      {
+        "offer": "Run a marketplace matching owners of idle machinery with renters.",
+        "path": "Intermediation and representation / Property, capacity and travel brokerage / Capacity allocation / Equipment rental marketplaces"
+      },
+      {
+        "offer": "Sell ad slots to sponsors of a music podcast.",
+        "path": "Advertising and audience access / Published advertising inventory / Broadcast and recorded placements / Podcast advertising slots"
+      },
+      {
+        "offer": "Buy shares in a solar infrastructure fund for distributions.",
+        "path": "Capital and risk bearing / Ownership and investment income / Fund and pooled investment holdings / Infrastructure fund holdings"
+      },
+      {
+        "offer": "Purchase the right to receive a share of existing music royalties as an investment.",
+        "path": "Capital and risk bearing / Ownership and investment income / Contractual income claims / Acquired royalty streams"
+      },
+      {
+        "offer": "License a complete branded footwear repair business to local operators.",
+        "path": "Commercial rights and enterprises / Integrated systems and enterprises / Replicable business systems / Franchises"
+      },
+      {
+        "offer": "Assign ownership of a patent covering a separation process to a manufacturer.",
+        "path": "Commercial rights and enterprises / Intellectual property ownership / Technical and design rights / Patent assignments"
+      },
+      {
+        "offer": "Transfer ownership of an album's master recordings to a record label.",
+        "path": "Commercial rights and enterprises / Intellectual property ownership / Copyright and related rights / Master recording ownership transfers"
+      },
+      {
+        "offer": "Deliver a custom application for a client to manage its own stock levels.",
+        "path": "Software and computational tools / Organizational applications / Money and resources / Inventory control software"
+      },
+      {
+        "offer": "Supply developers to work under a client's direction on its inventory application.",
+        "path": "Managed business and technical operations / Computing and managed analytics / Software delivery / Client-directed software engineering work"
+      }
+    ]
+  },
+  "tree": {
+    "Processes and methods": {
+      "Chemical processes": {
+        "Molecular synthesis and conversion": [
+          "Polymerization routes",
+          "Esterification routes",
+          "Mineral carbonation methods",
+          "Chemical depolymerization methods"
+        ],
+        "Chemical separation and purification": [
+          "Selective precipitation methods",
+          "Ion exchange methods",
+          "Selective dissolution methods",
+          "Impurity removal by chemical oxidation"
+        ],
+        "Chemical surface modification": [
+          "Chemical etching methods",
+          "Chemical surface activation methods",
+          "Chemical vapor deposition methods",
+          "Surface grafting methods"
+        ],
+        "Electrochemical conversion": [
+          "Electrolytic metal recovery methods",
+          "Electroplating methods",
+          "Anodizing methods",
+          "Electropolishing methods"
+        ],
+        "Chemical treatment and stabilization": [
+          "Water softening methods",
+          "Chemical neutralization methods",
+          "Mineral stabilization methods",
+          "Chemical surface cleaning methods"
+        ]
+      },
+      "Physical processes": {
+        "Thermal and phase change processes": [
+          "Heat treatment cycles",
+          "Controlled freezing methods",
+          "Thermal drying methods",
+          "Crystal growth methods"
+        ],
+        "Separation by physical properties": [
+          "Distillation methods",
+          "Membrane separation methods",
+          "Physical adsorption methods",
+          "Magnetic separation methods",
+          "Liquid extraction methods",
+          "Gravity settling and flotation methods"
+        ],
+        "Heat and energy transfer": [
+          "Waste heat recovery methods",
+          "Radiative cooling methods",
+          "Inductive heating methods",
+          "Wireless power transfer methods"
+        ],
+        "Light and sound manipulation": [
+          "Light concentration techniques",
+          "Optical beam shaping techniques",
+          "Acoustic isolation methods",
+          "Sound diffusion techniques"
+        ],
+        "Physical modification of materials": [
+          "Freeze concentration methods",
+          "Mechanical property modification by pressure",
+          "Physical vapor deposition methods",
+          "Laser surface texturing techniques"
+        ]
+      },
+      "Mechanical processes": {
+        "Mechanical material removal": [
+          "Precision milling methods",
+          "Hole drilling methods",
+          "Sheet cutting methods",
+          "Abrasive finishing methods"
+        ],
+        "Material forming and shaping": [
+          "Sheet forming methods",
+          "Extrusion methods",
+          "Powder compaction methods",
+          "Filament winding methods"
+        ],
+        "Joint formation": [
+          "Mechanical fastening techniques",
+          "Interlocking joint assembly methods",
+          "Friction welding methods",
+          "Press fitting methods"
+        ],
+        "Bulk material processing": [
+          "Crushing and grinding methods",
+          "Sieving methods",
+          "Centrifugal separation methods",
+          "Mechanical mixing methods"
+        ]
+      },
+      "Cultivation and ecological management": {
+        "Plant cultivation practices": [
+          "Crop rotation systems",
+          "Intercropping methods",
+          "Canopy training techniques",
+          "Selective forest thinning methods"
+        ],
+        "Soil and water management practices": [
+          "Reduced tillage methods",
+          "Soil erosion prevention methods",
+          "Irrigation scheduling practices",
+          "Managed aquifer recharge methods"
+        ],
+        "Habitat restoration practices": [
+          "Wetland rewetting methods",
+          "Native grassland restoration protocols",
+          "Stream habitat restoration methods",
+          "Reef restoration methods"
+        ]
+      },
+      "Production and resource recovery workflows": {
+        "Integrated manufacturing workflows": [
+          "Additive manufacturing sequences",
+          "Composite layup and curing sequences",
+          "Multistage precision assembly procedures",
+          "Manufacturing line changeover procedures"
+        ],
+        "Construction and installation workflows": [
+          "Modular building assembly sequences",
+          "Building envelope retrofit procedures",
+          "Trenchless pipe installation techniques",
+          "Industrial equipment commissioning procedures"
+        ],
+        "Life extension workflows": [
+          "Preventive maintenance procedures",
+          "In-place repair techniques",
+          "Component refurbishment procedures",
+          "Product remanufacturing sequences"
+        ],
+        "End of use recovery workflows": [
+          "Selective building deconstruction methods",
+          "Product disassembly procedures",
+          "Mixed waste sorting sequences",
+          "Closed-loop material recycling processes"
+        ],
+        "Food processing workflows": [
+          "Shelf life extension processes",
+          "Flavor development processes",
+          "Food texture modification processes",
+          "Ingredient recovery sequences"
+        ]
+      },
+      "Measurement and evaluation methods": {
+        "Observation and measurement procedures": [
+          "Field sampling protocols",
+          "Sensor calibration procedures",
+          "Instrument measurement protocols",
+          "Structured interview techniques"
+        ],
+        "Technical test methods": [
+          "Accelerated aging test protocols",
+          "Nondestructive defect detection methods",
+          "Product performance test protocols",
+          "Equipment compatibility test procedures"
+        ],
+        "Assessment and assurance procedures": [
+          "Quality audit procedures",
+          "Usability evaluation methods",
+          "Environmental life cycle assessment methods",
+          "Social impact evaluation methods",
+          "Learning assessment techniques"
+        ]
+      },
+      "Mathematical methods": {
+        "Inference and prediction methods": [
+          "Missing value estimation techniques",
+          "Causal effect estimation methods",
+          "Time series forecasting methods",
+          "Anomaly detection methods",
+          "Uncertainty quantification methods"
+        ],
+        "Optimization and decision methods": [
+          "Resource allocation algorithms",
+          "Routing algorithms",
+          "Sequencing algorithms",
+          "Multicriteria decision methods",
+          "Optimal stopping rules"
+        ],
+        "Numerical modeling methods": [
+          "Numerical methods for differential equations",
+          "Model order reduction methods",
+          "Spatial discretization methods",
+          "Stochastic simulation methods"
+        ],
+        "Signal and control methods": [
+          "Signal reconstruction methods",
+          "Feature extraction methods",
+          "Feedback control laws",
+          "State estimation methods"
+        ],
+        "Computational procedures": [
+          "Search and indexing algorithms",
+          "Data compression methods",
+          "Geometric reconstruction algorithms",
+          "Data matching algorithms"
+        ]
+      },
+      "Business and organizational procedures": {
+        "Supply and distribution procedures": [
+          "Supplier qualification procedures",
+          "Inventory replenishment policies",
+          "Order fulfillment workflows",
+          "Product return workflows"
+        ],
+        "Customer relationship procedures": [
+          "Customer needs discovery methods",
+          "Sales qualification procedures",
+          "Customer onboarding workflows",
+          "Complaint resolution procedures"
+        ],
+        "Workforce and team practices": [
+          "Staff selection methods",
+          "Shift handover procedures",
+          "Team decision protocols",
+          "Workplace conflict resolution methods"
+        ],
+        "Financial and governance procedures": [
+          "Budget preparation methods",
+          "Cost allocation methods",
+          "Internal approval workflows",
+          "Business continuity procedures"
+        ],
+        "Contract and market mechanisms": [
+          "Auction rules",
+          "Resource sharing rules",
+          "Service priority rules",
+          "Cooperative contribution rules"
+        ]
+      },
+      "Teaching, care and personal practice methods": {
+        "Teaching and facilitation techniques": [
+          "Concept explanation techniques",
+          "Peer instruction methods",
+          "Workshop facilitation methods",
+          "Formative feedback techniques"
+        ],
+        "Individual skill development methods": [
+          "Memory practice methods",
+          "Language immersion methods",
+          "Instrumental music practice methods",
+          "Movement training techniques"
+        ],
+        "Creative practice methods": [
+          "Collaborative composition methods",
+          "Narrative development techniques",
+          "Visual ideation methods",
+          "Improvisation techniques"
+        ],
+        "Care and support practices": [
+          "Assisted communication techniques",
+          "Independent living support routines",
+          "Care coordination protocols",
+          "Peer support methods"
+        ]
+      }
+    },
+    "Designs and specifications": {
+      "Material specifications and formulations": {
+        "Bulk material compositions": [
+          "Alloy compositions",
+          "Composite material specifications",
+          "Glass and ceramic compositions",
+          "Concrete mix designs",
+          "Polymer blend specifications"
+        ],
+        "Functional fluid and surface formulations": [
+          "Paint and coating formulations",
+          "Adhesive formulations",
+          "Sealant formulations",
+          "Industrial lubricant formulations"
+        ],
+        "Household and personal care formulas": [
+          "Cleaning product formulas",
+          "Skin care formulas",
+          "Hair care formulas",
+          "Fragrance compositions"
+        ],
+        "Food and beverage formulations": [
+          "Ingredient blend specifications",
+          "Prepared food recipes",
+          "Beverage recipes",
+          "Animal feed formulations"
+        ]
+      },
+      "Machine and equipment designs": {
+        "Machine element designs": [
+          "Gear profiles",
+          "Bearing designs",
+          "Mechanical seal designs",
+          "Shaft coupling designs"
+        ],
+        "Machine assembly designs": [
+          "Pump designs",
+          "Compressor designs",
+          "Heat exchanger designs",
+          "Turbine designs",
+          "Robotic manipulator designs"
+        ],
+        "Tool and fixture designs": [
+          "Cutting tool geometries",
+          "Mold and die designs",
+          "Workholding fixture designs",
+          "Assembly jig designs"
+        ],
+        "Vehicle and mobility designs": [
+          "Road vehicle designs",
+          "Rail vehicle designs",
+          "Watercraft designs",
+          "Airframe designs",
+          "Spacecraft structural designs"
+        ]
+      },
+      "Electronic and optical hardware designs": {
+        "Electronic component designs": [
+          "Integrated circuit layouts",
+          "Antenna geometries",
+          "Sensor element designs",
+          "Battery cell designs"
+        ],
+        "Electronic assembly designs": [
+          "Power converter circuit designs",
+          "Signal conditioning circuit designs",
+          "Controller board designs",
+          "Battery module designs"
+        ],
+        "Optical assembly designs": [
+          "Lens prescriptions",
+          "Light guide designs",
+          "Mirror array layouts",
+          "Optical filter stack designs"
+        ]
+      },
+      "Industrial and infrastructure plans": {
+        "Industrial facility layouts": [
+          "Production line layouts",
+          "Warehouse layouts",
+          "Laboratory layouts",
+          "Utility piping layouts"
+        ],
+        "Energy system designs": [
+          "Power generation plant designs",
+          "Grid connection designs",
+          "Energy storage system designs",
+          "District heating network designs"
+        ],
+        "Water and waste system designs": [
+          "Water treatment plant designs",
+          "Water distribution network designs",
+          "Drainage network designs",
+          "Material recovery facility designs"
+        ],
+        "Transport and communication network plans": [
+          "Road network layouts",
+          "Rail network layouts",
+          "Cycling network layouts",
+          "Telecommunications network layouts"
+        ]
+      },
+      "Building and spatial designs": {
+        "Land use and landscape plans": [
+          "District master plans",
+          "Site development plans",
+          "Garden layouts",
+          "Habitat corridor plans"
+        ],
+        "Architectural and structural plans": [
+          "Architectural floor plans",
+          "Load-bearing structure designs",
+          "Foundation designs",
+          "Building envelope details"
+        ],
+        "Building services designs": [
+          "Building ventilation plans",
+          "Heating and cooling system designs",
+          "Building electrical plans",
+          "Plumbing layouts"
+        ],
+        "Interior and display designs": [
+          "Interior furnishing schemes",
+          "Retail display layouts",
+          "Exhibition layouts",
+          "Stage set designs"
+        ]
+      },
+      "Consumer product designs and patterns": {
+        "Apparel and accessory patterns": [
+          "Garment cutting patterns",
+          "Footwear patterns",
+          "Bag patterns",
+          "Jewelry designs"
+        ],
+        "Textile structure specifications": [
+          "Weave drafts",
+          "Knitting charts",
+          "Braiding patterns",
+          "Lace construction patterns"
+        ],
+        "Household product designs": [
+          "Furniture plans",
+          "Lighting fixture designs",
+          "Cookware designs",
+          "Tableware designs",
+          "Storage accessory designs"
+        ],
+        "Recreation and personal equipment designs": [
+          "Toy construction plans",
+          "Sports equipment designs",
+          "Musical instrument plans",
+          "Personal mobility aid designs",
+          "Adaptive utensil designs"
+        ]
+      },
+      "Packaging and communication designs": {
+        "Packaging structure designs": [
+          "Folding carton templates",
+          "Bottle and closure designs",
+          "Protective insert designs",
+          "Reusable transit container designs"
+        ],
+        "Publication and document layouts": [
+          "Book layout templates",
+          "Periodical layout systems",
+          "Form layouts",
+          "Presentation slide templates"
+        ],
+        "Information and interaction designs": [
+          "Wayfinding sign systems",
+          "Technical diagram templates",
+          "Control panel layouts",
+          "User interface wireframes"
+        ]
+      },
+      "Service and organizational designs": {
+        "Service structures": [
+          "Customer journey designs",
+          "Service tier specifications",
+          "Service channel designs",
+          "Service area plans"
+        ],
+        "Organization structures": [
+          "Team structures",
+          "Job role specifications",
+          "Decision authority frameworks",
+          "Partnership governance models"
+        ],
+        "Commercial agreement designs": [
+          "Tariff structures",
+          "Revenue sharing models",
+          "Performance incentive schemes",
+          "Service level agreement templates"
+        ],
+        "Learning and event plans": [
+          "Curriculum frameworks",
+          "Lesson plans",
+          "Workshop agendas",
+          "Festival program designs",
+          "Travel itineraries"
+        ]
+      },
+      "Standards and conventions": {
+        "Classification and notation systems": [
+          "Subject taxonomies",
+          "Controlled vocabularies",
+          "Technical notation systems",
+          "Product identification schemes"
+        ],
+        "Compatibility specifications": [
+          "Mechanical interface standards",
+          "Electrical connector specifications",
+          "Interchange format specifications",
+          "Modular sizing standards"
+        ],
+        "Performance and quality criteria": [
+          "Material grading standards",
+          "Product acceptance criteria",
+          "Service quality standards",
+          "Professional competency standards"
+        ]
+      }
+    },
+    "Software and computational tools": {
+      "Data science and mathematical software": {
+        "Prediction and estimation": [
+          "Time series forecasting tools",
+          "Classification and scoring engines",
+          "Regression and estimation tools",
+          "Forecast uncertainty calibration tools",
+          "Remaining life estimators"
+        ],
+        "Discovery and inference": [
+          "Clustering tools",
+          "Anomaly detection engines",
+          "Causal analysis tools",
+          "Experiment analysis tools",
+          "Pattern mining software"
+        ],
+        "Optimization and planning": [
+          "Mathematical programming solvers",
+          "Scheduling engines",
+          "Routing optimizers",
+          "Resource allocation tools",
+          "Automated decision engines"
+        ],
+        "Simulation and uncertainty": [
+          "Physics simulation software",
+          "Agent-based simulation tools",
+          "Stochastic risk simulators",
+          "Digital twin software",
+          "Sensitivity analysis tools"
+        ],
+        "Perception and language": [
+          "Computer vision systems",
+          "Speech recognition software",
+          "Signal interpretation tools",
+          "Document extraction software",
+          "Machine translation engines"
+        ],
+        "Specialized generative tools": [
+          "Engineering design generators",
+          "Synthetic data generation tools",
+          "Procedural graphics generators",
+          "Music synthesis software"
+        ],
+        "Model development software": [
+          "Data labeling tools",
+          "Feature engineering tools",
+          "Model training frameworks",
+          "Model evaluation suites",
+          "Model deployment and monitoring software"
+        ]
+      },
+      "Data management and analysis": {
+        "Data processing": [
+          "Data transformation engines",
+          "Data quality software",
+          "Record linkage tools",
+          "Stream processing systems"
+        ],
+        "Data storage and retrieval": [
+          "Database engines",
+          "Search and indexing tools",
+          "Geospatial data systems",
+          "Digital archive software"
+        ],
+        "Reporting and exploration": [
+          "Business intelligence dashboards",
+          "Interactive visualization software",
+          "Statistical analysis workbenches",
+          "Automated reporting tools"
+        ],
+        "Data acquisition software": [
+          "Sensor data collection software",
+          "Survey creation tools",
+          "Data import connectors",
+          "Document digitization tools"
+        ]
+      },
+      "Organizational applications": {
+        "Money and resources": [
+          "Accounting software",
+          "Billing and collections tools",
+          "Purchasing software",
+          "Inventory control software",
+          "Integrated enterprise planning software",
+          "Payroll systems"
+        ],
+        "Relationships and transactions": [
+          "Customer relationship software",
+          "Storefront software",
+          "Booking platforms for operators",
+          "Membership management software",
+          "Marketplace software for operators"
+        ],
+        "Work coordination": [
+          "Project management tools",
+          "Workflow automation software",
+          "Team rota management applications",
+          "Case management systems",
+          "Quality management software"
+        ],
+        "Communication and knowledge": [
+          "Messaging clients",
+          "Conferencing applications",
+          "Shared workspaces",
+          "Knowledge base software",
+          "Collaborative editing tools"
+        ],
+        "Domain-specific workflows": [
+          "Clinical records software",
+          "Practice management applications",
+          "Laboratory information systems",
+          "Field service software",
+          "Utility settlement software"
+        ]
+      },
+      "Design, production and control software": {
+        "Engineering workbenches": [
+          "Computer-aided design software",
+          "Electronic design tools",
+          "Building information modeling systems",
+          "Scientific instrument software"
+        ],
+        "Machine control": [
+          "Embedded control firmware",
+          "Robotic control software",
+          "Plant supervision software",
+          "Vehicle navigation systems"
+        ],
+        "Production preparation": [
+          "Manufacturing planning software",
+          "Machine tool programming software",
+          "Additive manufacturing preparation tools",
+          "Production traceability systems"
+        ],
+        "Media authoring": [
+          "Audio production tools",
+          "Image editing software",
+          "Video editing software",
+          "Animation and rendering tools",
+          "Interactive media authoring tools"
+        ]
+      },
+      "Computing foundations": {
+        "Development tools": [
+          "Programming languages and compilers",
+          "Code editors",
+          "Software testing frameworks",
+          "Build and deployment tools",
+          "Reusable application components"
+        ],
+        "Runtime and connectivity": [
+          "Operating systems",
+          "Virtualization software",
+          "Application runtimes",
+          "Network management software",
+          "Application integration middleware"
+        ],
+        "Reliability and protection": [
+          "Backup and recovery tools",
+          "Access management software",
+          "Privacy management tools",
+          "System observability software",
+          "Device management tools"
+        ]
+      },
+      "Individual applications": {
+        "Personal organization": [
+          "Personal budgeting tools",
+          "Personal scheduling tools",
+          "Note-taking applications",
+          "Household management software"
+        ],
+        "Learning and accessibility tools": [
+          "Adaptive practice software",
+          "Pronunciation training tools",
+          "Assistive communication software",
+          "Screen access tools"
+        ],
+        "Everyday activities": [
+          "Navigation applications for travelers",
+          "Exercise tracking applications",
+          "Personal health journals",
+          "Hobby planning tools",
+          "Media playback software"
+        ]
+      }
+    },
+    "Data and information products": {
+      "Recorded observations": {
+        "Physical observations": [
+          "Weather observations",
+          "Environmental monitoring records",
+          "Earth observation imagery",
+          "Instrument readings",
+          "Astronomical observation data"
+        ],
+        "Economic observations": [
+          "Price histories",
+          "Trade flow records",
+          "Transaction aggregates",
+          "Inventory availability feeds"
+        ],
+        "Human activity records": [
+          "Consented survey datasets",
+          "Aggregated mobility data",
+          "Audience measurement data",
+          "Time use datasets"
+        ],
+        "Recorded operational data": [
+          "Equipment operating histories",
+          "Asset condition records",
+          "Production performance datasets",
+          "Supply chain event feeds"
+        ]
+      },
+      "Curated data resources": {
+        "Registers and directories": [
+          "Organization directories",
+          "Facility registers",
+          "Product catalogues",
+          "Specialist directories",
+          "Event calendars"
+        ],
+        "Reference and classification data": [
+          "Terminology databases",
+          "Product compatibility tables",
+          "Material property databases",
+          "Populated classification tables",
+          "Identifier crosswalks"
+        ],
+        "Spatial resources": [
+          "Topographic maps",
+          "Land use maps",
+          "Transport network datasets",
+          "Building footprint datasets"
+        ],
+        "Model development data": [
+          "Annotated training datasets",
+          "Synthetic training datasets",
+          "Validation datasets",
+          "Benchmark problem collections"
+        ]
+      },
+      "Derived indicators and intelligence": {
+        "Current indicators": [
+          "Price indices",
+          "Performance benchmarks",
+          "Resource availability estimates",
+          "Standardized risk indicators",
+          "Public statistical ratings"
+        ],
+        "Forecast publications": [
+          "Demand forecasts",
+          "Energy generation forecasts",
+          "Weather forecasts",
+          "Supply outlooks",
+          "Demographic projections"
+        ],
+        "Monitoring and alerts": [
+          "Regulatory change alerts",
+          "Price threshold notifications",
+          "Service disruption feeds",
+          "Tender alerts",
+          "Resource shortage warnings"
+        ],
+        "Comparative research": [
+          "Published product comparisons",
+          "Industry research reports",
+          "Technology landscape reviews",
+          "Consumer trend reports",
+          "Regional market profiles"
+        ]
+      },
+      "Reference and learning publications": {
+        "Practical references": [
+          "Equipment manuals",
+          "Field guides",
+          "Troubleshooting guides",
+          "Practitioner handbooks",
+          "Consumer buying guides"
+        ],
+        "Instructional media": [
+          "Recorded courses",
+          "Textbooks",
+          "Published practice question banks",
+          "Self-study workbooks",
+          "Instructional video libraries"
+        ],
+        "Research and evidence collections": [
+          "Evidence syntheses",
+          "Research databases",
+          "Technical literature digests",
+          "Annotated bibliographies",
+          "Replication data collections"
+        ],
+        "Reporting and curation": [
+          "News reporting",
+          "Investigative reporting",
+          "Specialist newsletters",
+          "Annotated reading lists",
+          "Fact-checking publications"
+        ],
+        "Historical and archival collections": [
+          "Curated historical archives",
+          "Historical document editions",
+          "Curated specimen records",
+          "Public records collections"
+        ]
+      }
+    },
+    "Creative works and media": {
+      "Music and audio works": {
+        "Musical compositions": [
+          "Songs",
+          "Instrumental compositions",
+          "Film and stage scores",
+          "Musical arrangements",
+          "Sheet music editions"
+        ],
+        "Recorded music": [
+          "Music albums",
+          "Studio singles",
+          "Full concert programs on record",
+          "Music sample libraries"
+        ],
+        "Spoken and designed sound": [
+          "Audio dramas",
+          "Narrative podcasts",
+          "Audiobook performances",
+          "Sound effect libraries",
+          "Sound art"
+        ]
+      },
+      "Written and narrative works": {
+        "Literary writing": [
+          "Prose novels",
+          "Short fiction",
+          "Poetry collections",
+          "Literary essays",
+          "Memoirs"
+        ],
+        "Scripts and dramatic writing": [
+          "Screenplays",
+          "Stage plays",
+          "Radio scripts",
+          "Interactive story scripts"
+        ],
+        "Illustrated narratives": [
+          "Comic books",
+          "Graphic novels",
+          "Illustrated storybooks",
+          "Serialized illustrated stories"
+        ],
+        "Commercial writing": [
+          "Advertising copy",
+          "Commissioned speeches",
+          "Brand narratives",
+          "Product naming concepts"
+        ]
+      },
+      "Visual arts and imagery": {
+        "Flat artworks": [
+          "Paintings",
+          "Drawings",
+          "Fine art prints",
+          "Collages",
+          "Digital artworks"
+        ],
+        "Photographic works": [
+          "Portrait photography",
+          "Documentary photography collections",
+          "Fine art photography",
+          "Stock photographs",
+          "Commercial still life photographs"
+        ],
+        "Sculpture and installation": [
+          "Sculptures",
+          "Art installations",
+          "Artistic ceramics",
+          "Textile artworks",
+          "Assemblage art"
+        ],
+        "Applied visual works": [
+          "Editorial illustrations",
+          "Character art",
+          "Brand artwork",
+          "Decorative surface artwork",
+          "Poster artwork"
+        ]
+      },
+      "Moving images": {
+        "Live action productions": [
+          "Live action fiction features",
+          "Short fiction films",
+          "Live action scripted series",
+          "Live action documentaries",
+          "Music videos"
+        ],
+        "Animation": [
+          "Animated feature films",
+          "Animated series",
+          "Motion graphics sequences",
+          "Animated shorts"
+        ],
+        "Reusable screen assets": [
+          "Stock footage",
+          "Visual effect sequences",
+          "Virtual sets",
+          "Digital scenery assets"
+        ]
+      },
+      "Games and interactive works": {
+        "Electronic games": [
+          "Strategy video games",
+          "Adventure video games",
+          "Simulation games",
+          "Action games",
+          "Digital puzzle games",
+          "Digital sports games",
+          "Role-playing video games"
+        ],
+        "Tabletop and print games": [
+          "Board games",
+          "Card games",
+          "Role-playing game settings",
+          "Published puzzle collections"
+        ],
+        "Interactive storytelling": [
+          "Text-based interactive fiction",
+          "Immersive art experiences for home use",
+          "Branching visual narratives",
+          "Multimedia art editions"
+        ]
+      },
+      "Performance works for others to stage": {
+        "Stage material": [
+          "Dance choreographies",
+          "Circus routines",
+          "Musical theater works",
+          "Performance art scores"
+        ],
+        "Replicable entertainment formats": [
+          "Reality show formats",
+          "Participatory stage formats",
+          "Quiz show formats",
+          "Touring exhibition concepts"
+        ]
+      },
+      "Applied digital assets": {
+        "Digital objects and appearance": [
+          "Digital costumes",
+          "Avatar designs for direct use",
+          "Collectible virtual objects",
+          "Game environment art"
+        ],
+        "Interaction and interface media": [
+          "Icon sets",
+          "Animated stickers",
+          "Typographic artwork",
+          "Visual themes"
+        ]
+      }
+    },
+    "Physical goods and structures": {
+      "Materials and industrial feedstocks": {
+        "Mineral and stone inputs": [
+          "Uncut stone blocks",
+          "Industrial sands",
+          "Clay feedstocks",
+          "Metal ore concentrates",
+          "Industrial salts"
+        ],
+        "Metal stock": [
+          "Metal ingots and billets",
+          "Metal sheets and foils",
+          "Metal bars and profiles",
+          "Uninsulated metal wire",
+          "Metal powders"
+        ],
+        "Wood and paper stock": [
+          "Sawn timber",
+          "Wood veneers",
+          "Wood pulp",
+          "Paper rolls and sheets",
+          "Paper packaging stock",
+          "Fiberboard stock"
+        ],
+        "Textiles and leather stock": [
+          "Unspun textile fibers",
+          "Yarn and thread",
+          "Woven fabrics",
+          "Knitted fabrics",
+          "Nonwoven textiles",
+          "Tanned hides"
+        ],
+        "Polymer, glass and composite stock": [
+          "Polymer granules",
+          "Rubber compounds",
+          "Plastic films and sheets",
+          "Glass blanks",
+          "Ceramic blanks",
+          "Composite laminates"
+        ],
+        "Industrial formulations and consumables": [
+          "Industrial adhesives",
+          "Protective coatings",
+          "Colorants and printing inks",
+          "Lubricants",
+          "Abrasive media",
+          "Industrial cleaning concentrates",
+          "Industrial sealants"
+        ],
+        "Bulk process inputs": [
+          "Bulk industrial gases",
+          "Commercial solvents",
+          "Industrial mineral powders",
+          "Industrial resins",
+          "Technical waxes"
+        ],
+        "Stored energy carriers": [
+          "Recovered solid fuels",
+          "Wood fuel pellets",
+          "Liquid transport fuels",
+          "Stored hydrogen",
+          "Packaged fuel gases"
+        ]
+      },
+      "Living goods and cultivation supplies": {
+        "Propagation material": [
+          "Seeds for planting",
+          "Bulbs and seed tubers",
+          "Rooted cuttings",
+          "Seedlings",
+          "Grafting stock"
+        ],
+        "Established plants": [
+          "Orchard trees",
+          "Landscape trees",
+          "Hedge and ornamental shrubs",
+          "Potted houseplants",
+          "Turf rolls"
+        ],
+        "Farm and aquatic stock": [
+          "Breeding livestock",
+          "Laying hens",
+          "Managed pollinator colonies",
+          "Fish fingerlings",
+          "Shellfish seed"
+        ],
+        "Growing inputs": [
+          "Compost and soil amendments",
+          "Growing substrates",
+          "Plant fertilizers",
+          "Mulches",
+          "Plant supports",
+          "Crop protection nets"
+        ],
+        "Animal nutrition and husbandry": [
+          "Livestock feed",
+          "Aquaculture feed",
+          "Pet food",
+          "Animal bedding",
+          "Feeders and drinking troughs",
+          "Animal grooming supplies"
+        ]
+      },
+      "Food and beverages": {
+        "Fresh produce": [
+          "Fresh fruit",
+          "Fresh vegetables",
+          "Edible mushrooms",
+          "Fresh culinary herbs",
+          "Edible seaweed"
+        ],
+        "Staple foods": [
+          "Cereal grains for food",
+          "Dried pulses",
+          "Edible nuts and seeds",
+          "Flours and meals",
+          "Pasta and noodles",
+          "Bread and rolls"
+        ],
+        "Protein foods and dairy": [
+          "Meat and poultry",
+          "Fish and shellfish for food",
+          "Table eggs",
+          "Milk and cream",
+          "Cheese and yogurt",
+          "Plant protein foods"
+        ],
+        "Cooking and baking ingredients": [
+          "Edible fats and oils",
+          "Sweeteners",
+          "Spices and seasoning blends",
+          "Sauces and condiments",
+          "Baking mixes",
+          "Food thickeners and stabilizers"
+        ],
+        "Prepared and preserved foods": [
+          "Ready meals",
+          "Soups and broths",
+          "Preserved fruit and vegetables",
+          "Savory snacks",
+          "Confectionery",
+          "Cakes and pastries"
+        ],
+        "Drinks and drink ingredients": [
+          "Juices and smoothies",
+          "Packaged drinking water",
+          "Soft drinks",
+          "Plant-based milk alternatives",
+          "Coffee and tea",
+          "Drink concentrates",
+          "Fermented beverages"
+        ]
+      },
+      "Components and packaging": {
+        "Mechanical components": [
+          "Fasteners",
+          "Bearings",
+          "Gears and gearboxes",
+          "Shafts and couplings",
+          "Springs and dampers",
+          "Machine belts and chains"
+        ],
+        "Fluid system components": [
+          "Industrial hoses and couplings",
+          "Valves",
+          "Fluid pumps",
+          "Seals and gaskets",
+          "Industrial filter cartridges",
+          "Fluid power cylinders",
+          "Air compressors"
+        ],
+        "Electrical components": [
+          "Insulated cables",
+          "Connectors and terminals",
+          "Switches and relays",
+          "Fuses and circuit breakers",
+          "Electric motors",
+          "Power supply modules"
+        ],
+        "Electronic and optical components": [
+          "Semiconductor devices",
+          "Passive circuit components",
+          "Printed circuit boards",
+          "Display modules",
+          "Optical lenses and prisms",
+          "Optical fibers"
+        ],
+        "Product packaging": [
+          "Bottles and jars",
+          "Cans and tins",
+          "Flexible pouches",
+          "Folding cartons",
+          "Trays and blister packs",
+          "Closures and dispensers",
+          "Product labels"
+        ],
+        "Transport packaging": [
+          "Pallets",
+          "Shipping boxes",
+          "Reusable transport crates",
+          "Industrial drums and bulk containers",
+          "Protective packaging inserts",
+          "Load restraints and wrapping"
+        ],
+        "General construction kits and assemblies": [
+          "Modular framing systems",
+          "Prefabricated enclosure kits",
+          "Adjustable mounting systems",
+          "Equipment cabinets"
+        ]
+      },
+      "Clothing, footwear and accessories": {
+        "Everyday clothing": [
+          "Tops and shirts",
+          "Trousers and shorts",
+          "Skirts, dresses and suits",
+          "Coats and jackets",
+          "Underwear and hosiery",
+          "Sleepwear",
+          "Infant clothing"
+        ],
+        "Specialized clothing": [
+          "Sportswear",
+          "Swimwear",
+          "Nonprotective work uniforms",
+          "Adaptive clothing",
+          "Performance costumes"
+        ],
+        "Footwear and shoe accessories": [
+          "Shoes",
+          "Boots",
+          "Sandals",
+          "Slippers",
+          "Shoe inserts and laces"
+        ],
+        "Personal accessories": [
+          "Hats and caps",
+          "Scarves and gloves",
+          "Belts and braces",
+          "Jewelry",
+          "Wristwatches",
+          "Sunglasses"
+        ],
+        "Bags and travel goods": [
+          "Handbags",
+          "Backpacks",
+          "Suitcases",
+          "Wallets and card holders",
+          "Travel organizers"
+        ]
+      },
+      "Household, workplace and personal goods": {
+        "Furniture and storage": [
+          "Seating",
+          "Tables and desks",
+          "Beds and mattresses",
+          "Cabinets and shelving",
+          "Storage baskets and organizers",
+          "Infant furniture"
+        ],
+        "Household textiles and decor": [
+          "Bed linen",
+          "Towels",
+          "Curtains and blinds",
+          "Rugs",
+          "Cushions and throws",
+          "Vases and planters",
+          "Cut flowers and foliage"
+        ],
+        "Kitchen and dining goods": [
+          "Cookware and bakeware",
+          "Kitchen utensils",
+          "Tableware",
+          "Cutlery",
+          "Food storage containers",
+          "Reusable drink bottles"
+        ],
+        "Domestic appliances": [
+          "Household refrigeration appliances",
+          "Cooking appliances",
+          "Small food preparation appliances",
+          "Laundry appliances",
+          "Dishwashers",
+          "Vacuum cleaners"
+        ],
+        "Cleaning and household supplies": [
+          "Household detergents",
+          "Brushes and mops",
+          "Cleaning cloths",
+          "Waste bins and liners",
+          "Household paper goods"
+        ],
+        "Personal care and hygiene": [
+          "Soaps and body washes",
+          "Hair care products",
+          "Skin care products",
+          "Cosmetics and fragrances",
+          "Oral care supplies",
+          "Personal grooming devices",
+          "Personal hygiene absorbents"
+        ]
+      },
+      "Health, accessibility and safety products": {
+        "Clinical equipment and supplies": [
+          "Medical imaging equipment",
+          "Patient monitors",
+          "Diagnostic test kits",
+          "Clinical instruments",
+          "Wound dressings",
+          "Clinical furniture"
+        ],
+        "Mobility and daily living aids": [
+          "Wheelchairs",
+          "Walking aids",
+          "Patient transfer equipment",
+          "Prosthetic limbs",
+          "Orthopedic supports",
+          "Adapted eating and dressing aids",
+          "Rehabilitation exercise equipment"
+        ],
+        "Sensory and communication aids": [
+          "Corrective glasses and contact lenses",
+          "Hearing aids",
+          "Braille displays",
+          "Assistive communication devices",
+          "Tactile navigation aids"
+        ],
+        "Personal protective equipment": [
+          "Protective helmets",
+          "Safety eyewear",
+          "Hearing protection",
+          "Protective gloves",
+          "Protective clothing",
+          "Safety footwear",
+          "Fall arrest harnesses"
+        ],
+        "Site and public safety equipment": [
+          "Fire detection and alarm systems",
+          "Fire extinguishers",
+          "Emergency lighting",
+          "Safety barriers",
+          "Rescue flotation equipment",
+          "Emergency evacuation equipment"
+        ],
+        "Medicines and health consumables": [
+          "Prescription medicines",
+          "Nonprescription medicines",
+          "Dietary supplements",
+          "Medical nutrition products"
+        ]
+      },
+      "Learning, creative and recreational goods": {
+        "Stationery and learning aids": [
+          "Writing implements",
+          "Notebooks and planners",
+          "Filing supplies",
+          "Classroom manipulatives",
+          "Teaching models",
+          "Educational experiment kits"
+        ],
+        "Play equipment and toys": [
+          "Construction toys",
+          "Dolls and soft toys",
+          "Toy vehicles",
+          "Physical puzzles",
+          "Tabletop game pieces",
+          "Playground equipment"
+        ],
+        "Musical instruments and accessories": [
+          "String instruments",
+          "Wind instruments",
+          "Percussion instruments",
+          "Acoustic keyboard instruments",
+          "Electronic musical instruments",
+          "Instrument strings and reeds"
+        ],
+        "Art and craft supplies": [
+          "Artist paints",
+          "Drawing and painting tools",
+          "Artist canvases",
+          "Modeling materials",
+          "Needlework supplies",
+          "Craft kits"
+        ],
+        "Sports and exercise equipment": [
+          "Balls and rackets",
+          "Goals and nets",
+          "Fitness machines",
+          "Free weights",
+          "Exercise mats",
+          "Winter sports equipment",
+          "Water sports equipment"
+        ],
+        "Outdoor recreation gear": [
+          "Tents",
+          "Sleeping bags and camping mats",
+          "Camp cookware and stoves",
+          "Trekking poles",
+          "Climbing hardware"
+        ]
+      },
+      "Computing, communications and instruments": {
+        "Computers and peripherals": [
+          "Desktop and laptop computers",
+          "Servers",
+          "Industrial computers",
+          "Data storage devices",
+          "Computer monitors",
+          "Input devices",
+          "Document printers and scanners"
+        ],
+        "Communication and network devices": [
+          "Phones",
+          "Radios and transceivers",
+          "Network switches and routers",
+          "Wireless access points",
+          "Satellite terminals",
+          "Antennas"
+        ],
+        "Audio and video devices": [
+          "Cameras",
+          "Microphones",
+          "Audio mixers and recorders",
+          "Speakers and headphones",
+          "Televisions and projectors",
+          "Virtual reality headsets"
+        ],
+        "Measurement instruments": [
+          "Temperature and humidity sensors",
+          "Force and pressure instruments",
+          "Flow meters",
+          "Electrical measurement instruments",
+          "Optical measuring instruments",
+          "Dimensional measuring tools",
+          "Surveying and positioning instruments",
+          "Wearable activity trackers"
+        ],
+        "Laboratory and research equipment": [
+          "Microscopes",
+          "Spectrometers",
+          "Laboratory balances",
+          "Environmental test chambers",
+          "Laboratory glassware",
+          "Astronomical telescopes"
+        ],
+        "Industrial controls and automation hardware": [
+          "Programmable industrial controllers",
+          "Machine vision systems",
+          "Motor drives",
+          "Operator control panels",
+          "Building automation hubs"
+        ]
+      },
+      "Tools and production machinery": {
+        "Handheld and workshop tools": [
+          "Manual fastening tools",
+          "Hand cutting tools",
+          "Portable power tools",
+          "Clamps and vises",
+          "Replaceable cutting bits",
+          "Gardening hand tools"
+        ],
+        "Agricultural and forestry machinery": [
+          "Farm tractors",
+          "Soil preparation machinery",
+          "Planting machinery",
+          "Crop harvesting machinery",
+          "Irrigation equipment",
+          "Milking machinery",
+          "Timber harvesting machines"
+        ],
+        "Fabrication and assembly machines": [
+          "Machine tools",
+          "Forming presses",
+          "Additive manufacturing machines",
+          "Joining equipment",
+          "Textile machinery",
+          "Industrial assembly robots",
+          "Production molds and dies"
+        ],
+        "Process and food production equipment": [
+          "Crushers and mills",
+          "Industrial mixers",
+          "Industrial separation equipment",
+          "Process kilns and ovens",
+          "Industrial dryers",
+          "Commercial kitchen equipment",
+          "Filling and packaging machines"
+        ],
+        "Material handling equipment": [
+          "Conveyors",
+          "Forklifts",
+          "Cranes and hoists",
+          "Automated warehouse retrieval systems",
+          "Industrial shelving systems",
+          "Warehouse carts"
+        ],
+        "Construction and maintenance machinery": [
+          "Earthmoving machines",
+          "Concrete placement equipment",
+          "Road paving machinery",
+          "Mobile work platforms",
+          "Commercial floor care machines",
+          "Grounds maintenance machines"
+        ]
+      },
+      "Vehicles and transport systems": {
+        "Personal and light mobility": [
+          "Passenger bicycles",
+          "Cargo cycles",
+          "Kick scooters",
+          "Motorcycles and mopeds",
+          "Baby strollers"
+        ],
+        "Road transport": [
+          "Passenger cars",
+          "Vans",
+          "Freight trucks",
+          "Buses and coaches",
+          "Road trailers",
+          "Emergency response vehicles"
+        ],
+        "Rail and cable transport": [
+          "Locomotives",
+          "Passenger trains",
+          "Rail freight wagons",
+          "Trams",
+          "Cable cars"
+        ],
+        "Water transport": [
+          "Small rowing and paddle craft",
+          "Recreational sailing boats",
+          "Passenger ferries",
+          "Cargo vessels",
+          "Marine workboats",
+          "Underwater research vehicles",
+          "Recreational motorboats"
+        ],
+        "Air and space vehicles": [
+          "Passenger aircraft",
+          "Cargo aircraft",
+          "Civilian survey drones",
+          "Research balloons",
+          "Satellites",
+          "Space exploration vehicles"
+        ],
+        "Transport-specific parts": [
+          "Tires and wheels",
+          "Vehicle braking systems",
+          "Vehicle steering systems",
+          "Vehicle seats",
+          "Vehicle bodies and chassis",
+          "Marine propellers"
+        ],
+        "Marine, aircraft and spacecraft parts": [
+          "Aircraft landing gear",
+          "Aircraft control surfaces",
+          "Satellite payload modules",
+          "Marine steering assemblies"
+        ]
+      },
+      "Energy, water and resource recovery equipment": {
+        "Energy generation equipment": [
+          "Solar panels",
+          "Solar thermal collectors",
+          "Wind turbines",
+          "Hydropower turbines",
+          "Wave energy converters",
+          "Fuel cells"
+        ],
+        "Energy storage and conversion": [
+          "Battery cells",
+          "Portable and vehicle battery packs",
+          "Stationary battery systems",
+          "Thermal storage units",
+          "Flywheel storage units",
+          "Power inverters"
+        ],
+        "Power networks and charging": [
+          "Power transformers",
+          "Distribution switchgear",
+          "Electricity meters",
+          "Vehicle charging stations",
+          "Grid protection systems"
+        ],
+        "Heating, cooling and ventilation": [
+          "Heat pumps",
+          "Heat exchangers",
+          "Radiators",
+          "Ventilation units",
+          "Industrial chillers",
+          "Air conditioning units"
+        ],
+        "Water and air treatment equipment": [
+          "Water purification units",
+          "Desalination equipment",
+          "Wastewater treatment units",
+          "Rainwater collection tanks",
+          "Air purification units",
+          "Dust collection systems"
+        ],
+        "Materials recovery equipment": [
+          "Waste sorting machines",
+          "Recycling shredders",
+          "Waste compactors and balers",
+          "Composting equipment",
+          "Material reclamation lines"
+        ]
+      },
+      "Building products and fixtures": {
+        "Structural construction products": [
+          "Cement and mortar",
+          "Ready-mixed concrete",
+          "Bricks and masonry blocks",
+          "Structural beams and columns",
+          "Precast structural panels",
+          "Reinforcing bars and mesh"
+        ],
+        "Envelope and insulation products": [
+          "Insulation boards and batts",
+          "Roof coverings",
+          "Facade cladding",
+          "Waterproofing membranes",
+          "Windows and skylights",
+          "Exterior doors"
+        ],
+        "Interior finishes and fittings": [
+          "Floor coverings",
+          "Wall and ceiling panels",
+          "Interior doors",
+          "Room partitions",
+          "Built-in cabinetry",
+          "Architectural hardware"
+        ],
+        "Building service fixtures": [
+          "Plumbing pipes and fittings",
+          "Sinks and taps",
+          "Toilets",
+          "Baths and shower enclosures",
+          "Lighting fixtures",
+          "Elevators and escalators"
+        ],
+        "Outdoor construction products": [
+          "Paving blocks",
+          "Fencing and gates",
+          "Drainage channels",
+          "Retaining wall units",
+          "Green roof modules",
+          "Street furniture"
+        ]
+      },
+      "Land, completed buildings and civil works": {
+        "Residential buildings": [
+          "Single-family homes",
+          "Apartments for sale",
+          "General occupancy apartment buildings",
+          "Student residences",
+          "Supported housing buildings"
+        ],
+        "Commercial and civic buildings": [
+          "Office buildings",
+          "Retail premises",
+          "Hotels and hostels",
+          "Schools and training centers",
+          "Healthcare facilities",
+          "Cultural venues",
+          "Sports facilities"
+        ],
+        "Production and storage buildings": [
+          "Factory buildings",
+          "Workshops",
+          "Warehouses",
+          "Barns and livestock buildings",
+          "Commercial greenhouses",
+          "Data center buildings"
+        ],
+        "Transport infrastructure": [
+          "Roads and cycleways",
+          "Bridges",
+          "Tunnels",
+          "Railway lines",
+          "Passenger terminals",
+          "Harbor works",
+          "Airfields"
+        ],
+        "Utility and environmental infrastructure": [
+          "Completed renewable power plants",
+          "Power transmission lines",
+          "District heating networks",
+          "Water supply networks",
+          "Sewer systems",
+          "Flood defenses",
+          "Public parks"
+        ],
+        "Land sold outright": [
+          "Building lots",
+          "Agricultural plots",
+          "Woodland parcels",
+          "Conservation parcels"
+        ]
+      }
+    },
+    "Income-producing assets and infrastructure": {
+      "Real estate and land": {
+        "Housing rentals": [
+          "Apartment rentals",
+          "House rentals",
+          "Room rentals",
+          "Residential ground leases"
+        ],
+        "Business premises": [
+          "Office rentals",
+          "Retail premises rentals",
+          "Workshop rentals",
+          "Warehouse rentals",
+          "Laboratory space rentals"
+        ],
+        "Land and site access": [
+          "Agricultural land leases",
+          "Forestry land leases",
+          "Energy project site leases",
+          "Rooftop leases",
+          "Telecommunications site leases"
+        ],
+        "Short-term premises": [
+          "Meeting room hire",
+          "Event space hire",
+          "Studio hire",
+          "Practice room hire",
+          "Hourly workspace access"
+        ],
+        "Storage and parking space": [
+          "Self-storage units",
+          "Parking spaces",
+          "Boat berths",
+          "Hangar space",
+          "Secure locker rentals"
+        ]
+      },
+      "Equipment and mobile assets": {
+        "Vehicle rentals": [
+          "Car rentals",
+          "Bicycle rentals",
+          "Commercial vehicle leases",
+          "Vessel charters without crew",
+          "Trailer rentals",
+          "Aircraft leases without crew"
+        ],
+        "Machinery rentals": [
+          "Construction equipment rentals",
+          "Agricultural machinery hire",
+          "Industrial equipment leases",
+          "Mobile power equipment hire",
+          "Portable building rentals"
+        ],
+        "Specialist equipment access": [
+          "Laboratory instrument rentals",
+          "Medical equipment rentals",
+          "Recording equipment rentals",
+          "Shared fabrication equipment time",
+          "Computing device leases"
+        ],
+        "Personal item rentals": [
+          "Clothing rentals",
+          "Sports equipment rentals",
+          "Musical instrument rentals",
+          "Home furnishing rentals",
+          "Library of things memberships"
+        ],
+        "Reusable logistics assets": [
+          "Shipping container leases",
+          "Reusable packaging pools",
+          "Pallet pools",
+          "Returnable cylinder rentals"
+        ]
+      },
+      "Energy assets": {
+        "Electricity generation": [
+          "Solar parks",
+          "Rooftop solar installations",
+          "Wind farms",
+          "Hydropower installations",
+          "Geothermal power plants"
+        ],
+        "Thermal supply": [
+          "Solar thermal plants",
+          "Geothermal heating plants",
+          "Waste heat supply installations",
+          "Shared heat pump plants",
+          "District cooling plants"
+        ],
+        "Storage and flexibility": [
+          "Battery storage facilities",
+          "Pumped storage facilities",
+          "Thermal energy stores",
+          "Contracted demand response from owned equipment"
+        ],
+        "Distribution and charging": [
+          "Local electricity networks",
+          "Thermal distribution networks",
+          "Electric vehicle charging sites",
+          "Shore power connections",
+          "Backup power capacity"
+        ],
+        "Utility supply portfolios": [
+          "Retail electricity supply contracts",
+          "Retail gas supply contracts",
+          "District energy supply contracts"
+        ]
+      },
+      "Water, materials and environmental infrastructure": {
+        "Water supply": [
+          "Drinking water supply systems",
+          "Rainwater supply facilities",
+          "Reclaimed water supply plants",
+          "Irrigation networks"
+        ],
+        "Treatment capacity": [
+          "Wastewater treatment plants",
+          "Organic waste processing facilities",
+          "Materials recovery facilities",
+          "Shared exhaust treatment systems"
+        ],
+        "Industrial utilities": [
+          "Compressed air supply systems",
+          "Industrial gas supply networks",
+          "Shared steam networks",
+          "Industrial process water loops"
+        ],
+        "Environmental capacity": [
+          "Stormwater retention infrastructure",
+          "Contracted flood storage land",
+          "Maintained habitat capacity",
+          "Shared erosion protection structures"
+        ]
+      },
+      "Transport and shared facilities": {
+        "Transport links": [
+          "Toll roads",
+          "Toll bridges and tunnels",
+          "Rail track access",
+          "Canal passage rights sold by operators"
+        ],
+        "Handling facilities": [
+          "Freight terminal capacity",
+          "Port handling slots",
+          "Airport landing slots sold by operators",
+          "Shared loading docks"
+        ],
+        "Self-service facilities": [
+          "Self-service laundries",
+          "Self-service wash bays",
+          "Shared kitchen access",
+          "Self-service repair bays",
+          "Self-service exercise facilities"
+        ]
+      },
+      "Computing and communications capacity": {
+        "Computing infrastructure": [
+          "Hosted compute capacity",
+          "Remote storage capacity",
+          "Data center rack space",
+          "High performance computing time"
+        ],
+        "Communications infrastructure": [
+          "Network bandwidth",
+          "Dedicated fiber capacity",
+          "Satellite relay capacity",
+          "Radio tower equipment space",
+          "Internet access connections",
+          "Metered network voice services"
+        ],
+        "Observation infrastructure": [
+          "Telescope time",
+          "Satellite imaging capacity",
+          "Sensor network access",
+          "Remote field instrument access"
+        ]
+      }
+    },
+    "Professional advice and research": {
+      "Scientific and engineering investigations": {
+        "Research commissions": [
+          "Exploratory research projects",
+          "Experimental feasibility studies",
+          "Applied mathematical investigations",
+          "Technical literature investigations"
+        ],
+        "Engineering decisions": [
+          "Engineering feasibility assessments",
+          "Material selection advice",
+          "Equipment selection advice",
+          "Engineering failure investigations",
+          "Technology adoption assessments"
+        ],
+        "Development support": [
+          "Prototype evaluation studies",
+          "Scale-up feasibility studies",
+          "Design reviews",
+          "Process improvement recommendations"
+        ],
+        "Applied research for organizations": [
+          "User behavior studies",
+          "Human factors investigations",
+          "Accessibility research commissions",
+          "Field feasibility studies"
+        ]
+      },
+      "Quantitative analysis for a specific decision": {
+        "Decision support": [
+          "Investment scenario analysis for projects",
+          "Resource planning studies",
+          "Pricing strategy analysis",
+          "Capacity planning studies"
+        ],
+        "Operational analysis": [
+          "Reliability studies",
+          "Operational risk modeling",
+          "Process bottleneck analysis",
+          "Logistics network studies"
+        ],
+        "Commissioned statistical investigations": [
+          "Custom demand studies",
+          "Causal impact evaluations",
+          "Experimental data analysis",
+          "Survey analysis commissions",
+          "Forecast error investigations"
+        ]
+      },
+      "Organizational and commercial advice": {
+        "Strategy and markets": [
+          "Business strategy advice",
+          "Market entry assessments",
+          "Customer research commissions",
+          "Commercial due diligence",
+          "Product positioning advice"
+        ],
+        "People and governance": [
+          "Organization design advice",
+          "Workforce planning advice",
+          "Change management advice",
+          "Governance reviews",
+          "Workplace culture studies"
+        ],
+        "Financial and legal advice": [
+          "Financial planning advice",
+          "Tax advice",
+          "Legal opinions",
+          "Business valuations",
+          "Restructuring advice"
+        ],
+        "Technology management": [
+          "IT strategy advice",
+          "Data governance advice",
+          "Technology procurement advice",
+          "Digital accessibility reviews"
+        ]
+      },
+      "Place, society and environment": {
+        "Land and infrastructure decisions": [
+          "Site selection advice",
+          "Transport planning studies",
+          "Land use studies",
+          "Building reuse studies"
+        ],
+        "Environmental decisions": [
+          "Life cycle assessments",
+          "Climate adaptation studies",
+          "Biodiversity impact studies",
+          "Energy retrofit advice",
+          "Resource efficiency studies"
+        ],
+        "Public interest studies": [
+          "Policy evaluation",
+          "Social impact studies",
+          "Community needs assessments",
+          "Public service planning studies"
+        ]
+      },
+      "Individual decision support": {
+        "Life and work choices": [
+          "Career advice",
+          "Education selection advice",
+          "Relocation advice",
+          "Retirement lifestyle planning"
+        ],
+        "Personal preferences": [
+          "Personal styling advice",
+          "Destination selection advice",
+          "Home organization advice",
+          "Personal purchase advice"
+        ]
+      }
+    },
+    "Testing, verification and assurance": {
+      "Measurements and testing": {
+        "Physical and chemical tests": [
+          "Material composition tests",
+          "Mechanical property tests",
+          "Thermal performance tests",
+          "Product durability tests",
+          "Environmental sample tests"
+        ],
+        "Functional testing": [
+          "Equipment acceptance tests",
+          "Software quality tests",
+          "Interoperability tests",
+          "Product usability tests",
+          "Building performance tests"
+        ],
+        "Metrology and surveys": [
+          "Instrument calibration",
+          "Dimensional inspection",
+          "Site measurement surveys",
+          "Quantity verification",
+          "Acoustic measurements"
+        ]
+      },
+      "Inspections and audits": {
+        "Asset inspections": [
+          "Building condition inspections",
+          "Vehicle inspections",
+          "Machinery condition inspections",
+          "Infrastructure inspections"
+        ],
+        "Process audits": [
+          "Quality system audits",
+          "Occupational safety audits",
+          "Environmental compliance audits",
+          "Supply chain practice audits"
+        ],
+        "Financial and information audits": [
+          "Financial statement audits",
+          "Data quality audits",
+          "Model validation reviews",
+          "Reported performance audits",
+          "Inventory audits"
+        ],
+        "Operational oversight": [
+          "Construction quality supervision",
+          "Independent monitoring of service levels",
+          "Incoming goods inspection",
+          "Election observation"
+        ]
+      },
+      "Credentials and verification": {
+        "Conformity decisions": [
+          "Product certification",
+          "Management system certification",
+          "Facility accreditation",
+          "Professional qualification assessment"
+        ],
+        "Identity and provenance": [
+          "Identity verification",
+          "Credential verification",
+          "Artwork authentication",
+          "Product origin verification",
+          "Chain of custody verification"
+        ],
+        "Claim verification": [
+          "Environmental claim verification",
+          "Independent fact verification for clients",
+          "Document validation",
+          "Contract milestone verification",
+          "Verified resource savings reports"
+        ]
+      }
+    },
+    "Physical work and logistics": {
+      "Contract processing and production": {
+        "Material processing for customers": [
+          "Contract sorting and grading",
+          "Contract cleaning of feedstock",
+          "Contract separation and recovery",
+          "Contract drying",
+          "Contract blending"
+        ],
+        "Fabrication to order": [
+          "Contract machining",
+          "Contract forming",
+          "Contract printing",
+          "Contract additive manufacturing",
+          "Contract textile fabrication"
+        ],
+        "Assembly and finishing": [
+          "Contract assembly",
+          "Contract surface finishing",
+          "Contract packaging",
+          "Contract labeling",
+          "Contract kitting"
+        ],
+        "Custom craft work on supplied materials": [
+          "Garment making from supplied cloth",
+          "Cabinetmaking from supplied timber",
+          "Gem cutting for owners",
+          "Custom framing of supplied works"
+        ]
+      },
+      "Construction and site work": {
+        "Site preparation": [
+          "Site clearance",
+          "Earthworks",
+          "Ground stabilization",
+          "Demolition and deconstruction"
+        ],
+        "Building work": [
+          "Structural construction services",
+          "Building envelope work",
+          "Interior fit-out work",
+          "Building refurbishment",
+          "Civil construction services"
+        ],
+        "System installation": [
+          "Electrical installation",
+          "Plumbing installation",
+          "Heating and cooling installation",
+          "Machine installation",
+          "Communications cabling"
+        ]
+      },
+      "Maintenance, repair and recovery": {
+        "Routine upkeep": [
+          "Equipment maintenance",
+          "Building maintenance",
+          "Vehicle maintenance",
+          "Grounds maintenance",
+          "Instrument servicing"
+        ],
+        "Restoration of function": [
+          "Appliance repair",
+          "Component repair",
+          "Vehicle repair",
+          "Building repairs",
+          "Musical instrument repair"
+        ],
+        "Restoration of objects": [
+          "Art conservation",
+          "Furniture restoration",
+          "Garment alteration",
+          "Footwear repair",
+          "Document conservation"
+        ],
+        "End of service work": [
+          "Equipment disassembly",
+          "Asset decommissioning",
+          "Parts harvesting",
+          "Customer-owned equipment remanufacturing"
+        ]
+      },
+      "Movement and custody": {
+        "Passenger transport": [
+          "Scheduled passenger journeys",
+          "On-demand passenger rides",
+          "Passenger charters with crew",
+          "Nonemergency medical transport"
+        ],
+        "Goods transport": [
+          "Freight carriage",
+          "Last-mile delivery",
+          "Courier services",
+          "Household moving",
+          "Returns transport"
+        ],
+        "Storage and fulfillment": [
+          "Managed warehousing",
+          "Order fulfillment",
+          "Cold chain handling",
+          "Freight consolidation",
+          "Secure document custody"
+        ],
+        "Handling and relocation": [
+          "Loading and unloading",
+          "Rigging and lifting",
+          "Workplace relocation",
+          "Vehicle recovery"
+        ]
+      },
+      "Land, water and ecosystems": {
+        "Contract growing and harvesting": [
+          "Contract planting",
+          "Field cultivation services",
+          "Harvesting services",
+          "Contract crop care",
+          "Woodland management services"
+        ],
+        "Environmental fieldwork": [
+          "Ecological restoration",
+          "Soil remediation",
+          "Waterway restoration",
+          "Invasive species management",
+          "Wildlife habitat maintenance"
+        ],
+        "Sanitation and collection": [
+          "Recyclables collection",
+          "Waste removal",
+          "Septic services",
+          "Drain cleaning",
+          "Litter removal"
+        ],
+        "Water and marine work": [
+          "Underwater repair work",
+          "Waterway debris recovery",
+          "Shoreline maintenance",
+          "Mooring installation work"
+        ]
+      },
+      "Premises and household services": {
+        "Cleaning and hygiene": [
+          "Household cleaning",
+          "Commercial cleaning",
+          "Industrial cleaning",
+          "Laundry services",
+          "Window cleaning"
+        ],
+        "Household execution": [
+          "Meal preparation in homes",
+          "Household errands",
+          "Home organization services",
+          "Furniture assembly",
+          "Household packing"
+        ],
+        "Site protection": [
+          "On-site guarding",
+          "Event safety staffing",
+          "Premises patrols",
+          "Key holding and response"
+        ],
+        "On-site emergency response": [
+          "Breakdown assistance",
+          "Emergency water removal",
+          "Fire response services",
+          "Storm damage clearance"
+        ]
+      }
+    },
+    "Managed business and technical operations": {
+      "Administrative and financial operations": {
+        "Office support": [
+          "Virtual office administration",
+          "Appointment management",
+          "Document processing",
+          "Records administration",
+          "Executive assistance"
+        ],
+        "Finance operations": [
+          "Bookkeeping",
+          "Payroll administration",
+          "Invoice administration",
+          "Expense processing",
+          "Management accounting"
+        ],
+        "People operations": [
+          "Employee onboarding administration",
+          "Benefits administration",
+          "Staff scheduling services",
+          "Personnel records management",
+          "External workforce administration"
+        ],
+        "Compliance operations": [
+          "Regulatory filing services",
+          "Permit administration",
+          "Contract administration",
+          "Grant administration",
+          "Compliance record maintenance"
+        ],
+        "Specialist financial administration": [
+          "Pension administration",
+          "Fund administration",
+          "Insurance claims administration",
+          "Royalty accounting",
+          "Loan servicing"
+        ]
+      },
+      "Supply and asset management": {
+        "Procurement operations": [
+          "Purchase order management",
+          "Supplier administration",
+          "Replenishment management",
+          "Sourcing desk operations"
+        ],
+        "Asset operations": [
+          "Property management",
+          "Facilities coordination",
+          "Fleet management",
+          "Renewable plant operations for owners",
+          "Equipment maintenance coordination"
+        ],
+        "Production and project operations": [
+          "Production scheduling services",
+          "Project delivery management",
+          "Construction management",
+          "Event production management",
+          "Supply chain coordination"
+        ]
+      },
+      "Customer and communications operations": {
+        "Customer service": [
+          "Contact center operations",
+          "Technical help desks",
+          "Customer onboarding services",
+          "Complaints handling",
+          "Returns administration"
+        ],
+        "Marketing operations": [
+          "Campaign management",
+          "Media buying services",
+          "Search visibility management",
+          "Social account management",
+          "Customer research panel operations"
+        ],
+        "Sales support": [
+          "Sales pipeline administration",
+          "Proposal preparation services",
+          "Product listing management",
+          "Online store operations for merchants"
+        ],
+        "Communications management": [
+          "Press office services",
+          "Internal communications management",
+          "Public information desk operations",
+          "Stakeholder engagement services"
+        ]
+      },
+      "Information and media processing": {
+        "Language services": [
+          "Translation",
+          "Interpretation",
+          "Transcription",
+          "Captioning",
+          "Localization services"
+        ],
+        "Editorial services": [
+          "Copyediting",
+          "Proofreading",
+          "Indexing services",
+          "Publication production",
+          "Bibliographic cataloguing"
+        ],
+        "Media processing": [
+          "Sound mixing and mastering",
+          "Video post-production",
+          "Image retouching",
+          "Media format conversion",
+          "Archival digitization"
+        ],
+        "Data operations": [
+          "Data collection for clients",
+          "Dataset annotation",
+          "Data cleaning services",
+          "Data migration",
+          "Recurring management report production"
+        ]
+      },
+      "Computing and managed analytics": {
+        "Software delivery": [
+          "Client-directed software engineering work",
+          "Application configuration services",
+          "System integration services",
+          "Software maintenance",
+          "Enterprise software implementation"
+        ],
+        "Technology operations": [
+          "Managed cloud operations",
+          "Managed network operations",
+          "Managed backup services",
+          "End user device administration",
+          "Database administration"
+        ],
+        "Analytical operations": [
+          "Managed forecasting workflows",
+          "Model maintenance and monitoring services",
+          "Dispatch optimization services",
+          "Managed official statistics production",
+          "Real-time decision support desks"
+        ],
+        "Digital service management": [
+          "Website operations",
+          "Online community moderation",
+          "Application support",
+          "Digital preservation services"
+        ]
+      },
+      "Organizational capacity": {
+        "External leadership": [
+          "Interim executive management",
+          "Fractional finance leadership",
+          "Fractional technical leadership",
+          "Independent board service"
+        ],
+        "Dedicated staff capacity": [
+          "Temporary general labor supply",
+          "Dedicated technical teams",
+          "Embedded specialist capacity",
+          "Seasonal staffing services"
+        ],
+        "Institutional administration": [
+          "Association administration",
+          "Research program administration",
+          "Cooperative management",
+          "Public program administration"
+        ]
+      }
+    },
+    "Health, care and personal services": {
+      "Healthcare and rehabilitation": {
+        "Clinical care": [
+          "Primary care consultations",
+          "Specialist clinical care",
+          "Dental care",
+          "Vision care",
+          "Nursing services"
+        ],
+        "Therapy and recovery": [
+          "Physiotherapy",
+          "Occupational therapy",
+          "Speech and language therapy",
+          "Addiction recovery services",
+          "Rehabilitation programs"
+        ],
+        "Mental and emotional health": [
+          "Psychological assessment",
+          "Psychotherapy",
+          "Family counseling",
+          "Crisis support services",
+          "Bereavement counseling"
+        ],
+        "Preventive support": [
+          "Preventive health checks",
+          "Dietetic care",
+          "Occupational health services",
+          "Hearing screening"
+        ]
+      },
+      "Daily support and social care": {
+        "Care for children": [
+          "Infant care",
+          "Early childhood day care",
+          "After-school care",
+          "In-home childcare"
+        ],
+        "Assisted living": [
+          "In-home personal care",
+          "Supported living assistance",
+          "Adult day care",
+          "Residential elder care",
+          "Respite care"
+        ],
+        "Participation and inclusion": [
+          "Workplace disability assistance",
+          "Disability accompaniment",
+          "Communication assistance",
+          "Social companionship",
+          "Community reintegration support"
+        ],
+        "Social support": [
+          "Social casework",
+          "Housing stability support",
+          "Family support services",
+          "Refugee settlement assistance"
+        ]
+      },
+      "Personal care and wellbeing": {
+        "Grooming and appearance": [
+          "Hair care services",
+          "Barber services",
+          "Nail care",
+          "Cosmetic skin care",
+          "Personal makeup services"
+        ],
+        "Relaxation and wellbeing": [
+          "Relaxation massage",
+          "Spa treatments",
+          "Guided relaxation",
+          "Personal wellness visits"
+        ],
+        "Life transitions": [
+          "Birth support",
+          "Postnatal household support",
+          "Funeral arrangements",
+          "End-of-life companionship"
+        ]
+      },
+      "Animal services": {
+        "Animal health and welfare": [
+          "Veterinary examinations",
+          "Veterinary treatment",
+          "Animal rehabilitation",
+          "Animal behavior therapy"
+        ],
+        "Animal care": [
+          "Pet sitting",
+          "Pet boarding",
+          "Dog walking",
+          "Animal grooming",
+          "Animal training"
+        ]
+      }
+    },
+    "Teaching, coaching and training": {
+      "Academic and foundational learning": {
+        "School education": [
+          "Early learning instruction",
+          "Primary school teaching",
+          "Secondary school teaching",
+          "School subject tutoring"
+        ],
+        "Adult academic learning": [
+          "Literacy instruction",
+          "Numeracy instruction",
+          "University-level instruction",
+          "Academic supervision",
+          "Exam preparation"
+        ],
+        "Language instruction": [
+          "Conversation classes",
+          "Professional language instruction",
+          "Sign language instruction",
+          "Reading and writing workshops"
+        ],
+        "Creative and intellectual development": [
+          "Logic and reasoning classes",
+          "Research skills instruction",
+          "Media literacy courses",
+          "Debate instruction"
+        ]
+      },
+      "Professional skill development": {
+        "Scientific and technical training": [
+          "Mathematics workshops",
+          "Data science training",
+          "Software development instruction",
+          "Laboratory skills training",
+          "Engineering training"
+        ],
+        "Occupational instruction": [
+          "Skilled trade instruction",
+          "Equipment operator training",
+          "Workplace safety education",
+          "Healthcare workforce training",
+          "Environmental field skills training"
+        ],
+        "Business skills": [
+          "People management training",
+          "Sales training",
+          "Entrepreneurship instruction",
+          "Financial literacy education",
+          "Project management training"
+        ]
+      },
+      "Personal skills and coaching": {
+        "Arts instruction": [
+          "Instrumental music lessons",
+          "Voice training",
+          "Visual arts workshops",
+          "Dance instruction",
+          "Creative writing workshops"
+        ],
+        "Physical skills": [
+          "Sports coaching",
+          "Movement classes",
+          "Outdoor skills instruction",
+          "Driver instruction"
+        ],
+        "Practical life skills": [
+          "Cooking lessons",
+          "Gardening instruction",
+          "Household repair classes",
+          "Independent living skills training"
+        ],
+        "Individual development": [
+          "Career coaching",
+          "Leadership coaching",
+          "Public speaking coaching",
+          "Study coaching",
+          "Personal accountability coaching"
+        ]
+      },
+      "Group development and knowledge exchange": {
+        "Facilitated learning": [
+          "Peer learning circles",
+          "Mentor-led apprenticeships",
+          "Professional learning cohorts",
+          "Guided study groups"
+        ],
+        "Organizational learning": [
+          "Team skills workshops",
+          "Train-the-trainer programs",
+          "Supervised workplace practice",
+          "Guided organizational exercises"
+        ]
+      }
+    },
+    "Experiences and communities": {
+      "Live arts and entertainment": {
+        "Performance attendance": [
+          "Concerts",
+          "Theater performances",
+          "Dance performances",
+          "Live comedy",
+          "Circus performances"
+        ],
+        "Exhibition and screening attendance": [
+          "Art exhibitions",
+          "Film screenings",
+          "Immersive installations",
+          "Museum visits",
+          "Live demonstrations"
+        ],
+        "Remote live participation": [
+          "Live online performances",
+          "Interactive live broadcasts",
+          "Live streamed spectator events",
+          "Hosted online watch parties"
+        ],
+        "Participatory stage and social entertainment": [
+          "Hosted game nights",
+          "Audience participation shows",
+          "Social dancing events",
+          "Recreational art sessions"
+        ]
+      },
+      "Recreation and travel": {
+        "Guided excursions": [
+          "Cultural tours",
+          "Nature excursions",
+          "Adventure outings",
+          "Guided astronomical observations"
+        ],
+        "Organized recreation": [
+          "Recreational sports sessions",
+          "Organized competitions",
+          "Spectator sports events",
+          "Leisure camps",
+          "Hosted play sessions"
+        ],
+        "Destination experiences": [
+          "Theme park visits",
+          "Rest and relaxation retreats",
+          "Hosted adventure holidays",
+          "Guided expedition trips",
+          "Farm visits"
+        ]
+      },
+      "Hospitality and ceremonies": {
+        "Lodging with services": [
+          "Hotel stays",
+          "Hosted guesthouse stays",
+          "Serviced campsite stays",
+          "Hosted group lodging"
+        ],
+        "Food and drink experiences": [
+          "Restaurant dining",
+          "Hosted tastings",
+          "Catered events",
+          "Pop-up dining experiences"
+        ],
+        "Personal and community occasions": [
+          "Hosted celebrations",
+          "Wedding ceremonies",
+          "Memorial ceremonies",
+          "Cultural holiday celebrations"
+        ]
+      },
+      "Convening and membership": {
+        "Professional gatherings": [
+          "Conferences",
+          "Industry fairs for attendees",
+          "Research symposia",
+          "Networking events"
+        ],
+        "Continuing communities": [
+          "Professional associations",
+          "Member social clubs",
+          "Interest-based online communities",
+          "Fan clubs",
+          "Local mutual support networks"
+        ],
+        "Group participation": [
+          "Facilitated discussions",
+          "Hosted civic forums",
+          "Faith community gatherings",
+          "Group volunteering programs",
+          "Community arts projects"
+        ]
+      }
+    },
+    "Intermediation and representation": {
+      "Trading and procurement": {
+        "Goods marketplaces": [
+          "Business procurement marketplaces",
+          "Consumer resale marketplaces",
+          "Agricultural exchanges",
+          "Recovered material exchanges"
+        ],
+        "Goods brokerage": [
+          "Wholesale brokerage",
+          "Import and export agency",
+          "Purchasing agency",
+          "Consignment sales",
+          "Goods auction services"
+        ],
+        "Energy and resource brokerage": [
+          "Electricity trading agency",
+          "Flexibility aggregation for third parties",
+          "Renewable supply contract brokerage",
+          "Environmental credit brokerage"
+        ]
+      },
+      "Work and service matching": {
+        "Employment matching": [
+          "Permanent recruitment",
+          "Executive search",
+          "Temporary worker introductions",
+          "Apprenticeship placement"
+        ],
+        "Service marketplaces": [
+          "Freelance project marketplaces",
+          "Local service booking marketplaces",
+          "Care provider matching",
+          "Professional referral networks",
+          "Creative commission marketplaces"
+        ],
+        "Personal and social matching": [
+          "Social introductions",
+          "Dating services",
+          "Mentor matching",
+          "Volunteer placement",
+          "Host and guest matching"
+        ],
+        "Collective participation": [
+          "Group purchasing coordination",
+          "Cooperative member matching",
+          "Project consortium formation",
+          "Donation crowdfunding platforms"
+        ]
+      },
+      "Property, capacity and travel brokerage": {
+        "Property transactions": [
+          "Property sales agency",
+          "Rental brokerage",
+          "Land acquisition agency",
+          "Commercial lease brokerage"
+        ],
+        "Capacity allocation": [
+          "Freight brokerage",
+          "Equipment rental marketplaces",
+          "Storage capacity exchanges",
+          "Shared ride matching"
+        ],
+        "Travel and ticketing": [
+          "Travel agency",
+          "Accommodation booking services",
+          "Passenger ticket agency",
+          "Event ticketing services"
+        ]
+      },
+      "Capital and intellectual property transactions": {
+        "Capital introduction": [
+          "Loan brokerage",
+          "Equity funding platforms",
+          "Business sale brokerage",
+          "Securities brokerage",
+          "Insurance brokerage"
+        ],
+        "Rights transactions": [
+          "Publishing representation",
+          "Music licensing agency",
+          "Technology licensing brokerage",
+          "Sports and talent representation",
+          "Sponsorship deal negotiation"
+        ]
+      },
+      "Transaction administration and advocacy": {
+        "Payment and settlement": [
+          "Payment processing",
+          "Money transfer services",
+          "Currency exchange services",
+          "Escrow administration",
+          "Clearing and settlement services",
+          "Custodial account services"
+        ],
+        "Dispute resolution": [
+          "Commercial mediation",
+          "Community mediation",
+          "Arbitration",
+          "Conciliation services"
+        ],
+        "Advocacy and client representation": [
+          "Legal representation",
+          "Patent filing representation",
+          "Tax authority representation",
+          "Customs representation",
+          "Collective bargaining representation",
+          "Public interest advocacy"
+        ]
+      }
+    },
+    "Advertising and audience access": {
+      "Published advertising inventory": {
+        "Editorial placements": [
+          "Print advertising space",
+          "Newsletter placements",
+          "Sponsored editorial slots",
+          "Directory advertising"
+        ],
+        "Broadcast and recorded placements": [
+          "Radio advertising slots",
+          "Television advertising slots",
+          "Podcast advertising slots",
+          "In-video advertising slots"
+        ],
+        "Digital advertising space": [
+          "Website display advertising",
+          "Sponsored search listings",
+          "In-app advertising",
+          "Sponsored marketplace listings"
+        ]
+      },
+      "Sponsorship and endorsement": {
+        "Association with an audience": [
+          "Event sponsorships",
+          "Team sponsorships",
+          "Venue naming sponsorships",
+          "Community sponsorships"
+        ],
+        "Personal endorsements": [
+          "Creator channel sponsorships",
+          "Ambassador appearances",
+          "Expert product demonstrations for sponsors",
+          "Paid creator product reviews"
+        ]
+      },
+      "Customer introductions for advertisers": {
+        "Performance advertising": [
+          "Qualified inquiries",
+          "Opt-in sales appointments",
+          "Attributed customer referrals",
+          "Affiliate introductions billed on conversion"
+        ],
+        "Targeted outreach": [
+          "Permission-based mailing placements",
+          "Member offer distribution",
+          "Sponsored product trials",
+          "Direct audience invitations"
+        ]
+      },
+      "Physical, event and embedded exposure": {
+        "Out-of-home placements": [
+          "Outdoor display advertising",
+          "Transit advertising space",
+          "In-venue digital signage",
+          "Retail display placements"
+        ],
+        "Participation by exhibitors": [
+          "Trade fair booths",
+          "Sponsored event demonstrations",
+          "Product sampling access",
+          "Conference exhibition packages"
+        ],
+        "Product placement in use": [
+          "Product placements in films",
+          "Branded items in live shows",
+          "In-game brand placements"
+        ]
+      }
+    },
+    "Capital and risk bearing": {
+      "Lending and credit": {
+        "Borrower finance": [
+          "Household loans",
+          "Business working capital loans",
+          "Project loans",
+          "Community development loans",
+          "Education loans"
+        ],
+        "Asset finance": [
+          "Property mortgages",
+          "Equipment finance contracts",
+          "Hire purchase finance",
+          "Vehicle finance contracts"
+        ],
+        "Transaction finance": [
+          "Invoice financing",
+          "Purchase order financing",
+          "Trade credit",
+          "Inventory financing"
+        ]
+      },
+      "Ownership and investment income": {
+        "Enterprise interests": [
+          "Dividend income from shares",
+          "Partnership profit interests",
+          "Cooperative distributions",
+          "Venture equity appreciation"
+        ],
+        "Contractual income claims": [
+          "Bond interest",
+          "Deposit interest",
+          "Acquired royalty streams",
+          "Acquired revenue participation rights",
+          "Secondary market debt claims"
+        ],
+        "Appreciation of held property": [
+          "Land appreciation",
+          "Building appreciation",
+          "Collectible appreciation",
+          "Stored commodity appreciation"
+        ],
+        "Fund and pooled investment holdings": [
+          "Diversified equity fund holdings",
+          "Listed property fund holdings",
+          "Infrastructure fund holdings",
+          "Pooled private credit interests"
+        ]
+      },
+      "Insurance and contingent obligations": {
+        "Insurance coverage": [
+          "Property insurance",
+          "Liability insurance",
+          "Personal protection cover",
+          "Income protection cover",
+          "Business interruption cover"
+        ],
+        "Guarantees and warranties": [
+          "Credit guarantees",
+          "Performance guarantees",
+          "Product warranty cover",
+          "Residual value guarantees",
+          "Rent guarantees"
+        ],
+        "Pooled and transferred risks": [
+          "Mutual risk pools",
+          "Reinsurance capacity",
+          "Weather risk cover",
+          "Price risk hedges"
+        ]
+      }
+    },
+    "Commercial rights and enterprises": {
+      "Transferable commercial permissions": {
+        "Brand and identity rights": [
+          "Trademark licenses",
+          "Trade name licenses",
+          "Character merchandising rights",
+          "Geographical brand permissions"
+        ],
+        "Market access permissions": [
+          "Territory distribution rights",
+          "Licensed dealership rights",
+          "Commercial concessions",
+          "Venue operating permissions"
+        ],
+        "Resource use entitlements": [
+          "Water use entitlements",
+          "Resource extraction entitlements",
+          "Grazing rights",
+          "Fishing access rights"
+        ]
+      },
+      "Transferable claims and identifiers": {
+        "Environmental and resource attributes": [
+          "Renewable energy certificates",
+          "Verified emissions reduction units",
+          "Verified removal credits",
+          "Certified habitat improvement units",
+          "Water savings certificates"
+        ],
+        "Scarce allocations": [
+          "Tradable emissions allowances",
+          "Tradable production quotas",
+          "Transferable capacity reservations",
+          "Transferable operating slots"
+        ],
+        "Digital identifiers and spaces": [
+          "Domain name transfers",
+          "Domain name leases",
+          "Transferable digital storefront rights",
+          "Transferable virtual land rights"
+        ]
+      },
+      "Integrated systems and enterprises": {
+        "Replicable business systems": [
+          "Franchises",
+          "Business format licenses without brand rights",
+          "Licensed operating networks",
+          "White-label business packages"
+        ],
+        "Operating business transfers": [
+          "Established physical business sales",
+          "Business unit carve-outs",
+          "Turnkey operating ventures",
+          "Digital business transfers"
+        ],
+        "Standalone commercial portfolios": [
+          "Transferable customer contracts",
+          "Distribution contract portfolios",
+          "Transferable order books",
+          "Servicing rights portfolios"
+        ]
+      },
+      "Intellectual property ownership": {
+        "Technical and design rights": [
+          "Patent assignments",
+          "Industrial design rights assignments",
+          "Trade secret portfolio transfers",
+          "Plant variety rights transfers"
+        ],
+        "Copyright and related rights": [
+          "Master recording ownership transfers",
+          "Music publishing catalogue transfers",
+          "Literary copyright assignments",
+          "Film copyright assignments",
+          "Software copyright assignments",
+          "Image library rights transfers"
+        ],
+        "Brand ownership": [
+          "Trademark assignments",
+          "Trade name acquisitions",
+          "Brand portfolio sales"
+        ]
+      }
+    }
+  }
+}

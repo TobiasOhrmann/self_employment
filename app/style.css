@@ -1,0 +1,54 @@
+/* Use keyed containers for local styling. Keep all interactive controls native. */
+.stMainBlockContainer {
+    max-width: 1210px;
+    padding: 2rem clamp(1.1rem, 4vw, 3.25rem) 4rem;
+}
+.st-key-navigation {
+    border-bottom: 1px solid #D5E0DC;
+    padding-bottom: 1rem;
+}
+.brand {
+    color: #133D34;
+    font: 690 1.25rem/1.3 "Source Sans", sans-serif;
+    letter-spacing: -.04em;
+    text-wrap: balance;
+}
+.st-key-navigation a {
+    padding: .5rem 1rem;
+    font-weight: 600;
+    color: #49645D;
+}
+.st-key-navigation a[aria-current="page"], .st-key-navigation a[aria-current="true"] {
+    color: #096252;
+    background: #DFEDE6;
+}
+h1, h2, h3 { letter-spacing: -.032em; }
+.stMainBlockContainer h1 { font-size: 2.2rem; padding: .5rem 0 0; }
+.st-key-filters, .st-key-monitor, .st-key-report {
+    background: white;
+    padding: clamp(1rem, 1.6vw, 1.25rem);
+}
+.st-key-monitor { background: #FAFCFB; }
+.st-key-monitor [data-testid="stProgress"] { --secondary-background-color: #DFEDE6; }
+.stMainBlockContainer [data-testid="stCaptionContainer"] p {
+    color: #48635B;
+}
+.st-key-filters label { font-weight: 600; }
+.st-key-filters button[kind="primary"] { min-width: 9.2rem; }
+.st-key-monitor pre, .st-key-monitor code { font-size: .79rem; }
+.empty {
+    border: 1px dashed #C5D6CF;
+    padding: 2rem 1rem;
+    text-align: center;
+    color: #597069;
+    border-radius: .75rem;
+    background: #FFFFFF70;
+    line-height: 1.6;
+}
+.empty b { color: #254A40; }
+@media (max-width: 650px) {
+    .st-key-navigation { gap: .35rem; }
+    .st-key-navigation .stElementContainer:has(.brand) { flex-basis: 100%; }
+    .st-key-navigation a { padding-inline: .5rem; }
+    .brand { font-size: 1.1rem; }
+}

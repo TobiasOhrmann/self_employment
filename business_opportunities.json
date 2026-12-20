@@ -1,0 +1,1386 @@
+{
+  "metadata": {
+    "title": "Business opportunity patterns",
+    "language": "en",
+    "levels": [
+      "category",
+      "family",
+      "group",
+      "type"
+    ],
+    "counts": {
+      "categories": 19,
+      "families": 65,
+      "groups": 160,
+      "types": 341
+    },
+    "scope": "One transferable explanation of why acting could create or capture value. A pattern can occur in many settings and support different responses. Industry, offer, source of change and historical examples are separate from the path.",
+    "coverage": "Original synthesis of recurring opportunities. Classify one counterfactual claim at a time. Boundaries reduce overlap without asserting that all openings are known or that a venture has just one cause.",
+    "companion": {
+      "industry_file": "industries.json",
+      "industry_question": "Where does the change occur and whom does it affect?",
+      "opportunity_question": "What recurring condition makes action worthwhile, and what would erase the gain?",
+      "idea_file": "business_ideas.json",
+      "idea_question": "What would the payer buy or the owner hold?",
+      "case_file": "business_opportunity_cases.json",
+      "guide": "business_opportunities.md",
+      "use": "Choose any opportunity pattern independently of an industry or an offer. Apply only explicit filters. Examples illustrate possible applications and never determine the scope.",
+      "example_file": "business_opportunity_examples.json"
+    },
+    "classification": {
+      "unit": "One claim about additional attainable value relative to the best alternative, including the option of waiting.",
+      "path_format": "Join the four exact labels in order with ' / '. A unique label or a listed category alias is a search shortcut.",
+      "rules": [
+        "Describe a change and its consequence. Separate the setting, the condition that opens an opportunity and any proposed response. A transferable pattern should still make sense with a different industry and form of offer.",
+        "For a concrete case specify who gains, who pays, the alternative, the measurable difference and the time window. Consider other responses to the same opening.",
+        "Complete this sentence. Without ___, this payer would have little reason to switch, or this return would disappear. Change one condition at a time, keeping plausible alternatives available.",
+        "Use Early positioning only for a claim about the extra benefit of acting before demand becomes clear. Compare an early and a delayed start. For a claim about why customers buy at either date, choose the condition that changes their decision. Keep other timing observations in the secondary dimensions.",
+        "Choose the narrowest applicable leaf using its full path. Record why the nearest rival fits less well. An offer, a company and its history may each contain several distinct opportunities.",
+        "If several mechanisms are necessary, prefer the one whose removal erases the most incremental contribution over the specified window. Use measured buyer behavior before estimates. For a genuine tie keep rival hypotheses under one opportunity and name the observation that would distinguish them. Leave the primary path unresolved until evidence separates them.",
+        "Count the same prospective orders or owner return once. For an uncovered claim record the nearest parent and the missing distinction. Never infer viability or adjust the research scope to fill a category."
+      ],
+      "within_category_ties": [
+        "Use the stage that creates the paid task. Initial setup, use, replacement and retirement can involve the same physical asset.",
+        "Use the actual limiting step for a chain of delays. Use the affected party's cost item for a chain of savings. Choose the most specific known failure before a general symptom.",
+        "Use the condition the buyer values at the point of choice. If access to a work changes but tastes do not, prefer the channel. If taste changes at unchanged access, prefer cultural value.",
+        "For a transfer of an operating business distinguish present trading cash flow, additional improvements and resale proceeds. Separate claims if each would stand on its own."
+      ]
+    },
+    "secondary_dimensions": {
+      "use": "Change drivers, discovery routes, timing and founder advantages can recur across all patterns. Timing alone does not demonstrate an advantage from early positioning.",
+      "source_of_change": [
+        "Technical progress",
+        "Social practices and values",
+        "Demography and household structure",
+        "Environmental change",
+        "Infrastructure and networks",
+        "Rules and public budgets",
+        "Factor prices and availability",
+        "Competitive structure",
+        "Acute disruption",
+        "Newly visible persistent need"
+      ],
+      "discovery_route": [
+        "Extrapolate a measured change",
+        "Work backwards from a committed project",
+        "Follow a product through its life cycle",
+        "Trace a queue or loss",
+        "Inspect user workarounds",
+        "Study unexpected failures or uses",
+        "Compare places or adjacent fields",
+        "Recombine existing capabilities",
+        "Test an unexpressed preference",
+        "Co-design a new practice with users",
+        "Study closures and business transfers"
+      ],
+      "timing": [
+        {
+          "window": "Early preparation",
+          "signal": "An upstream commitment precedes a later purchase.",
+          "test": "Compare the time needed to learn, qualify or build with the earliest and slowest plausible first orders. What advantage would waiting sacrifice?"
+        },
+        {
+          "window": "Threshold crossing",
+          "signal": "A cost, density or performance measure approaches the first economically workable level.",
+          "test": "Calculate the break-even threshold and compare markets on both sides. Check for an unbuilt complement."
+        },
+        {
+          "window": "Rapid expansion",
+          "signal": "Orders outpace the ability to respond.",
+          "test": "Compare contracted backlog with capacity already being added. Can a short-lived margin repay the investment?"
+        },
+        {
+          "window": "Established demand",
+          "signal": "Repeated purchases coexist with an identifiable gap.",
+          "test": "Measure switching and contribution against the best incumbent at ordinary prices."
+        },
+        {
+          "window": "Recurring or short-lived opening",
+          "signal": "A seasonal cycle, deadline or shock creates an identifiable window.",
+          "test": "Check whether assets can earn between peaks and what remains after the event."
+        },
+        {
+          "window": "Maturity and decline",
+          "signal": "A cohort ages or suppliers leave faster than existing customers.",
+          "test": "Model remaining units, service life and exit cost as volumes fall."
+        }
+      ],
+      "reason_to_enter_early": [
+        "Learn from customers",
+        "Qualify before orders open",
+        "Build a complementary capability",
+        "Earn trust",
+        "Secure a scarce input responsibly",
+        "Establish recurring service relationships",
+        "No demonstrated advantage"
+      ],
+      "source_of_advantage": [
+        "Scientific or engineering knowledge",
+        "Data and mathematical methods",
+        "Domain experience",
+        "Local access and relationships",
+        "Operational skill",
+        "Creative judgment",
+        "Rights or physical resources",
+        "Capital and time horizon",
+        "Cooperation with complementary partners"
+      ]
+    },
+    "project_screen": {
+      "instructions": "AGENTS.md",
+      "status": "Historical examples are descriptive and can include harmful practices. They grant no ethical, environmental, legal or commercial approval.",
+      "policy": "instructions/policy.md",
+      "founder": "instructions/founder.md"
+    },
+    "category_index": [
+      {
+        "category": "Early positioning",
+        "types": 12,
+        "inclusion_test": "A developing change is observable. Starting before demand is obvious could earn a gain that waiting for confirmation would forfeit.",
+        "boundary": "Compare the same response started now and later. Use Follow-on demand for extra work that remains equally available to late entrants. A change in preference alone belongs with Culture, identity and experience.",
+        "signal": "Compare preparation time, entry windows, adoption milestones and repeat learning with the earliest and latest credible order dates.",
+        "question_to_test": "Which orders, cost advantage or ability to respond would be lost by waiting, and what would an early start cost if the change stalls?",
+        "weakening_evidence": "Later entrants could copy quickly, buy equivalent capacity or learn from early failures. Carrying costs may consume the entire advantage.",
+        "search_terms": [
+          "early entry",
+          "emerging trends",
+          "first mover",
+          "timing",
+          "lead time",
+          "anticipation",
+          "option value",
+          "early positioning",
+          "early mover",
+          "getting ahead of a trend"
+        ]
+      },
+      {
+        "category": "Follow-on demand",
+        "types": 25,
+        "inclusion_test": "Each additional adoption, use or transition creates demand for a complementary activity, often after a lag.",
+        "boundary": "Count additional tasks caused by adoption or a transition. Use Early positioning when comparing early and delayed entry, and Bottlenecks and scarce capacity when an existing constraint limits completed work.",
+        "signal": "Compare installation cohorts, usage, waiting periods and observed orders for the next step.",
+        "question_to_test": "How many additional paid tasks follow a hundred new units, at what age and with what variation?",
+        "weakening_evidence": "Owners postpone replacement, share inputs, do the work themselves or buy it bundled from the original supplier.",
+        "search_terms": [
+          "derived demand",
+          "second-order effects",
+          "lifecycle",
+          "installed base",
+          "aftermarket",
+          "demographics"
+        ]
+      },
+      {
+        "category": "Culture, identity and experience",
+        "types": 21,
+        "inclusion_test": "Buyers attach value to what a choice means, how it feels or whom it connects them to. A shift in the zeitgeist can change that value.",
+        "boundary": "Compare equally functional and accessible alternatives. Use this path for preference between them. Use Follow-on demand for more people doing the same thing and Underserved users and settings for a functional mismatch.",
+        "signal": "Look for repeat purchases, fan-made variants, bookings, price premiums and behavior outside a launch campaign.",
+        "question_to_test": "Will the same audience pay again for the expression, experience or affiliation when novelty and discounts fade?",
+        "weakening_evidence": "Attention generates no paid conversion, or use disappears after promotion ends.",
+        "search_terms": [
+          "zeitgeist",
+          "taste",
+          "identity",
+          "status",
+          "fashion",
+          "nostalgia",
+          "subculture",
+          "entertainment",
+          "cultural shift"
+        ]
+      },
+      {
+        "category": "Underserved users and settings",
+        "types": 21,
+        "inclusion_test": "A defined group cannot get a satisfactory result from the standard design or service in its actual conditions.",
+        "boundary": "Test the same product at the same price and distance. A required adaptation belongs here. Use Access and convenience if simply bringing the standard offer closer would suffice.",
+        "signal": "Inspect modifications, excluded applicants, unusually high returns and repeated workarounds by subgroup.",
+        "question_to_test": "Does adapting one feature materially improve successful use for this group at a price someone will pay?",
+        "weakening_evidence": "Standard options work equally well after basic instruction or the adaptation costs more than the buyer values.",
+        "search_terms": [
+          "exclusion",
+          "accessibility",
+          "localization",
+          "user adaptation",
+          "lead users",
+          "extreme conditions"
+        ]
+      },
+      {
+        "category": "Access and convenience",
+        "types": 19,
+        "inclusion_test": "The standard result already works. Too much distance, time, effort or an inconvenient channel keeps people from using it.",
+        "boundary": "Use this path when users can obtain the same result more easily. Use Matching and trade for finding a counterparty, Bottlenecks and scarce capacity for a saturated step and Payment and incentives for an unaffordable minimum purchase.",
+        "signal": "Observe abandoned trips, incomplete orders, unpaid time, queues by opening hour and requests from unserved addresses.",
+        "question_to_test": "Will people complete more purchases or pay for the easier route with quality and final price held comparable?",
+        "weakening_evidence": "Use stays flat after the added effort is removed, or the cost of reaching users absorbs the margin.",
+        "search_terms": [
+          "convenience",
+          "delivery",
+          "distance",
+          "time",
+          "distribution",
+          "last mile",
+          "channels"
+        ]
+      },
+      {
+        "category": "Capability and performance",
+        "types": 18,
+        "inclusion_test": "A result people value becomes possible, or materially better, because a functional limit moves.",
+        "boundary": "Hold cost and throughput fixed. Ask whether buyers would still switch for the better result. Use Underserved users and settings for fitting a particular context and Reliability and protection for preventing losses.",
+        "signal": "Find specifications nobody meets, prototypes used despite rough edges and customers combining several inadequate substitutes.",
+        "question_to_test": "Can a buyer tell the difference on a realistic task, and does it change the purchase decision?",
+        "weakening_evidence": "A laboratory improvement disappears in use or the buyer already gets a sufficient result.",
+        "search_terms": [
+          "invention",
+          "breakthrough",
+          "engineering",
+          "science",
+          "functionality",
+          "performance threshold"
+        ]
+      },
+      {
+        "category": "Bottlenecks and scarce capacity",
+        "types": 20,
+        "inclusion_test": "One identifiable step limits completed, valuable work. Buyers or operators gain when relaxing that constraint increases total useful output.",
+        "boundary": "Look for a queue before the step and spare capacity after it. Use Cost and productivity when output stays fixed, and Follow-on demand when only a future increase in work is evidenced.",
+        "signal": "Measure queue length, lost orders, overtime, peak utilization and downstream idle time over a full cycle.",
+        "question_to_test": "If this step handled ten more units, how many more finished orders would be paid for and what would constrain the next ten?",
+        "weakening_evidence": "Another step immediately absorbs the gain, demand disappears off peak or the queue reflects batching with no lost orders.",
+        "search_terms": [
+          "bottleneck",
+          "constraint",
+          "shortage",
+          "throughput",
+          "queue",
+          "waiting list"
+        ]
+      },
+      {
+        "category": "Cost and productivity",
+        "types": 22,
+        "inclusion_test": "The same acceptable result can be delivered with fewer paid inputs or less effort. The savings can support a price cut, a fee or a higher margin.",
+        "boundary": "Compare like output at equal quality. Extra sales made possible by relieving a binding step belong with Bottlenecks and scarce capacity. A discarded output finding a second use belongs with Waste and idle resources.",
+        "signal": "Break down cost per accepted unit, including setup, failures, logistics and the buyer's time.",
+        "question_to_test": "After switching costs, who keeps how much of the saving at realistic volumes?",
+        "weakening_evidence": "At observed utilization the new fixed costs exceed the savings, or lower cost comes from shifting work or damage to others.",
+        "search_terms": [
+          "efficiency",
+          "process innovation",
+          "margin",
+          "scale economies",
+          "automation",
+          "productivity"
+        ]
+      },
+      {
+        "category": "Waste and idle resources",
+        "types": 20,
+        "inclusion_test": "An existing resource is discarded, unproductive or underused and can earn something in a second use.",
+        "boundary": "Identify the stranded resource and its realistic next best use. Avoiding its creation belongs with Cost and productivity. Buying a working asset for its existing income belongs with Ownership and succession.",
+        "signal": "Trace disposal invoices, empty trips, unbooked hours, surplus rights and usable material leaving the main process.",
+        "question_to_test": "How much recoverable value remains after collection, sorting, losses, treatment, displacement and return logistics?",
+        "weakening_evidence": "The stream is contaminated, too dispersed, already committed or disappears under prevention measures.",
+        "search_terms": [
+          "reuse",
+          "recycling",
+          "recovery",
+          "circular economy",
+          "waste heat",
+          "spare capacity",
+          "by-product"
+        ]
+      },
+      {
+        "category": "Information and decisions",
+        "types": 17,
+        "inclusion_test": "A consequential decision is poor or late because the decision maker cannot observe, interpret, predict or compare something.",
+        "boundary": "Ask what action changes with better knowledge. If the main obstacle is whether another party can be believed, use Trust and accountability. If the provider physically prevents harm, use Reliability and protection.",
+        "signal": "Look for manual sampling, parallel spreadsheets, persistent forecast errors, overlooked options or costly delay while facts arrive.",
+        "question_to_test": "Does information available before the decision improve the chosen action against the actual rule in use?",
+        "weakening_evidence": "The result arrives too late, cannot alter the decision or fails to beat a simple baseline after costs.",
+        "search_terms": [
+          "data",
+          "measurement",
+          "prediction",
+          "research",
+          "analytics",
+          "uncertainty",
+          "optimization"
+        ]
+      },
+      {
+        "category": "Trust and accountability",
+        "types": 14,
+        "inclusion_test": "A useful exchange is blocked by doubt about a counterparty, a claim, conduct or recourse.",
+        "boundary": "The parties could act if the claim or promise were credible. Use Information and decisions for uncertainty with aligned interests. Use Rules and entitlements for proof required solely by a binding rule.",
+        "signal": "Track verification effort, deposits, disputes, refusals to buy unseen and discounts applied to unverified goods.",
+        "question_to_test": "Will independent evidence or enforceable recourse change actual acceptance, price or repeat trade?",
+        "weakening_evidence": "Customers already trust the counterparty, or the verifier depends on the seller and cannot change buyer beliefs.",
+        "search_terms": [
+          "transparency",
+          "assurance",
+          "verification",
+          "quality",
+          "trust",
+          "recourse",
+          "reputation"
+        ]
+      },
+      {
+        "category": "Matching and trade",
+        "types": 18,
+        "inclusion_test": "Parties that could benefit from trade struggle to find each other or to agree on a viable exchange of quantity, price, location or timing.",
+        "boundary": "Ask whether simply introducing compatible parties or moving supply between markets closes the gap. If known parties need to work together after matching, use Coordination and compatibility.",
+        "signal": "Compare unfilled requests with unsold capacity, dispersed small lots, local price spreads and search time on both sides.",
+        "question_to_test": "Can enough counterparties transact repeatedly after search, inspection, transport, settlement and the option to trade directly?",
+        "weakening_evidence": "The apparent spread pays for quality differences or risk, or the market is too thin for repeat matches.",
+        "search_terms": [
+          "marketplace",
+          "brokerage",
+          "arbitrage",
+          "trade",
+          "aggregation",
+          "price discovery"
+        ]
+      },
+      {
+        "category": "Coordination and compatibility",
+        "types": 18,
+        "inclusion_test": "Known participants, components or complementary activities fail to work together. Joint action or a common interface unlocks the result.",
+        "boundary": "Assume the parties are known, credible and willing. Use this path when a shared rule, sequence, connection or organization is still missing. A binding capacity shortage has its own path.",
+        "signal": "Find redundant adapters, repeated bilateral agreements, failed handoffs, duplicated visits and investments awaiting one another.",
+        "question_to_test": "Can a small group demonstrate a gain before every potential participant joins, and who will maintain the arrangement?",
+        "weakening_evidence": "A necessary participant has no reason to adopt, exceptions dominate or the cost of migration exceeds the joint gain.",
+        "search_terms": [
+          "standardization",
+          "interoperability",
+          "cooperation",
+          "collective action",
+          "network effects"
+        ]
+      },
+      {
+        "category": "Reliability and protection",
+        "types": 16,
+        "inclusion_test": "A payer values a lower probability, shorter duration or smaller physical or social consequence of a harmful event.",
+        "boundary": "Ask whether the intervention changes the underlying outcome. A better warning alone belongs with Information and decisions. Paying for losses belongs with Funding and risk transfer.",
+        "signal": "Check incident frequency and severity, near misses, interruptions, repair times, affected outsiders and the cost of existing precautions.",
+        "question_to_test": "What loss becomes less likely or less severe, who avoids it, and how can the change be measured without exposing people to harm?",
+        "weakening_evidence": "The baseline risk is overstated, losses move elsewhere or a cheaper precaution removes most of the same risk.",
+        "search_terms": [
+          "resilience",
+          "maintenance",
+          "prevention",
+          "protection",
+          "adaptation",
+          "continuity"
+        ]
+      },
+      {
+        "category": "Funding and risk transfer",
+        "types": 14,
+        "inclusion_test": "A transaction needs someone to advance capital, absorb uncertainty or pool losses on terms the original party cannot sustain alone.",
+        "boundary": "Identify who supplies funds or bears a contingent loss. If only the price schedule changes, use Payment and incentives. Preventing the damaging event belongs with Reliability and protection.",
+        "signal": "Look for unfunded profitable orders, long payment gaps, rejected applications and volatile losses beyond a single balance sheet.",
+        "question_to_test": "Can the provider cover the cost of capital, correlated losses, service and defaults on terms that leave the customer better off?",
+        "weakening_evidence": "The underlying activity loses money even with adequate funding, or risk returns to a party unable to bear it.",
+        "search_terms": [
+          "finance",
+          "credit",
+          "insurance",
+          "hedging",
+          "working capital",
+          "pooling"
+        ]
+      },
+      {
+        "category": "Payment and incentives",
+        "types": 18,
+        "inclusion_test": "A valuable exchange is feasible, but the wrong party pays, the minimum commitment is too high or pricing discourages the desired behavior.",
+        "boundary": "Change the price, payer or reward while holding cost and performance fixed. If a substantial advance of funds or transfer of risk is essential, use Funding and risk transfer.",
+        "signal": "Compare walkaways at quoted prices, willingness to commit by usage level, who saves money and who controls the budget.",
+        "question_to_test": "Which terms produce more contribution after cannibalization, nonpayment, service costs and changes in behavior?",
+        "weakening_evidence": "The new terms move money between existing customers without expanding value, or rely on confusion, lock-in or exclusion.",
+        "search_terms": [
+          "pricing",
+          "affordability",
+          "incentives",
+          "subscription",
+          "payer",
+          "cross-subsidy"
+        ]
+      },
+      {
+        "category": "Rules and entitlements",
+        "types": 19,
+        "inclusion_test": "A binding rule, enforceable right, public purchase or policy incentive changes what is required, allowed or funded.",
+        "boundary": "Ask what business remains without the rule. Use Trust and accountability for voluntary assurance and Follow-on demand for extra workload that would arise even in its absence.",
+        "signal": "Check adopted texts, covered populations, commencement dates, exemptions, tender awards, actual disbursements and enforcement capacity.",
+        "question_to_test": "Which actor must act by what date, can they comply internally, and what happens if enforcement or payment slips?",
+        "weakening_evidence": "An exemption applies, a proposal never takes effect, a budget lapses or eligible buyers have a cheaper compliance route.",
+        "search_terms": [
+          "regulation",
+          "mandates",
+          "tax",
+          "procurement",
+          "intellectual property",
+          "subsidy"
+        ]
+      },
+      {
+        "category": "Supplier gaps and competitive entry",
+        "types": 15,
+        "inclusion_test": "Paying demand already exists. The commercial opening comes from missing, retreating or structurally unresponsive suppliers.",
+        "boundary": "Test whether a competent replacement at ordinary terms could win the business. Use a more specific customer benefit when winning depends on a better result. Use Ownership and succession for transfer of the operation itself.",
+        "signal": "Check lost dealerships, declined work, service closures, supplier concentration, offers from adjacent territories and terms at renewal.",
+        "question_to_test": "Would customers switch to a credible alternative on sustainable terms before incumbents return or retaliate?",
+        "weakening_evidence": "The previous provider left because demand was disappearing, or buyers are bound to an existing supplier.",
+        "search_terms": [
+          "competition",
+          "incumbent exit",
+          "replication",
+          "imitation",
+          "underserved accounts",
+          "distribution"
+        ]
+      },
+      {
+        "category": "Ownership and succession",
+        "types": 14,
+        "inclusion_test": "Control can pass to someone better able to sustain the activity, wait for a return or realize value that the present holder cannot.",
+        "boundary": "Identify what a different holder or time horizon changes. Ownership alone establishes no advantage. Use Funding and risk transfer for supplying finance, Waste and idle resources for a stranded resource and Cost and productivity for operating savings.",
+        "signal": "Inspect contracts, seller motives, owner dependence, maintenance records, vacancy, concentration and the cost of exit.",
+        "question_to_test": "After replacing the owner's labor at market cost, what transferable cash flow remains under adverse conditions?",
+        "weakening_evidence": "Earnings depend on the departing owner, rights cannot transfer or deferred upkeep and financing consume the return.",
+        "search_terms": [
+          "acquisition",
+          "succession",
+          "assets",
+          "ownership",
+          "investment",
+          "rent",
+          "valuation"
+        ]
+      }
+    ],
+    "classification_examples": [
+      {
+        "hypothesis": "If a qualification cycle takes longer than the time between a verified adoption threshold and first orders, preparing now could allow a supplier to compete for the first contracts.",
+        "path": "Early positioning / Preparing for a threshold / Long lead times / Preparation must begin before demand is obvious"
+      },
+      {
+        "hypothesis": "An early wave of replaced solar panels could create paid sorting work if owners actually retire them and pay for collection.",
+        "path": "Follow-on demand / Ageing and turnover / Renewal and retirement / Ending use creates unfinished obligations"
+      },
+      {
+        "hypothesis": "A local audience buys a second run of recordings in an emerging style despite cheap access to familiar music.",
+        "path": "Culture, identity and experience / Taste and expression / Emerging tastes / A new cultural preference takes shape"
+      },
+      {
+        "hypothesis": "A familiar tool can be used one-handed only after its controls are changed.",
+        "path": "Underserved users and settings / Human variation / Physical fit / Ordinary interaction assumes unavailable abilities"
+      },
+      {
+        "hypothesis": "Rural households order the same goods by post to avoid a long trip to a shop.",
+        "path": "Access and convenience / Spatial reach / Distance to users / Distance excludes willing users"
+      },
+      {
+        "hypothesis": "A buyer can now separate two materials that previously left the plant as a mixture.",
+        "path": "Capability and performance / New functions / New results / A technical barrier to transformation falls"
+      },
+      {
+        "hypothesis": "Reassigning preparation work frees the only specialist who can complete more cases.",
+        "path": "Bottlenecks and scarce capacity / Workforce constraints / Specialist availability / Routine work consumes scarce expertise"
+      },
+      {
+        "hypothesis": "Changing the production route cuts the cost per kilogram while the buyer receives the same grade.",
+        "path": "Cost and productivity / Input requirements / Conversion efficiency / The same result takes fewer resources"
+      },
+      {
+        "hypothesis": "A site finds an off-taker for heat that would otherwise leave through its cooling system.",
+        "path": "Waste and idle resources / Residual flows / Unused flows / A dissipating flow retains useful potential"
+      },
+      {
+        "hypothesis": "Changing the time of a purchase using a demand forecast saves more than a fixed ordering rule.",
+        "path": "Information and decisions / Foresight / Predictable variation / Expected demand or prices change a commitment"
+      },
+      {
+        "hypothesis": "An inspected used machine sells for more than an otherwise equivalent machine of unknown condition.",
+        "path": "Trust and accountability / Hidden attributes / Hidden quality / Buyers cannot assess condition before commitment"
+      },
+      {
+        "hypothesis": "A carrier returning from a delivery and a shipper on that route cannot find one another in time.",
+        "path": "Matching and trade / Counterparty search / Specific matches / Availability must coincide in time or place"
+      },
+      {
+        "hypothesis": "Riders can use an existing fare card across networks once operators agree to recognize it.",
+        "path": "Coordination and compatibility / Interfaces / Information exchange / One participant rejects another’s credentials"
+      },
+      {
+        "hypothesis": "A second supply route keeps a plant running during outages at its usual source.",
+        "path": "Reliability and protection / Continuity / External shocks / Essential outside support can fail"
+      },
+      {
+        "hypothesis": "Local property insurers need help covering concentrated losses after a regional disaster.",
+        "path": "Funding and risk transfer / Loss concentration / Pooling exposures / Shared exposure defeats local diversification"
+      },
+      {
+        "hypothesis": "Households make occasional calls when they can pay for a call without committing to a whole handset.",
+        "path": "Payment and incentives / Commitment and affordability / Minimum commitment / Minimum commitments exceed expected use"
+      },
+      {
+        "hypothesis": "A time-limited investment credit could pull equipment orders forward before eligibility ends.",
+        "path": "Rules and entitlements / Public demand and price signals / Financial incentives / An expiring incentive moves commitments forward"
+      },
+      {
+        "hypothesis": "An independent workshop can keep servicing appliances after the manufacturer stops supporting them.",
+        "path": "Supplier gaps and competitive entry / Vacated positions / Supplier withdrawal / Failure leaves existing users without support"
+      },
+      {
+        "hypothesis": "A retiring proprietor can transfer a working business to staff able to retain its customers.",
+        "path": "Ownership and succession / Business continuity / Succession / Insiders can preserve relationships during succession"
+      }
+    ],
+    "aliases": {
+      "early entry": "Early positioning",
+      "bottleneck": "Bottlenecks and scarce capacity",
+      "zeitgeist": "Culture, identity and experience"
+    }
+  },
+  "tree": {
+    "Early positioning": {
+      "Learning before demand grows": {
+        "Customer learning": [
+          "Early trials reveal preferences that take time to learn",
+          "Repeated use builds trust before alternatives arrive"
+        ],
+        "Operational learning": [
+          "Repeated practice builds a cost advantage",
+          "Partners must learn to deliver together"
+        ]
+      },
+      "Preparing for a threshold": {
+        "Long lead times": [
+          "Preparation must begin before demand is obvious",
+          "Early coverage makes later adoption possible"
+        ],
+        "Limited windows": [
+          "Demand will peak before a late entrant is ready",
+          "Access closes between rounds of admission"
+        ]
+      },
+      "Keeping options open": {
+        "Reversible preparation": [
+          "An early trial preserves the ability to respond to a shock",
+          "Small commitments shorten the response to uncertain demand"
+        ],
+        "Scarce positions": [
+          "Early commitments secure access to a scarce complement",
+          "Early participation shapes a shared convention"
+        ]
+      }
+    },
+    "Follow-on demand": {
+      "Consequences of adoption": {
+        "Adoption prerequisites": [
+          "New adoption requires local preparation",
+          "New participants lack initial know-how",
+          "Adoption depends on a missing complement"
+        ],
+        "Recurring use": [
+          "Each use creates another paid task",
+          "A growing base needs continuing support",
+          "More dependencies increase complexity"
+        ],
+        "Critical mass": [
+          "Expansion on one side creates demand on the other",
+          "Scale sustains a previously uneconomic complement"
+        ]
+      },
+      "Cohorts and life events": {
+        "Cohort transitions": [
+          "A large cohort reaches a predictable transition",
+          "Changing group sizes alter the unit of demand"
+        ],
+        "New responsibilities": [
+          "Participation creates repeated occasions",
+          "A new role brings additional duties"
+        ],
+        "Geographic concentration": [
+          "Relocation creates needs across places",
+          "More people in one place sustain local demand"
+        ]
+      },
+      "Ageing and turnover": {
+        "Predictable ageing": [
+          "Accumulated use eventually forces intervention",
+          "Time since adoption triggers a decision"
+        ],
+        "Renewal and retirement": [
+          "Replacement decisions cluster in time",
+          "Ending use creates unfinished obligations"
+        ]
+      },
+      "Transition work": {
+        "Switching between systems": [
+          "Old and new must coexist temporarily",
+          "Existing resources must change over",
+          "Participants must relearn a task"
+        ],
+        "Effects of expansion": [
+          "Growth imposes costs on others",
+          "More activity creates oversight and disputes",
+          "Shared support must grow with adoption",
+          "Expansion creates demand for reversal"
+        ]
+      }
+    },
+    "Culture, identity and experience": {
+      "Taste and expression": {
+        "Emerging tastes": [
+          "A new cultural preference takes shape",
+          "Acceptance spreads beyond early enthusiasts"
+        ],
+        "Taste cycles": [
+          "A neglected style regains appeal",
+          "Familiarity turns into fatigue",
+          "Reinterpretation reaches a different audience"
+        ],
+        "Sensory preferences": [
+          "Sensory qualities change the preferred experience",
+          "Functionally similar choices become means of expression"
+        ]
+      },
+      "Social meaning": {
+        "Affiliation and representation": [
+          "Visible affiliation becomes valuable",
+          "People seek representation on their own terms"
+        ],
+        "Status and aspiration": [
+          "New signals of distinction emerge",
+          "Choices express an imagined future self"
+        ],
+        "Values and norms": [
+          "Conduct matters to voluntary choice",
+          "Declining stigma releases demand",
+          "A backlash creates demand for the opposite"
+        ]
+      },
+      "Participation and feeling": {
+        "Shared occasions": [
+          "A new ritual brings people together",
+          "People seek recurring opportunities for connection"
+        ],
+        "Agency and enjoyment": [
+          "Participants want to shape the outcome",
+          "Progress becomes rewarding in itself",
+          "Participation gains value from known peers"
+        ],
+        "Emotional rewards": [
+          "People seek a change of emotional state",
+          "Choices preserve memories or express care"
+        ]
+      }
+    },
+    "Underserved users and settings": {
+      "Human variation": {
+        "Physical fit": [
+          "Standard dimensions restrict participation",
+          "Ordinary interaction assumes unavailable abilities",
+          "Individual physical variation calls for a different approach"
+        ],
+        "Sensory and cognitive access": [
+          "A single mode of perception excludes users",
+          "The task exceeds a group’s processing capacity"
+        ],
+        "Language and understanding": [
+          "Participation assumes specialized literacy",
+          "Meaning is lost across languages or conventions"
+        ]
+      },
+      "Specific uses": {
+        "Life circumstances": [
+          "Shared responsibilities disrupt individual use",
+          "Needs change faster than the standard design"
+        ],
+        "Rules of practice": [
+          "Personal commitments rule out standard choices",
+          "Local practices conflict with default assumptions"
+        ],
+        "Differences in experience": [
+          "Experienced users outgrow standard limits",
+          "Infrequent use prevents familiarity",
+          "A single difficulty level excludes mixed groups"
+        ]
+      },
+      "Operating conditions": {
+        "Adverse conditions": [
+          "Environmental extremes defeat ordinary performance",
+          "Normal supporting conditions are unreliable"
+        ],
+        "Unusual scale or location": [
+          "Available space or mobility constrains use",
+          "Small or isolated users lack local support"
+        ],
+        "Inherited constraints": [
+          "Existing arrangements limit permissible changes",
+          "Local inputs differ from standard assumptions",
+          "Proven approaches fail under local conventions"
+        ]
+      }
+    },
+    "Access and convenience": {
+      "Spatial reach": {
+        "Distance to users": [
+          "Distance excludes willing users",
+          "Moving the user is impractical"
+        ],
+        "Completion of access": [
+          "The final handover has no convenient location",
+          "Collection or return imposes an extra journey"
+        ]
+      },
+      "Timing of access": {
+        "Availability windows": [
+          "Operating hours exclude ready customers",
+          "Finding a mutually suitable time prevents use"
+        ],
+        "Elapsed time": [
+          "Travel consumes most of the available time",
+          "Delays make a satisfactory result less useful"
+        ]
+      },
+      "Effort of use": {
+        "Starting and stopping": [
+          "Excessive effort deters first use",
+          "Difficulty leaving deters initial commitment"
+        ],
+        "Recurring effort": [
+          "Small repeated tasks deter use",
+          "Remembering to act is itself a burden"
+        ],
+        "Organization of a task": [
+          "Managing the task interrupts other work",
+          "Participation requires unnecessary physical presence or effort"
+        ]
+      },
+      "Channels of participation": {
+        "Available routes": [
+          "Activity moves to a different point of access",
+          "Users seek greater independence or discretion",
+          "People need assistance to obtain an existing result"
+        ],
+        "Continuity across channels": [
+          "Changing channels interrupts progress",
+          "Transfer to another person or place breaks access"
+        ]
+      }
+    },
+    "Capability and performance": {
+      "New functions": {
+        "New results": [
+          "A previously unavailable resource becomes usable",
+          "A technical barrier to transformation falls"
+        ],
+        "Extended reach": [
+          "A functional limit on distance falls",
+          "Useful performance lasts beyond a previous time limit"
+        ],
+        "New human capabilities": [
+          "People regain an unavailable function",
+          "People can do something formerly beyond their abilities"
+        ]
+      },
+      "Better output": {
+        "Precision and consistency": [
+          "Accuracy crosses a useful threshold",
+          "Results become repeatable enough for a new use"
+        ],
+        "Performance per unit": [
+          "More useful effect fits in the same quantity",
+          "Output rises within a fixed space"
+        ],
+        "Speed of response": [
+          "Feedback becomes fast enough for interaction",
+          "Completion fits inside a previously missed window"
+        ]
+      },
+      "Breaking trade-offs": {
+        "Simultaneous properties": [
+          "Previously conflicting qualities become compatible",
+          "Mobility no longer sacrifices function"
+        ],
+        "Versatility": [
+          "One approach adapts to several tasks",
+          "Useful performance survives changes of scale or input"
+        ],
+        "Tight resource limits": [
+          "Performance survives a tighter resource limit",
+          "Dependence on a problematic input falls away"
+        ]
+      }
+    },
+    "Bottlenecks and scarce capacity": {
+      "Workforce constraints": {
+        "Specialist availability": [
+          "Routine work consumes scarce expertise",
+          "Too few people can authorize or supervise completion",
+          "Building competence takes longer than demand allows"
+        ],
+        "Staff coverage": [
+          "Qualified people are absent where needed",
+          "Staffing cannot absorb variation"
+        ]
+      },
+      "Capacity limits": {
+        "Capacity at a critical step": [
+          "One saturated step caps completion",
+          "Interruptions consume time at the limiting step"
+        ],
+        "Fixed limits on simultaneous work": [
+          "Work in progress has nowhere to wait",
+          "Every available place is occupied"
+        ],
+        "Flow constraints": [
+          "Transfers tie up the limiting resource",
+          "A shared route caps total flow",
+          "Final access slots cap completion"
+        ]
+      },
+      "Critical inputs": {
+        "Essential inputs": [
+          "A scarce input holds up otherwise ready work",
+          "Peak needs outrun available inputs"
+        ],
+        "External dependencies": [
+          "Outside lead times postpone the start",
+          "External clearance limits completion"
+        ]
+      },
+      "Variable load": {
+        "Temporary shortfalls": [
+          "Synchronized demand exceeds normal capacity",
+          "A disruption concentrates work elsewhere"
+        ],
+        "Scheduling losses": [
+          "Poor sequencing leaves effective capacity unused",
+          "Scarce time goes to the wrong task or goes unused"
+        ]
+      }
+    },
+    "Cost and productivity": {
+      "Work organization": {
+        "Repetitive work": [
+          "Repetition absorbs avoidable effort",
+          "Separate steps can be combined",
+          "Preparation repeats across similar tasks"
+        ],
+        "Organization of work": [
+          "Changes in task allocation reduce wasted effort",
+          "Fewer intermediaries reduce total work"
+        ],
+        "Learning and reuse": [
+          "Experience shortens subsequent work",
+          "Prior work can be reused across cases"
+        ]
+      },
+      "Input requirements": {
+        "Conversion efficiency": [
+          "The same result takes fewer resources",
+          "Relative input costs favor a different approach"
+        ],
+        "Yield and quality": [
+          "Better yield reduces waste per accepted result",
+          "Excess input adds no useful quality"
+        ],
+        "Operating intensity": [
+          "Avoidable overhead persists between uses",
+          "Flexible timing lowers operating costs",
+          "Inputs remain useful for more cycles"
+        ]
+      },
+      "Scale and scope": {
+        "Shared overhead": [
+          "More activity spreads fixed costs",
+          "Related variants share a common base"
+        ],
+        "Structure of production": [
+          "Fewer distinct steps or parts lower complexity",
+          "A different batch size changes unit cost"
+        ]
+      },
+      "Movement and storage": {
+        "Movement costs": [
+          "Greater density lowers the cost per movement",
+          "A different location or route lowers the cost of movement"
+        ],
+        "Inventory costs": [
+          "Later commitments reduce excess reserves",
+          "Fewer handovers reduce handling effort"
+        ]
+      }
+    },
+    "Waste and idle resources": {
+      "Residual flows": {
+        "Residual outputs": [
+          "A discarded output substitutes for new inputs",
+          "A valuable fraction remains in the residue"
+        ],
+        "Unused flows": [
+          "A dissipating flow retains useful potential",
+          "Lower requirements allow a second use of the same flow"
+        ],
+        "Surplus production": [
+          "Excess output suits a different buyer",
+          "Unused output loses value unless consumed soon"
+        ]
+      },
+      "Extending useful life": {
+        "Further use of the whole": [
+          "Restoring function opens another cycle of use",
+          "Reduced performance is adequate elsewhere",
+          "Repeated use displaces repeated replacement"
+        ],
+        "Partial recovery": [
+          "Intact elements retain value after the whole fails",
+          "Recovery restores value to degraded inputs"
+        ]
+      },
+      "Idle capacity": {
+        "Idle assets": [
+          "Outside users can occupy spare capacity",
+          "A different use fills a temporary vacancy"
+        ],
+        "Gaps in utilization": [
+          "Unused capacity accompanies a required activity",
+          "Demand peaks at complementary times",
+          "Released capacity expires without rapid reassignment"
+        ]
+      },
+      "Untapped knowledge and skills": {
+        "Dormant knowledge": [
+          "Unused discoveries suit a new purpose",
+          "Existing information has a permitted second audience"
+        ],
+        "Latent skills": [
+          "Underused expertise can meet intermittent needs",
+          "Rare knowledge gains value when passed on"
+        ]
+      }
+    },
+    "Information and decisions": {
+      "Observation": {
+        "Missing observations": [
+          "Relevant conditions escape detection",
+          "Coverage gaps conceal important differences"
+        ],
+        "Usable evidence": [
+          "Existing records cannot be combined reliably",
+          "Information arrives after the decision"
+        ]
+      },
+      "Interpretation": {
+        "Diagnosis": [
+          "Competing causes imply different actions",
+          "Averages or noise conceal a material change"
+        ],
+        "Comparison": [
+          "Alternatives are described on different terms",
+          "A common benchmark is missing"
+        ]
+      },
+      "Foresight": {
+        "Predictable variation": [
+          "Expected demand or prices change a commitment",
+          "Upcoming conditions change the best time to act"
+        ],
+        "Uncertain outcomes": [
+          "Interdependent or extreme outcomes dominate losses",
+          "Plausible futures require different preparations"
+        ]
+      },
+      "Choice and feedback": {
+        "Constrained choices": [
+          "Allocation changes the value of scarce resources",
+          "Competing objectives obscure the best available choice"
+        ],
+        "Learning from action": [
+          "Smaller trials can resolve an expensive uncertainty",
+          "Decision makers overlook the results of past choices",
+          "Unexpected behavior reveals an unrecognized need"
+        ]
+      }
+    },
+    "Trust and accountability": {
+      "Hidden attributes": {
+        "Hidden quality": [
+          "Buyers cannot assess condition before commitment",
+          "Buyers cannot substantiate a claimed distinction"
+        ],
+        "Origin and conduct": [
+          "An incomplete history casts doubt on legitimacy",
+          "Important conduct is invisible to the buyer"
+        ],
+        "Counterparty identity": [
+          "Identity or competence is uncertain",
+          "A counterparty lacks credible independence or history"
+        ]
+      },
+      "Performance of promises": {
+        "Exchange safeguards": [
+          "Each side fears performing first",
+          "The parties cannot agree whether performance occurred"
+        ],
+        "Continuing duties": [
+          "Delegated actions cannot be observed",
+          "Shared resources cannot be accounted for"
+        ]
+      },
+      "Redress and confidence": {
+        "Remedies": [
+          "The cost of redress deters participation",
+          "Disputed responsibility undermines confidence"
+        ],
+        "Credible representation": [
+          "Conflicted recommendations lose credibility",
+          "Delegation lacks independent oversight"
+        ]
+      }
+    },
+    "Matching and trade": {
+      "Counterparty search": {
+        "Fragmented supply": [
+          "Dispersed suppliers are hard to find",
+          "Small providers lack direct access to buyers"
+        ],
+        "Specific matches": [
+          "Availability must coincide in time or place",
+          "A narrow combination of attributes must match"
+        ],
+        "New market formation": [
+          "Participants wait for others to move first",
+          "Dispersed interest fails to form an active market"
+        ]
+      },
+      "Separation across markets": {
+        "Spatial gaps": [
+          "Conditions differ enough to justify moving supply",
+          "Exchange stops at a boundary despite demand beyond it"
+        ],
+        "Time gaps": [
+          "Supply and demand occur in different periods",
+          "An opportunity to trade expires quickly"
+        ]
+      },
+      "Transaction size": {
+        "Aggregation": [
+          "Small supplies fall below a viable volume",
+          "Small demands fall below a viable commitment"
+        ],
+        "Subdivision": [
+          "An indivisible quantity exceeds individual needs",
+          "Different buyers value different parts"
+        ]
+      },
+      "Price discovery": {
+        "Uncertainty about value": [
+          "A thin market obscures what others would pay",
+          "Negotiation costs prevent agreement"
+        ],
+        "Balancing commitments": [
+          "One side lacks a credible future commitment",
+          "The timing of offers prevents a market from clearing"
+        ]
+      }
+    },
+    "Coordination and compatibility": {
+      "Interfaces": {
+        "Physical compatibility": [
+          "Adjacent parts cannot connect",
+          "Movement or substitution breaks compatibility"
+        ],
+        "Information exchange": [
+          "Inconsistent records obstruct joint action",
+          "One participant rejects another’s credentials"
+        ],
+        "Common rules": [
+          "Inconsistent definitions prevent agreement",
+          "Complementary contributions lack a common framework"
+        ]
+      },
+      "Work across boundaries": {
+        "Handoffs": [
+          "Responsibility falls between participants",
+          "Context is lost when work changes hands"
+        ],
+        "Synchronization": [
+          "Interdependent schedules conflict",
+          "Several parties require access at the same time"
+        ],
+        "Integration": [
+          "No participant takes responsibility for the whole",
+          "Complementary actions must succeed together"
+        ]
+      },
+      "Collective action": {
+        "Collective strength": [
+          "Acting alone weakens participants’ bargaining position",
+          "Separate efforts cannot deliver a common standard or scale"
+        ],
+        "Shared investment": [
+          "Each party waits for others to commit",
+          "The benefits of investment spill beyond the investor"
+        ],
+        "Governance": [
+          "A shared dependency lacks effective oversight",
+          "Participants lack a way to make binding joint decisions"
+        ]
+      }
+    },
+    "Reliability and protection": {
+      "Preventing damage": {
+        "Direct harm": [
+          "Recurring exposure damages assets",
+          "Avoidable exposure puts people at risk"
+        ],
+        "Wider exposure": [
+          "Harm spreads beyond the originating activity",
+          "Changing external conditions threaten future output"
+        ],
+        "Loss of integrity": [
+          "Normal conditions degrade valuable output",
+          "Errors propagate through successive steps"
+        ]
+      },
+      "Continuity": {
+        "Operating failures": [
+          "Routine actions or wear cause interruptions",
+          "A single internal dependency threatens continuity"
+        ],
+        "External shocks": [
+          "Essential outside support can fail",
+          "Disruption removes access to local capabilities"
+        ],
+        "Compounding damage": [
+          "Small failures become irreversible if left untreated",
+          "Preventive action is mistimed or omitted"
+        ]
+      },
+      "Recovery": {
+        "Speed of restoration": [
+          "Returning to normal takes longer than expected",
+          "A temporary substitute is missing during recovery"
+        ],
+        "Limiting lasting harm": [
+          "Initial damage triggers further losses",
+          "A short interruption can cause permanent loss"
+        ]
+      }
+    },
+    "Funding and risk transfer": {
+      "Gaps in funding": {
+        "Working capital": [
+          "Work must start before cash is available",
+          "Payment arrives too late to sustain operations"
+        ],
+        "Investment funding": [
+          "Returns arrive too late to cover initial outlays",
+          "Funding needs fall below an economic minimum"
+        ],
+        "Access to capital": [
+          "Conventional evidence of repayment ability is missing",
+          "Uneven receipts conflict with rigid obligations"
+        ]
+      },
+      "Loss concentration": {
+        "Pooling exposures": [
+          "Occasional large losses overwhelm individuals",
+          "Shared exposure defeats local diversification"
+        ],
+        "Guarantees": [
+          "Required assurances immobilize resources",
+          "Uncertain residual losses deter commitment"
+        ]
+      },
+      "Sharing variability": {
+        "Market exposures": [
+          "Price movements between commitments threaten margins",
+          "Currency or rate movements threaten future obligations"
+        ],
+        "Joint upside and downside": [
+          "An uncertain outcome requires several risk bearers",
+          "The timing of returns requires contingent commitments"
+        ]
+      }
+    },
+    "Payment and incentives": {
+      "Commitment and affordability": {
+        "Minimum commitment": [
+          "Minimum commitments exceed expected use",
+          "A price threshold excludes willing buyers"
+        ],
+        "Payment timing": [
+          "Payment dates conflict with available income",
+          "Changing when payment occurs reduces collection costs"
+        ],
+        "Price uncertainty": [
+          "Exposure to unexpected charges deters use",
+          "Uncertain requirements impede advance agreement"
+        ]
+      },
+      "Differences in willingness to pay": {
+        "Differences between groups": [
+          "Some groups can sustain access for others",
+          "Higher combined volume changes acceptable terms"
+        ],
+        "Timing and intensity": [
+          "Different urgency supports different terms",
+          "Frequency changes the preferred commitment"
+        ]
+      },
+      "Changing the payer": {
+        "Indirect beneficiaries": [
+          "Someone other than the user captures most of the benefit",
+          "No single beneficiary gains enough to pay alone"
+        ],
+        "Participation subsidies": [
+          "A third party values wider participation",
+          "Participation raises returns on a complementary activity"
+        ]
+      },
+      "Aligning rewards": {
+        "Results and participation": [
+          "Rewards favor effort over useful outcomes",
+          "Contributors lack a share in the gains"
+        ],
+        "Investment incentives": [
+          "The person who incurs a cost does not reap the saving",
+          "Obligations end before the benefits arrive"
+        ]
+      }
+    },
+    "Rules and entitlements": {
+      "New obligations": {
+        "Evidence and reporting": [
+          "A new or recurring obligation requires evidence",
+          "Proof of compliance must be independently checkable"
+        ],
+        "Required changes": [
+          "Existing arrangements no longer meet required standards",
+          "Previously allowed inputs or impacts become restricted"
+        ],
+        "Responsibility for outcomes": [
+          "Duties extend beyond the original transaction",
+          "A previously optional benefit becomes mandatory"
+        ]
+      },
+      "Market access": {
+        "Permission to compete": [
+          "An exclusive position opens to outsiders",
+          "Restrictions on a valuable activity are lifted"
+        ],
+        "Qualification": [
+          "A new eligibility window opens",
+          "Recognition in another jurisdiction expands access"
+        ],
+        "Control of rights": [
+          "A newly assignable permission gains value",
+          "Existing restrictions cease to bind",
+          "Exclusivity protects an investment in serving a market"
+        ]
+      },
+      "Public demand and price signals": {
+        "Funded purchases": [
+          "Collective funding creates a new paying customer",
+          "Existing spending becomes open to new entrants"
+        ],
+        "Financial incentives": [
+          "An expiring incentive moves commitments forward",
+          "Public support changes the minimum viable return"
+        ],
+        "Liability and charges": [
+          "A newly priced impact changes behavior",
+          "New obligations reward measured improvements"
+        ]
+      }
+    },
+    "Supplier gaps and competitive entry": {
+      "Vacated positions": {
+        "Supplier withdrawal": [
+          "Failure leaves existing users without support",
+          "A voluntary exit leaves demand behind"
+        ],
+        "Support gaps": [
+          "Support stops before the need expires",
+          "Consolidation abandons part of the customer base"
+        ]
+      },
+      "Neglected demand": {
+        "Neglected accounts": [
+          "Existing providers overlook small but viable customers",
+          "Routine rules exclude valuable exceptions"
+        ],
+        "Conflicting interests": [
+          "Protecting existing income discourages a useful change",
+          "Existing relationships prevent independent provision"
+        ]
+      },
+      "Alternative supply": {
+        "Buyer diversification": [
+          "Dependence on a single source becomes costly",
+          "Buyers seek independence from bundled obligations"
+        ],
+        "Replication": [
+          "A proven approach has yet to reach another place",
+          "An established practice has yet to cross into another field",
+          "Existing demand can sustain another provider"
+        ],
+        "Changes in distribution": [
+          "Established providers lag a new channel",
+          "A change in the chain opens direct access"
+        ]
+      }
+    },
+    "Ownership and succession": {
+      "Business continuity": {
+        "Succession": [
+          "A departing owner needs someone to take over",
+          "Insiders can preserve relationships during succession"
+        ],
+        "Changes in control": [
+          "A viable activity can stand apart from its parent",
+          "Responsibility can pass to an existing operator"
+        ]
+      },
+      "Persistence of value": {
+        "Continuing use": [
+          "Existing commitments outlast a change in control",
+          "Recurring use can support the cost of retaining control"
+        ],
+        "Transferable claims": [
+          "An established right continues to generate income",
+          "Future proceeds can be separated from operations"
+        ]
+      },
+      "Differences in valuation": {
+        "Changes of use": [
+          "A different purpose raises attainable value",
+          "Joint control unlocks value unavailable separately"
+        ],
+        "Differences in holding period": [
+          "The current holder must exit before value matures",
+          "A longer horizon changes the attainable return"
+        ],
+        "Stewardship": [
+          "Deferred action depresses current returns",
+          "Unclear responsibility prevents productive use"
+        ]
+      }
+    }
+  }
+}

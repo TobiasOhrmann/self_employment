@@ -1,0 +1,701 @@
+{
+  "metadata": {
+    "title": "Sources of observable change",
+    "language": "en",
+    "unit": "A family describes how evidence originates. The same publisher can produce several kinds of evidence.",
+    "coverage": "Start with the listed examples and seek equivalents in the requested market. Sources are search leads, never evidence on their own.",
+    "defaults": "Use public web pages in local languages and English. EU examples supplement general examples only for EU markets. A connector is an optional shortcut.",
+    "routing": "Only the industry, market and neutral coverage history affect Discovery. Combine ancestor profiles with representative descendant terminology. Give each family a perspective, including specialists without profiles. The opportunity and idea profiles are separate references for commercial work.",
+    "retention": "Keep brief verified public facts, dates, source links and attribution where permitted. Do not retain connector payloads, private content, usernames or social profiles.",
+    "exploration_fraction": 0.2,
+    "schedule_overrides": "By exact lower-case host, set freshness_days and/or next_release (ISO 8601 timestamp with UTC offset) in publication_schedules. Recheck earlier if a release intervenes.",
+    "delay": "Indicative lag between the event and the first visible record. Check dates, coverage and revisions for each observation."
+  },
+  "publication_schedules": {},
+  "public_feeds": {
+    "eurostat": {
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/catalogue/rss/en/statistics-update.rss",
+      "documentation": "https://ec.europa.eu/eurostat/web/user-guides/data-browser/api-data-access/api-detailed-guidelines/catalogue-api/rss",
+      "limitations": "EU catalogue updates include code lists and revisions. Check the underlying dataset and comparison period.",
+      "family": "statistics",
+      "market": "EU"
+    },
+    "eurlex": {
+      "url": "https://eur-lex.europa.eu/EN/display-feed.rss?rssId=162",
+      "documentation": "https://eur-lex.europa.eu/content/help/search/predefined-rss.html",
+      "limitations": "Predefined Parliament and Council alerts. National rules and implementation evidence still need independent searches.",
+      "family": "policy",
+      "market": "EU"
+    },
+    "bis": {
+      "url": "https://data.bis.org/feed.xml",
+      "documentation": "https://data.bis.org/help/tools",
+      "limitations": "Financial statistics release calendar. Verify each country and reporting period.",
+      "family": "statistics",
+      "market": "global",
+      "section": "Finance and insurance"
+    }
+  },
+  "public_apis": {
+    "federal_register": {
+      "url": "https://www.federalregister.gov/api/v1/documents.json",
+      "documentation": "https://www.federalregister.gov/developers/documentation/api/v1",
+      "limitations": "Federal documents include proposed rules and notices. State requirements require separate research.",
+      "family": "policy",
+      "market": "US"
+    }
+  },
+  "families": {
+    "policy": {
+      "freshness_days": 7,
+      "bias": "Official publication often precedes enforcement.",
+      "match_terms": "decree rule obligation law regulation regulator",
+      "name": "Regulation and policy",
+      "sources": ["official gazettes", "regulator consultations"],
+      "eu_sources": ["EUR-Lex", "Have Your Say"],
+      "access": "Public texts and consultation registers",
+      "delay": "Proposals can precede application by years",
+      "guide": "Distinguish drafts, adoption, effective dates, exemptions and observed enforcement."
+    },
+    "standards": {
+      "freshness_days": 30,
+      "bias": "Committee participation differs across firms and countries.",
+      "match_terms": "measurement interoperability certification tests compliance",
+      "name": "Standards and certification",
+      "sources": ["ISO work programme", "certification registers"],
+      "eu_sources": ["CEN and CENELEC"],
+      "access": "Public work items, summaries and registers. Full texts may be licensed.",
+      "delay": "Drafts often precede certification changes",
+      "guide": "Use public summaries for licensed texts. Compare revisions with actual buyer requirements."
+    },
+    "statistics": {
+      "freshness_days": 90,
+      "bias": "Coverage, sampling and revisions vary by country and release.",
+      "match_terms": "population fiscal aggregate demography survey",
+      "name": "Official statistics",
+      "sources": ["national statistics offices", "OECD Data Explorer"],
+      "eu_sources": ["Eurostat"],
+      "access": "Public tables, release calendars and data APIs",
+      "delay": "Weeks to years, with revisions",
+      "guide": "Compare rates and denominators across periods. Check breaks in definitions and geographic coverage."
+    },
+    "science": {
+      "freshness_days": 30,
+      "bias": "Positive findings and well-funded subjects can be overrepresented.",
+      "match_terms": "research technology physical chemistry photovoltaic cells",
+      "name": "Scientific research",
+      "sources": ["OpenAlex", "preprints", "field trials"],
+      "access": "Public metadata, open papers and optional OpenAlex key",
+      "connector": "openalex",
+      "delay": "Preprints can precede peer review and independent tests",
+      "guide": "Look for replicated improvements against a baseline. Check scale, test conditions and failed trials."
+    },
+    "patents": {
+      "freshness_days": 30,
+      "bias": "Filing incentives and publication delays differ by market.",
+      "match_terms": "materials technology photovoltaic processes equipment battery pharmaceuticals",
+      "name": "Patents",
+      "sources": ["Espacenet", "WIPO PATENTSCOPE"],
+      "access": "Public patent search. EPO Open Patent Services requires registration.",
+      "specialist": true,
+      "delay": "Publication typically trails filing",
+      "guide": "Group related filings in public search. Check legal status and evidence of prototypes in use."
+    },
+    "procurement": {
+      "freshness_days": 7,
+      "bias": "Registers can omit small purchases and private transactions.",
+      "match_terms": "public hospital municipality infrastructure tenders",
+      "name": "Public procurement",
+      "sources": ["national tender portals", "buyer award registers"],
+      "eu_sources": ["TED"],
+      "access": "Public notices, awards and optional TED search API",
+      "connector": "ted",
+      "delay": "Calls precede awards and delivery",
+      "guide": "Compare repeat awards and buyer requirements. Notices alone do not prove a purchase."
+    },
+    "funding": {
+      "freshness_days": 30,
+      "bias": "Selections track program priorities and grant cycles.",
+      "match_terms": "research technology demonstration innovation",
+      "name": "Research funding",
+      "sources": ["grant award registers", "pilot project reports"],
+      "eu_sources": ["CORDIS"],
+      "access": "Public calls, awards and project deliverables",
+      "delay": "Awards may lead outcomes by years",
+      "guide": "Trace new funding themes into demonstrations. Separate grant availability from customer demand."
+    },
+    "corporate": {
+      "freshness_days": 7,
+      "bias": "Large public firms and self-reported successes dominate.",
+      "match_terms": "companies finance operators",
+      "name": "Corporate disclosures",
+      "sources": ["company filings", "annual reports", "investor calls"],
+      "access": "Public filings, presentations and transcripts",
+      "delay": "Quarterly or annual reports can lag events",
+      "guide": "Compare actual spending, impairments and bottlenecks with prior plans. Include smaller operators."
+    },
+    "employment": {
+      "freshness_days": 7,
+      "bias": "Reposted vacancies can look like new roles.",
+      "match_terms": "staffing training care specialist employment",
+      "name": "Employment",
+      "sources": ["employer vacancies", "workforce surveys"],
+      "eu_sources": ["EURES"],
+      "access": "Public employer pages and aggregate statistics",
+      "delay": "Vacancies can precede hiring",
+      "guide": "Look for changing tasks or required skills across employers. Check reposts and unfilled roles."
+    },
+    "prices": {
+      "freshness_days": 1,
+      "bias": "Posted prices can diverge from transactions.",
+      "match_terms": "commodity freight exchange wholesale auction tariffs",
+      "name": "Prices and transactions",
+      "sources": ["auction results", "exchange data", "rental rates"],
+      "access": "Published price series and public transactions",
+      "delay": "Real time to periodic settlement",
+      "guide": "Compare actual prices, volumes and lead times. Adjust for seasonality, inflation and changing mix."
+    },
+    "supply": {
+      "freshness_days": 7,
+      "bias": "Reported shipments and available stock can move independently.",
+      "match_terms": "trade cargo logistics equipment materials manufacturing photovoltaic imports",
+      "name": "Supply chains",
+      "sources": ["UN Comtrade", "port statistics", "stock bulletins"],
+      "eu_sources": ["Eurostat Comext"],
+      "access": "Public trade tables and logistics updates",
+      "specialist": true,
+      "delay": "Inventory reports can lead customs data",
+      "guide": "Trace quantities, delays and inventories. Check rerouting, classification changes and one-off disruptions."
+    },
+    "operations": {
+      "freshness_days": 7,
+      "bias": "Instrumentation and outages can bias measurements.",
+      "match_terms": "service operations assets supply networks",
+      "name": "Operational data",
+      "sources": ["operator dashboards", "service records", "sensor data"],
+      "access": "Open measurements and public performance reports",
+      "delay": "Live readings through annual audits",
+      "guide": "Compare throughput, downtime or resource use. Check coverage, measurement changes and missing periods."
+    },
+    "incidents": {
+      "freshness_days": 7,
+      "bias": "Reporting thresholds and exposure change over time.",
+      "match_terms": "safety risk incidents damage emergency failures",
+      "name": "Incidents and failures",
+      "sources": ["recall notices", "investigation reports", "claims statistics"],
+      "eu_sources": ["Safety Gate"],
+      "access": "Public safety notices and anonymized summaries",
+      "delay": "Alerts can precede final investigations",
+      "guide": "Find recurring failure modes. Check exposure, reporting incentives and changes in detection."
+    },
+    "practitioners": {
+      "freshness_days": 1,
+      "bias": "Loud voices and community self-selection can distort prevalence.",
+      "match_terms": "care repair maintenance craft design music",
+      "name": "Practitioner communities",
+      "sources": ["professional associations", "specialist forums", "trade talks"],
+      "access": "Public discussions and proceedings where reuse is allowed",
+      "delay": "Often contemporaneous with changing practice",
+      "guide": "Use public discussions to identify repeated workarounds, delays or expenses. Check for reposts."
+    },
+    "social": {
+      "freshness_days": 1,
+      "bias": "Algorithms, reposts and paid promotion can amplify fleeting behavior.",
+      "match_terms": "popular media culture music clothing art entertainment",
+      "name": "Social media",
+      "sources": ["YouTube", "public practitioner demonstrations"],
+      "access": "Permitted public material and optional YouTube search. See platform restrictions.",
+      "connector": "youtube",
+      "delay": "Immediate but short lived",
+      "guide": "Use permitted demonstrations as leads. Verify behavior elsewhere. Avoid restricted platforms and popularity proxies."
+    },
+    "search_interest": {
+      "freshness_days": 1,
+      "bias": "News, ambiguity and search ranking can shift counts.",
+      "match_terms": "media consumer travel entertainment",
+      "name": "Search behavior",
+      "sources": ["Google Trends", "public keyword reports"],
+      "access": "Published trend views and aggregate reports",
+      "delay": "Short windows can be noisy",
+      "guide": "Compare local terms across seasons and places. Check news spikes, normalization and ambiguous meanings."
+    },
+    "feedback": {
+      "freshness_days": 1,
+      "bias": "Vocal and incentivized reviewers can dominate.",
+      "match_terms": "service retail travel hospitality insurance customer",
+      "name": "Customer feedback",
+      "sources": ["ombudsman reports", "public support discussions", "product reviews"],
+      "access": "Public summaries and permitted reviews without personal data",
+      "delay": "Reports can lag first complaints",
+      "guide": "Check recurring costs, review manipulation and selection bias. Avoid personal details."
+    },
+    "open_source": {
+      "freshness_days": 7,
+      "bias": "Commits and stars can be unrelated to actual usage.",
+      "match_terms": "software computing digital mobile algorithms automation data applications",
+      "name": "Open-source activity",
+      "sources": ["GitHub issues", "release notes", "package registries"],
+      "access": "Public repositories, mailing lists and project documentation",
+      "specialist": true,
+      "delay": "Issues can precede a release",
+      "guide": "Look for repeated integration problems, feature requests and migrations. Check real deployments."
+    },
+    "marketplaces": {
+      "freshness_days": 1,
+      "bias": "Listings can outlive supply or fail to convert into sales.",
+      "match_terms": "retail resale collectibles goods trade apparel secondhand",
+      "name": "Marketplaces",
+      "sources": ["resale platforms", "crowdfunding updates", "public listings"],
+      "access": "Public sale records and permitted listings",
+      "specialist": true,
+      "delay": "Offers precede sales and delivery",
+      "guide": "Use permitted listings. Check fulfillment and completed sales before inferring purchases."
+    },
+    "news": {
+      "freshness_days": 1,
+      "bias": "Syndication and press releases can multiply one event.",
+      "match_terms": "policy sports press publications events media",
+      "name": "News and trade publications",
+      "sources": ["local reporting", "trade journals", "specialist newsletters"],
+      "access": "Public reporting, issue archives and feeds",
+      "delay": "Immediate reports through periodic features",
+      "guide": "Follow local reporting to primary documents. Group syndicated stories and press release rewrites."
+    }
+  },
+  "restrictions": {
+    "X": "No paid API. Public visibility is partial.",
+    "Instagram": "No general consumer API search. Public visibility is partial.",
+    "TikTok": "No commercial use of the Research API. Creative Center review is manual.",
+    "Reddit": "Exclude automated collection without explicit written commercial approval.",
+    "YouTube": "Use permitted search leads only. No audiovisual downloads, aggregation or derived metrics."
+  },
+  "languages": {
+    "AT": ["German"],
+    "BE": ["Dutch", "French", "German"],
+    "BG": ["Bulgarian"],
+    "HR": ["Croatian"],
+    "CY": ["Greek", "Turkish"],
+    "CZ": ["Czech"],
+    "DK": ["Danish"],
+    "EE": ["Estonian"],
+    "FI": ["Finnish", "Swedish"],
+    "FR": ["French"],
+    "DE": ["German"],
+    "GR": ["Greek"],
+    "HU": ["Hungarian"],
+    "IE": ["English", "Irish"],
+    "IT": ["Italian"],
+    "LV": ["Latvian"],
+    "LT": ["Lithuanian"],
+    "LU": ["French", "German", "Luxembourgish"],
+    "MT": ["Maltese", "English"],
+    "NL": ["Dutch"],
+    "PL": ["Polish"],
+    "PT": ["Portuguese"],
+    "RO": ["Romanian"],
+    "SK": ["Slovak"],
+    "SI": ["Slovenian"],
+    "ES": ["Spanish", "affected regional languages"],
+    "SE": ["Swedish"]
+  },
+  "examples_by_path": {
+    "industries": {
+      "Agriculture and horticulture": {
+        "operations": "crop monitoring and weather records",
+        "science": "agricultural extension field trials",
+        "practitioners": "grower associations"
+      },
+      "Forestry, fisheries and aquaculture": {
+        "operations": "stock assessments and forest inventories",
+        "policy": "harvest quotas and catch limits"
+      },
+      "Mineral resources and mine services": {
+        "prices": "mineral price benchmarks",
+        "supply": "mine output and smelter delays"
+      },
+      "Food and beverage production": {
+        "supply": "ingredient shortage reports",
+        "incidents": "food safety alerts"
+      },
+      "Materials and industrial chemistry": {
+        "science": "pilot line yield measurements",
+        "supply": "feedstock availability reports"
+      },
+      "Manufacturing and industrial equipment": {
+        "operations": "machine downtime and scrap rates",
+        "practitioners": "maintenance engineer forums"
+      },
+      "Textiles and consumer goods": {
+        "feedback": "product return and defect reports",
+        "marketplaces": "resale prices and stock turnover"
+      },
+      "Aerospace and space services": {
+        "procurement": "space agency contract awards",
+        "operations": "launch manifests and fleet utilization"
+      },
+      "Energy and utilities": {
+        "operations": "network operator performance reports",
+        "prices": "energy market settlements"
+      },
+      "Energy and utilities / Solar energy": {
+        "science": "NREL research cell efficiency records and Fraunhofer ISE Photovoltaics Report",
+        "standards": "IEC TC 82 photovoltaic qualification work",
+        "operations": "IEA PVPS field performance and failure reporting",
+        "supply": "module shipment, component shortage and import records",
+        "patents": "photovoltaic conversion efficiency patent families"
+      },
+      "Energy and utilities / Electricity networks": {
+        "operations": "connection queues and curtailment reports",
+        "prices": "capacity auctions and balancing settlements",
+        "practitioners": "industrial customer associations",
+        "procurement": "grid operator tenders and awards"
+      },
+      "Water and sanitation": {
+        "operations": "leakage and discharge monitoring",
+        "procurement": "utility treatment contracts"
+      },
+      "Environmental protection and climate adaptation": {
+        "operations": "satellite observations and flood maps",
+        "procurement": "municipal resilience contracts"
+      },
+      "Waste management and circular economy": {
+        "prices": "recovered material prices",
+        "supply": "waste shipment and recovery records"
+      },
+      "Repair and remanufacturing": {
+        "practitioners": "repair shop troubleshooting guides",
+        "marketplaces": "spare part availability"
+      },
+      "Construction and the built environment": {
+        "procurement": "public works tenders",
+        "standards": "building code revisions"
+      },
+      "Real estate and property services": {
+        "prices": "land registry transactions",
+        "statistics": "vacancy and permit series"
+      },
+      "Transport and logistics": {
+        "operations": "port dwell times and punctuality",
+        "prices": "freight indices"
+      },
+      "Transport and logistics / Air transport": {
+        "operations": "ICAO traffic and airport capacity reports",
+        "supply": "IATA cargo capacity and route statistics",
+        "policy": "civil aviation notices and operating restrictions"
+      },
+      "Trade and distribution": {
+        "marketplaces": "retailer stock and assortment changes",
+        "supply": "wholesale delivery times"
+      },
+      "Hospitality and tourism": {
+        "statistics": "overnight stays and occupancy",
+        "feedback": "booking complaints and cancellations"
+      },
+      "Computing and telecommunications": {
+        "operations": "service availability and outage reports",
+        "practitioners": "operator incident retrospectives"
+      },
+      "Finance and insurance": {
+        "incidents": "aggregated claims and loss ratios",
+        "policy": "financial supervisor consultations"
+      },
+      "Finance and insurance / Payments and transfers": {
+        "statistics": "IMF Financial Access Survey and World Bank Global Findex",
+        "prices": "central bank tariff registers and remittance price comparisons",
+        "operations": "payment system transaction volumes and active accounts"
+      },
+      "Professional and business services": {
+        "employment": "changing professional role descriptions",
+        "practitioners": "professional body member surveys"
+      },
+      "Science and engineering services": {
+        "science": "independent replication studies",
+        "funding": "demonstrator grant outcomes"
+      },
+      "Healthcare": {
+        "science": "clinical trial registries",
+        "operations": "aggregate waiting time reports"
+      },
+      "Healthcare / Medical devices": {
+        "incidents": "device safety notices",
+        "standards": "device conformity requirements"
+      },
+      "Care and social services": {
+        "employment": "care provider workforce surveys",
+        "statistics": "service use and unmet care needs"
+      },
+      "Care and social services / Older adult care": {
+        "operations": "published waiting lists and inspection reports",
+        "practitioners": "care worker associations"
+      },
+      "Education and training": {
+        "statistics": "enrollment and course completion",
+        "practitioners": "teacher association surveys"
+      },
+      "Arts and culture": {
+        "practitioners": "artist and venue associations",
+        "funding": "arts council award records"
+      },
+      "Arts and culture / Music": {
+        "practitioners": "venue operator associations",
+        "marketplaces": "ticket resale and instrument hire"
+      },
+      "Media and publishing": {
+        "social": "public creator demonstrations",
+        "corporate": "audited circulation and subscriber reports"
+      },
+      "Sports and recreation": {
+        "statistics": "association participation surveys",
+        "incidents": "aggregate injury reports"
+      },
+      "Personal and community services": {
+        "feedback": "service complaints and waiting times",
+        "practitioners": "local provider association reports"
+      },
+      "Public and international services": {
+        "procurement": "municipal and agency awards",
+        "operations": "published service backlogs"
+      }
+    },
+    "ideas": {
+      "Processes and methods": {
+        "science": "process comparisons against established methods",
+        "operations": "field demonstrations"
+      },
+      "Processes and methods / Physical processes": {
+        "operations": "pilot plant performance reports",
+        "science": "replicated mass and energy balances"
+      },
+      "Designs and specifications": {
+        "standards": "changes in design requirements",
+        "incidents": "design defect investigations"
+      },
+      "Software and computational tools": {
+        "open_source": "unresolved user requests and migration issues",
+        "practitioners": "manual workflows and spreadsheet workarounds"
+      },
+      "Software and computational tools / Data science and mathematical software / Prediction and estimation / Time series forecasting tools": {
+        "open_source": "forecast library issues and benchmarks",
+        "operations": "forecast errors against observed outcomes",
+        "procurement": "forecast accuracy specifications"
+      },
+      "Data and information products": {
+        "statistics": "publication gaps and release frequency",
+        "practitioners": "requests for missing data coverage"
+      },
+      "Data and information products / Derived indicators and intelligence / Forecast publications": {
+        "practitioners": "buyer requests for regular forecast feeds"
+      },
+      "Creative works and media": {
+        "marketplaces": "commissions and completed campaigns",
+        "practitioners": "artist and publisher briefs"
+      },
+      "Physical goods and structures": {
+        "marketplaces": "backorders and resale inventory",
+        "supply": "component lead times"
+      },
+      "Income-producing assets and infrastructure": {
+        "operations": "utilization and connection delays",
+        "prices": "lease rates and auction clearances"
+      },
+      "Professional advice and research": {
+        "procurement": "advisory mandates and recurring studies"
+      },
+      "Testing, verification and assurance": {
+        "standards": "accreditation body bulletins",
+        "incidents": "failed audits and nonconformity reports"
+      },
+      "Physical work and logistics": {
+        "employment": "persistent vacancies and overtime"
+      },
+      "Managed business and technical operations": {
+        "procurement": "outsourcing renewals and service levels"
+      },
+      "Health, care and personal services": {
+        "feedback": "aggregate access and continuity complaints"
+      },
+      "Teaching, coaching and training": {
+        "employment": "new credentials required in vacancies"
+      },
+      "Experiences and communities": {
+        "marketplaces": "repeat bookings and ticket turnover"
+      },
+      "Intermediation and representation": {
+        "marketplaces": "time to match and failed transactions"
+      },
+      "Advertising and audience access": {
+        "corporate": "advertiser spending by channel"
+      },
+      "Capital and risk bearing": {
+        "prices": "public risk premiums and spreads"
+      },
+      "Commercial rights and enterprises": {
+        "corporate": "licensing and acquisition disclosures"
+      }
+    },
+    "opportunities": {
+      "Early positioning": {
+        "corporate": "capacity commitments ahead of first orders",
+        "standards": "qualification lead times and enrollment windows"
+      },
+      "Follow-on demand": {
+        "statistics": "cohort size and activity by time since adoption"
+      },
+      "Culture, identity and experience": {
+        "marketplaces": "repeat purchases after a new style spreads",
+        "prices": "premiums for comparable alternatives"
+      },
+      "Underserved users and settings": {
+        "feedback": "recurring adaptations made by excluded users"
+      },
+      "Access and convenience": {
+        "operations": "abandonment rates before and after a change in access"
+      },
+      "Capability and performance": {
+        "science": "independent demonstrations against a functional threshold"
+      },
+      "Bottlenecks and scarce capacity": {
+        "operations": "queue growth and completed orders at each step",
+        "supply": "shortages delaying otherwise ready work"
+      },
+      "Cost and productivity": {
+        "operations": "inputs per accepted unit at equal quality"
+      },
+      "Waste and idle resources": {
+        "operations": "utilization, disposal volumes and recoverable shares"
+      },
+      "Information and decisions": {
+        "operations": "decisions reversed after late evidence arrives"
+      },
+      "Trust and accountability": {
+        "feedback": "refusals caused by unverifiable claims"
+      },
+      "Matching and trade": {
+        "marketplaces": "unfilled requests alongside unused supply"
+      },
+      "Coordination and compatibility": {
+        "standards": "new agreements on interfaces across participants"
+      },
+      "Reliability and protection": {
+        "incidents": "loss frequency, severity and recovery time"
+      },
+      "Funding and risk transfer": {
+        "prices": "costs of bridging the gap between orders and receipts"
+      },
+      "Payment and incentives": {
+        "prices": "purchases before and after a change in terms"
+      },
+      "Rules and entitlements": {
+        "policy": "effective dates and evidence of enforcement"
+      },
+      "Supplier gaps and competitive entry": {
+        "corporate": "discontinuations with customers still active"
+      },
+      "Ownership and succession": {
+        "corporate": "transfers and evidence of earnings after a handover"
+      }
+    }
+  },
+  "perspectives": {
+    "structural": {
+      "priority": ["statistics", "policy", "procurement", "prices", "corporate", "supply", "funding"],
+      "complementary": ["employment", "operations", "standards", "incidents", "news", "search_interest"]
+    },
+    "technical": {
+      "priority": ["science", "operations", "standards", "incidents", "patents", "open_source"],
+      "complementary": ["funding", "practitioners", "procurement", "supply", "corporate", "prices"]
+    },
+    "behavioral": {
+      "priority": ["practitioners", "feedback", "social", "employment", "search_interest", "marketplaces", "news"],
+      "complementary": ["prices", "incidents", "procurement", "open_source", "operations", "corporate"]
+    }
+  },
+  "industries": {
+    "Agriculture and horticulture": ["operations", "prices", "practitioners", "science", "supply", "statistics", "policy"],
+    "Forestry, fisheries and aquaculture": ["operations", "statistics", "policy", "supply", "science", "practitioners"],
+    "Mineral resources and mine services": ["prices", "supply", "corporate", "operations", "incidents", "patents", "employment"],
+    "Food and beverage production": ["supply", "prices", "incidents", "feedback", "standards", "social", "marketplaces"],
+    "Materials and industrial chemistry": ["science", "patents", "supply", "operations", "funding", "standards", "policy"],
+    "Manufacturing and industrial equipment": ["operations", "patents", "supply", "practitioners", "corporate", "standards", "marketplaces"],
+    "Textiles and consumer goods": ["feedback", "marketplaces", "social", "prices", "supply", "search_interest", "standards"],
+    "Aerospace and space services": ["procurement", "funding", "operations", "incidents", "science", "patents", "supply"],
+    "Energy and utilities": ["operations", "policy", "prices", "corporate", "standards", "procurement", "science"],
+    "Water and sanitation": ["operations", "procurement", "incidents", "policy", "science", "practitioners"],
+    "Environmental protection and climate adaptation": ["operations", "science", "policy", "procurement", "incidents", "funding"],
+    "Waste management and circular economy": ["prices", "supply", "policy", "operations", "marketplaces", "patents", "procurement"],
+    "Repair and remanufacturing": ["practitioners", "feedback", "marketplaces", "supply", "incidents", "social", "prices"],
+    "Construction and the built environment": ["procurement", "standards", "prices", "supply", "practitioners", "employment", "incidents"],
+    "Real estate and property services": ["prices", "marketplaces", "statistics", "policy", "feedback", "search_interest"],
+    "Transport and logistics": ["operations", "supply", "prices", "employment", "practitioners", "incidents", "corporate"],
+    "Trade and distribution": ["marketplaces", "prices", "supply", "feedback", "search_interest", "corporate", "social"],
+    "Hospitality and tourism": ["statistics", "feedback", "prices", "search_interest", "employment", "marketplaces", "social"],
+    "Computing and telecommunications": ["open_source", "operations", "practitioners", "incidents", "standards", "employment", "corporate"],
+    "Finance and insurance": ["policy", "incidents", "prices", "statistics", "corporate", "feedback", "operations"],
+    "Professional and business services": ["employment", "practitioners", "procurement", "corporate", "feedback", "news"],
+    "Science and engineering services": ["science", "funding", "patents", "open_source", "practitioners", "standards", "procurement"],
+    "Healthcare": ["science", "incidents", "statistics", "procurement", "policy", "practitioners", "employment"],
+    "Care and social services": ["employment", "statistics", "practitioners", "feedback", "procurement", "policy", "operations"],
+    "Education and training": ["statistics", "employment", "practitioners", "feedback", "search_interest", "social", "procurement"],
+    "Arts and culture": ["practitioners", "social", "marketplaces", "funding", "search_interest", "news", "prices"],
+    "Media and publishing": ["social", "search_interest", "practitioners", "corporate", "news", "marketplaces", "feedback"],
+    "Sports and recreation": ["social", "statistics", "marketplaces", "incidents", "feedback", "practitioners", "prices"],
+    "Personal and community services": ["feedback", "practitioners", "marketplaces", "prices", "search_interest", "employment"],
+    "Public and international services": ["procurement", "policy", "statistics", "employment", "operations", "feedback", "news"],
+    "Energy and utilities / Electricity networks": ["operations", "procurement", "policy", "standards", "incidents", "practitioners", "prices"],
+    "Energy and utilities / Solar energy": ["science", "patents", "operations", "supply", "standards", "prices", "incidents"],
+    "Transport and logistics / Air transport": ["operations", "supply", "statistics", "policy", "prices", "corporate", "incidents"],
+    "Finance and insurance / Payments and transfers": ["operations", "statistics", "policy", "prices", "feedback", "practitioners", "incidents"],
+    "Energy and utilities / Electricity networks / Flexibility and balancing": ["operations", "prices", "procurement", "practitioners", "policy", "open_source"],
+    "Arts and culture / Music": ["practitioners", "social", "marketplaces", "prices", "search_interest", "employment"],
+    "Healthcare / Medical devices": ["incidents", "standards", "procurement", "patents", "science", "practitioners"],
+    "Care and social services / Older adult care": ["statistics", "employment", "practitioners", "feedback", "incidents", "operations"],
+    "Agriculture and horticulture / Arable farming": ["operations", "prices", "science", "supply", "practitioners", "policy"],
+    "Computing and telecommunications / Systems and developer tools": ["open_source", "practitioners", "feedback", "employment", "corporate", "standards"]
+  },
+  "opportunities": {
+    "Early positioning": ["corporate", "funding", "standards", "procurement", "operations", "practitioners"],
+    "Follow-on demand": ["statistics", "operations", "corporate", "supply", "employment", "prices"],
+    "Culture, identity and experience": ["marketplaces", "feedback", "social", "prices", "practitioners", "search_interest"],
+    "Underserved users and settings": ["feedback", "practitioners", "statistics", "incidents", "operations", "science"],
+    "Access and convenience": ["feedback", "operations", "statistics", "marketplaces", "prices", "practitioners"],
+    "Capability and performance": ["science", "patents", "operations", "feedback", "procurement", "practitioners"],
+    "Bottlenecks and scarce capacity": ["operations", "supply", "employment", "procurement", "practitioners", "prices"],
+    "Cost and productivity": ["operations", "prices", "science", "corporate", "employment", "practitioners"],
+    "Waste and idle resources": ["operations", "marketplaces", "statistics", "prices", "supply", "practitioners"],
+    "Information and decisions": ["operations", "practitioners", "statistics", "incidents", "feedback", "science"],
+    "Trust and accountability": ["feedback", "incidents", "standards", "procurement", "policy", "practitioners"],
+    "Matching and trade": ["marketplaces", "prices", "supply", "procurement", "operations", "practitioners"],
+    "Coordination and compatibility": ["standards", "practitioners", "operations", "procurement", "open_source", "incidents"],
+    "Reliability and protection": ["incidents", "operations", "science", "policy", "feedback", "procurement"],
+    "Funding and risk transfer": ["prices", "corporate", "statistics", "incidents", "policy", "practitioners"],
+    "Payment and incentives": ["prices", "feedback", "marketplaces", "corporate", "procurement", "operations"],
+    "Rules and entitlements": ["policy", "procurement", "standards", "corporate", "statistics", "practitioners"],
+    "Supplier gaps and competitive entry": ["corporate", "procurement", "feedback", "employment", "marketplaces", "news"],
+    "Ownership and succession": ["corporate", "prices", "marketplaces", "employment", "statistics", "practitioners"]
+  },
+  "ideas": {
+    "Processes and methods": ["science", "patents", "operations", "practitioners", "funding", "standards"],
+    "Designs and specifications": ["standards", "patents", "practitioners", "procurement", "incidents"],
+    "Software and computational tools": ["open_source", "practitioners", "feedback", "procurement", "operations", "employment"],
+    "Data and information products": ["statistics", "operations", "procurement", "practitioners", "search_interest", "prices"],
+    "Creative works and media": ["social", "marketplaces", "search_interest", "practitioners", "funding", "feedback"],
+    "Physical goods and structures": ["marketplaces", "supply", "prices", "patents", "incidents", "standards", "feedback"],
+    "Income-producing assets and infrastructure": ["prices", "operations", "corporate", "marketplaces", "policy", "supply"],
+    "Professional advice and research": ["practitioners", "procurement", "policy", "science", "employment", "feedback"],
+    "Testing, verification and assurance": ["standards", "incidents", "policy", "procurement", "practitioners", "operations"],
+    "Physical work and logistics": ["employment", "supply", "prices", "practitioners", "incidents", "procurement"],
+    "Managed business and technical operations": ["employment", "operations", "incidents", "procurement", "corporate", "practitioners"],
+    "Health, care and personal services": ["feedback", "employment", "practitioners", "statistics", "policy", "incidents"],
+    "Teaching, coaching and training": ["employment", "practitioners", "standards", "feedback", "search_interest", "social"],
+    "Experiences and communities": ["social", "feedback", "marketplaces", "search_interest", "practitioners", "prices"],
+    "Intermediation and representation": ["marketplaces", "prices", "feedback", "supply", "practitioners", "search_interest"],
+    "Advertising and audience access": ["social", "search_interest", "corporate", "marketplaces", "feedback", "statistics"],
+    "Capital and risk bearing": ["prices", "incidents", "corporate", "policy", "statistics", "operations"],
+    "Commercial rights and enterprises": ["corporate", "patents", "marketplaces", "prices", "practitioners", "policy"],
+    "Processes and methods / Physical processes": ["science", "patents", "funding", "operations", "standards", "supply"],
+    "Software and computational tools / Data science and mathematical software": ["open_source", "operations", "science", "practitioners", "procurement", "feedback"],
+    "Software and computational tools / Data science and mathematical software / Prediction and estimation / Time series forecasting tools": ["operations", "open_source", "practitioners", "procurement", "science", "incidents"],
+    "Data and information products / Derived indicators and intelligence / Forecast publications": ["statistics", "prices", "operations", "practitioners", "procurement", "feedback"],
+    "Income-producing assets and infrastructure / Energy assets": ["prices", "operations", "corporate", "policy", "procurement", "supply"]
+  }
+}

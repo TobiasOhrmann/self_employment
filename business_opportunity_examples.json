@@ -1,0 +1,1340 @@
+{
+  "metadata": {
+    "title": "Situations that illustrate transferable opportunity patterns",
+    "catalogue": "business_opportunities.json",
+    "count": 648,
+    "use": "These situations illustrate the same patterns in different settings. They are hypothetical, carry no evidence of commercial success and impose no restrictions on industries or offers."
+  },
+  "examples": {
+    "Early positioning / Learning before demand grows / Customer learning / Early trials reveal preferences that take time to learn": [
+      "A publisher can try several formats before a new audience settles on one."
+    ],
+    "Early positioning / Learning before demand grows / Customer learning / Repeated use builds trust before alternatives arrive": [
+      "A new provider can build references with the first cohort of users."
+    ],
+    "Early positioning / Learning before demand grows / Operational learning / Repeated practice builds a cost advantage": [
+      "An early pilot allows a team to improve yield before larger orders arrive."
+    ],
+    "Early positioning / Learning before demand grows / Operational learning / Partners must learn to deliver together": [
+      "Several suppliers can qualify a process together ahead of a surge."
+    ],
+    "Early positioning / Preparing for a threshold / Long lead times / Preparation must begin before demand is obvious": [
+      "The time to train a team exceeds the expected delay until orders start."
+    ],
+    "Early positioning / Preparing for a threshold / Long lead times / Early coverage makes later adoption possible": [
+      "An initial set of locations can make a new routine practical."
+    ],
+    "Early positioning / Preparing for a threshold / Limited windows / Demand will peak before a late entrant is ready": [
+      "A temporary event may end before a new entrant can deliver."
+    ],
+    "Early positioning / Preparing for a threshold / Limited windows / Access closes between rounds of admission": [
+      "The next qualification round may come after buyers have chosen their providers."
+    ],
+    "Early positioning / Keeping options open / Reversible preparation / An early trial preserves the ability to respond to a shock": [
+      "A tested alternative can be activated if a common input disappears."
+    ],
+    "Early positioning / Keeping options open / Reversible preparation / Small commitments shorten the response to uncertain demand": [
+      "A conditional reservation can secure capacity without funding a full rollout."
+    ],
+    "Early positioning / Keeping options open / Scarce positions / Early commitments secure access to a scarce complement": [
+      "A time-limited partnership may be available only before other commitments fill the calendar."
+    ],
+    "Early positioning / Keeping options open / Scarce positions / Early participation shapes a shared convention": [
+      "Early contributors can ensure an emerging standard works for smaller users."
+    ],
+    "Follow-on demand / Consequences of adoption / Adoption prerequisites / New adoption requires local preparation": [
+      "New sites require preparatory work",
+      "New installations need connection"
+    ],
+    "Follow-on demand / Consequences of adoption / Adoption prerequisites / New participants lack initial know-how": [
+      "New users need initial instruction"
+    ],
+    "Follow-on demand / Consequences of adoption / Adoption prerequisites / Adoption depends on a missing complement": [
+      "New purchases need accessories"
+    ],
+    "Follow-on demand / Consequences of adoption / Recurring use / Each use creates another paid task": [
+      "More use consumes replaceable inputs",
+      "More transactions need downstream processing"
+    ],
+    "Follow-on demand / Consequences of adoption / Recurring use / A growing base needs continuing support": [
+      "More installations need maintenance",
+      "More users need ongoing support"
+    ],
+    "Follow-on demand / Consequences of adoption / Recurring use / More dependencies increase complexity": [
+      "Increasing complexity creates work for integrators"
+    ],
+    "Follow-on demand / Consequences of adoption / Critical mass / Expansion on one side creates demand on the other": [
+      "More creators need production facilities",
+      "More venues need programming"
+    ],
+    "Follow-on demand / Consequences of adoption / Critical mass / Scale sustains a previously uneconomic complement": [
+      "More adopters sustain specialist complements"
+    ],
+    "Follow-on demand / Cohorts and life events / Cohort transitions / A large cohort reaches a predictable transition": [
+      "Larger birth cohorts enter care",
+      "More graduates enter professional training",
+      "More people reach retirement"
+    ],
+    "Follow-on demand / Cohorts and life events / Cohort transitions / Changing group sizes alter the unit of demand": [
+      "More households form or split",
+      "Living alone raises demand for individual portions"
+    ],
+    "Follow-on demand / Cohorts and life events / New responsibilities / Participation creates repeated occasions": [
+      "More commuters generate trips",
+      "More people take up a pastime"
+    ],
+    "Follow-on demand / Cohorts and life events / New responsibilities / A new role brings additional duties": [
+      "More households take on dependants",
+      "More firms assume a new operating role"
+    ],
+    "Follow-on demand / Cohorts and life events / Geographic concentration / Relocation creates needs across places": [
+      "Incoming residents need settlement services",
+      "A diaspora sustains cross-border services"
+    ],
+    "Follow-on demand / Cohorts and life events / Geographic concentration / More people in one place sustain local demand": [
+      "Cluster growth sustains local suppliers",
+      "Visitor arrivals create local spending"
+    ],
+    "Follow-on demand / Ageing and turnover / Predictable ageing / Accumulated use eventually forces intervention": [
+      "Wear reaches a maintenance threshold",
+      "Assets reach major overhaul age"
+    ],
+    "Follow-on demand / Ageing and turnover / Predictable ageing / Time since adoption triggers a decision": [
+      "Warranty cohorts move to independent service",
+      "Maturing projects need periodic reassessment"
+    ],
+    "Follow-on demand / Ageing and turnover / Renewal and retirement / Replacement decisions cluster in time": [
+      "Leases expire in cohorts",
+      "Owners replace working equipment early"
+    ],
+    "Follow-on demand / Ageing and turnover / Renewal and retirement / Ending use creates unfinished obligations": [
+      "Retired equipment needs sorting and disposition",
+      "Obsolete sites need closure"
+    ],
+    "Follow-on demand / Transition work / Switching between systems / Old and new must coexist temporarily": [
+      "Parallel operation during a changeover"
+    ],
+    "Follow-on demand / Transition work / Switching between systems / Existing resources must change over": [
+      "Records move to a successor system",
+      "Sites convert to a new use"
+    ],
+    "Follow-on demand / Transition work / Switching between systems / Participants must relearn a task": [
+      "Workers retrain for new tasks"
+    ],
+    "Follow-on demand / Transition work / Effects of expansion / Growth imposes costs on others": [
+      "Higher activity creates residual waste",
+      "A growing activity displaces other uses of space"
+    ],
+    "Follow-on demand / Transition work / Effects of expansion / More activity creates oversight and disputes": [
+      "Growth increases monitoring workload",
+      "Growth increases disputes to resolve"
+    ],
+    "Follow-on demand / Transition work / Effects of expansion / Shared support must grow with adoption": [
+      "More deployment requires supporting infrastructure"
+    ],
+    "Follow-on demand / Transition work / Effects of expansion / Expansion creates demand for reversal": [
+      "Widespread adoption creates a need to reverse earlier changes"
+    ],
+    "Culture, identity and experience / Taste and expression / Emerging tastes / A new cultural preference takes shape": [
+      "An emerging scene wants its own sound",
+      "New visual styles spread across media",
+      "An audience adopts a new narrative form"
+    ],
+    "Culture, identity and experience / Taste and expression / Emerging tastes / Acceptance spreads beyond early enthusiasts": [
+      "Subcultures enter mainstream taste",
+      "A once divisive style gains acceptance"
+    ],
+    "Culture, identity and experience / Taste and expression / Taste cycles / A neglected style regains appeal": [
+      "Nostalgia restores demand for an old format",
+      "Buyers rediscover local craft"
+    ],
+    "Culture, identity and experience / Taste and expression / Taste cycles / Familiarity turns into fatigue": [
+      "A familiar style loses its appeal"
+    ],
+    "Culture, identity and experience / Taste and expression / Taste cycles / Reinterpretation reaches a different audience": [
+      "New audiences reinterpret a tradition",
+      "A familiar work finds a new audience in another style"
+    ],
+    "Culture, identity and experience / Taste and expression / Sensory preferences / Sensory qualities change the preferred experience": [
+      "New flavors acquire a following",
+      "Tactile qualities command a premium",
+      "Buyers seek a calmer atmosphere"
+    ],
+    "Culture, identity and experience / Taste and expression / Sensory preferences / Functionally similar choices become means of expression": [
+      "Visual customization becomes desirable",
+      "Functional items become fashion accessories"
+    ],
+    "Culture, identity and experience / Social meaning / Affiliation and representation / Visible affiliation becomes valuable": [
+      "Fans want a shared emblem",
+      "A familiar product expresses national identity"
+    ],
+    "Culture, identity and experience / Social meaning / Affiliation and representation / People seek representation on their own terms": [
+      "A community wants recognizable stories",
+      "A group reclaims its own imagery"
+    ],
+    "Culture, identity and experience / Social meaning / Status and aspiration / New signals of distinction emerge": [
+      "Scarce editions confer distinction",
+      "Provenance signals connoisseurship",
+      "Visible simplicity replaces display"
+    ],
+    "Culture, identity and experience / Social meaning / Status and aspiration / Choices express an imagined future self": [
+      "Role play expresses future aspirations"
+    ],
+    "Culture, identity and experience / Social meaning / Values and norms / Conduct matters to voluntary choice": [
+      "Voluntary preference for lower impact",
+      "Buyers reward fair treatment",
+      "Buyers prefer local ownership"
+    ],
+    "Culture, identity and experience / Social meaning / Values and norms / Declining stigma releases demand": [
+      "Stigma around an activity recedes"
+    ],
+    "Culture, identity and experience / Social meaning / Values and norms / A backlash creates demand for the opposite": [
+      "Overexposure to a technology prompts demand for an analogue alternative"
+    ],
+    "Culture, identity and experience / Participation and feeling / Shared occasions / A new ritual brings people together": [
+      "Emerging rituals need a setting",
+      "Fans want live encounters"
+    ],
+    "Culture, identity and experience / Participation and feeling / Shared occasions / People seek recurring opportunities for connection": [
+      "Strangers seek recurring social contact",
+      "Families seek shared play"
+    ],
+    "Culture, identity and experience / Participation and feeling / Agency and enjoyment / Participants want to shape the outcome": [
+      "Spectators want to become makers",
+      "Participants want influence over the work"
+    ],
+    "Culture, identity and experience / Participation and feeling / Agency and enjoyment / Progress becomes rewarding in itself": [
+      "Collectors enjoy completing a set",
+      "People enjoy voluntary challenges"
+    ],
+    "Culture, identity and experience / Participation and feeling / Agency and enjoyment / Participation gains value from known peers": [
+      "An experience gains value when friends can join"
+    ],
+    "Culture, identity and experience / Participation and feeling / Emotional rewards / People seek a change of emotional state": [
+      "Buyers seek a break from routine",
+      "Familiar routines provide reassurance"
+    ],
+    "Culture, identity and experience / Participation and feeling / Emotional rewards / Choices preserve memories or express care": [
+      "Keepsakes preserve personal memories",
+      "Gifts express care at a distance"
+    ],
+    "Underserved users and settings / Human variation / Physical fit / Standard dimensions restrict participation": [
+      "Standard sizes exclude part of the population",
+      "Mobility needs change the layout",
+      "Standard designs restrict everyday postures"
+    ],
+    "Underserved users and settings / Human variation / Physical fit / Ordinary interaction assumes unavailable abilities": [
+      "Limited dexterity calls for alternative controls"
+    ],
+    "Underserved users and settings / Human variation / Physical fit / Individual physical variation calls for a different approach": [
+      "Different hair or skin needs require tailored products"
+    ],
+    "Underserved users and settings / Human variation / Sensory and cognitive access / A single mode of perception excludes users": [
+      "Visual material needs a nonvisual equivalent",
+      "Spoken content needs a visual equivalent"
+    ],
+    "Underserved users and settings / Human variation / Sensory and cognitive access / The task exceeds a group’s processing capacity": [
+      "Complex routines overwhelm working memory",
+      "Sensory overload prevents participation"
+    ],
+    "Underserved users and settings / Human variation / Language and understanding / Participation assumes specialized literacy": [
+      "Specialist language excludes novices",
+      "Low literacy prevents independent use"
+    ],
+    "Underserved users and settings / Human variation / Language and understanding / Meaning is lost across languages or conventions": [
+      "Local languages lack usable content",
+      "Instructions assume unfamiliar conventions"
+    ],
+    "Underserved users and settings / Specific uses / Life circumstances / Shared responsibilities disrupt individual use": [
+      "Care duties interrupt normal use",
+      "Shared households need separate access"
+    ],
+    "Underserved users and settings / Specific uses / Life circumstances / Needs change faster than the standard design": [
+      "Temporary impairment changes daily tasks",
+      "Growing children outgrow fixed designs"
+    ],
+    "Underserved users and settings / Specific uses / Rules of practice / Personal commitments rule out standard choices": [
+      "Dietary constraints rule out standard recipes",
+      "Religious practices require adaptation"
+    ],
+    "Underserved users and settings / Specific uses / Rules of practice / Local practices conflict with default assumptions": [
+      "Local customs change service delivery",
+      "Professional roles require unusual handling"
+    ],
+    "Underserved users and settings / Specific uses / Differences in experience / Experienced users outgrow standard limits": [
+      "Expert users exceed standard controls"
+    ],
+    "Underserved users and settings / Specific uses / Differences in experience / Infrequent use prevents familiarity": [
+      "Infrequent users forget procedures",
+      "Beginners need guided first steps"
+    ],
+    "Underserved users and settings / Specific uses / Differences in experience / A single difficulty level excludes mixed groups": [
+      "Mixed abilities require adjustable difficulty"
+    ],
+    "Underserved users and settings / Operating conditions / Adverse conditions / Environmental extremes defeat ordinary performance": [
+      "Temperature extremes defeat ordinary equipment",
+      "Water or dust shortens usable life"
+    ],
+    "Underserved users and settings / Operating conditions / Adverse conditions / Normal supporting conditions are unreliable": [
+      "Unstable power prevents operation",
+      "Low connectivity defeats always-online designs",
+      "A mobile workplace cannot rely on fixed utilities"
+    ],
+    "Underserved users and settings / Operating conditions / Unusual scale or location / Available space or mobility constrains use": [
+      "Small spaces exclude standard equipment",
+      "Portable work requires lighter tools"
+    ],
+    "Underserved users and settings / Operating conditions / Unusual scale or location / Small or isolated users lack local support": [
+      "Small operators cannot staff a complex workflow",
+      "Remote sites need local maintainability"
+    ],
+    "Underserved users and settings / Operating conditions / Inherited constraints / Existing arrangements limit permissible changes": [
+      "Old buildings constrain alterations",
+      "Existing machinery limits permissible changes"
+    ],
+    "Underserved users and settings / Operating conditions / Inherited constraints / Local inputs differ from standard assumptions": [
+      "Nonstandard materials need special handling",
+      "Unusual input variation defeats standard settings"
+    ],
+    "Underserved users and settings / Operating conditions / Inherited constraints / Proven approaches fail under local conventions": [
+      "Regional building practices defeat imported designs"
+    ],
+    "Access and convenience / Spatial reach / Distance to users / Distance excludes willing users": [
+      "Distance makes a store visit impractical",
+      "A utility network stops short of homes"
+    ],
+    "Access and convenience / Spatial reach / Distance to users / Moving the user is impractical": [
+      "The task must happen at the customer site",
+      "A mobile population needs moving service points",
+      "Dependent users cannot travel alone"
+    ],
+    "Access and convenience / Spatial reach / Completion of access / The final handover has no convenient location": [
+      "The last leg of delivery is missing",
+      "Recipients lack a safe handover point"
+    ],
+    "Access and convenience / Spatial reach / Completion of access / Collection or return imposes an extra journey": [
+      "Returns require a separate journey",
+      "Recipients must travel far to collect funds"
+    ],
+    "Access and convenience / Timing of access / Availability windows / Operating hours exclude ready customers": [
+      "Standard hours conflict with work",
+      "Users need service overnight",
+      "People need access across time zones"
+    ],
+    "Access and convenience / Timing of access / Availability windows / Finding a mutually suitable time prevents use": [
+      "Appointments are hard to arrange"
+    ],
+    "Access and convenience / Timing of access / Elapsed time / Travel consumes most of the available time": [
+      "Travel dominates service time"
+    ],
+    "Access and convenience / Timing of access / Elapsed time / Delays make a satisfactory result less useful": [
+      "Routine fulfillment takes too long",
+      "Customers lose time waiting for a visit"
+    ],
+    "Access and convenience / Effort of use / Starting and stopping / Excessive effort deters first use": [
+      "Setup consumes the first session",
+      "Registration takes too many steps"
+    ],
+    "Access and convenience / Effort of use / Starting and stopping / Difficulty leaving deters initial commitment": [
+      "Trial requires full commitment",
+      "Cancellation or switching involves avoidable work"
+    ],
+    "Access and convenience / Effort of use / Recurring effort / Small repeated tasks deter use": [
+      "Repeated entry wastes user effort",
+      "Manual counting makes small tasks onerous",
+      "Cleaning up discourages use"
+    ],
+    "Access and convenience / Effort of use / Recurring effort / Remembering to act is itself a burden": [
+      "Users forget recurring orders"
+    ],
+    "Access and convenience / Effort of use / Organization of a task / Managing the task interrupts other work": [
+      "Customers make too many separate arrangements",
+      "Routine upkeep interrupts other work"
+    ],
+    "Access and convenience / Effort of use / Organization of a task / Participation requires unnecessary physical presence or effort": [
+      "Users must stay present throughout",
+      "A task requires carrying bulky supplies"
+    ],
+    "Access and convenience / Channels of participation / Available routes / Activity moves to a different point of access": [
+      "An audience has moved to another channel",
+      "A familiar shopping stop can carry a new product"
+    ],
+    "Access and convenience / Channels of participation / Available routes / Users seek greater independence or discretion": [
+      "People need private access",
+      "Users want independent self-service"
+    ],
+    "Access and convenience / Channels of participation / Available routes / People need assistance to obtain an existing result": [
+      "Customers want an assisted alternative"
+    ],
+    "Access and convenience / Channels of participation / Continuity across channels / Changing channels interrupts progress": [
+      "Customers lose progress when changing channels",
+      "A journey breaks across locations"
+    ],
+    "Access and convenience / Channels of participation / Continuity across channels / Transfer to another person or place breaks access": [
+      "Remote service lacks physical handover",
+      "People need to delegate access safely"
+    ],
+    "Capability and performance / New functions / New results / A previously unavailable resource becomes usable": [
+      "Production of a previously unavailable material",
+      "Conversion of an inaccessible energy source"
+    ],
+    "Capability and performance / New functions / New results / A technical barrier to transformation falls": [
+      "Separation of previously inseparable mixtures",
+      "Manufacture of previously impossible shapes"
+    ],
+    "Capability and performance / New functions / Extended reach / A functional limit on distance falls": [
+      "Communication beyond terrestrial coverage",
+      "Operation at an inaccessible depth or height",
+      "Action at a distance without local staff"
+    ],
+    "Capability and performance / New functions / Extended reach / Useful performance lasts beyond a previous time limit": [
+      "Preservation through a long journey"
+    ],
+    "Capability and performance / New functions / New human capabilities / People regain an unavailable function": [
+      "Restoration of a lost function",
+      "A discovery enables treatment of a previously unmet need"
+    ],
+    "Capability and performance / New functions / New human capabilities / People can do something formerly beyond their abilities": [
+      "Perception beyond ordinary senses",
+      "Independent performance of a specialist task",
+      "New forms of creative expression become possible"
+    ],
+    "Capability and performance / Better output / Precision and consistency / Accuracy crosses a useful threshold": [
+      "Finer positional control",
+      "More accurate reproduction"
+    ],
+    "Capability and performance / Better output / Precision and consistency / Results become repeatable enough for a new use": [
+      "More uniform material properties",
+      "Narrower variation in service results"
+    ],
+    "Capability and performance / Better output / Performance per unit / More useful effect fits in the same quantity": [
+      "Greater strength at a given weight",
+      "Higher energy density",
+      "More color or flavor from a given amount"
+    ],
+    "Capability and performance / Better output / Performance per unit / Output rises within a fixed space": [
+      "More output within a fixed footprint"
+    ],
+    "Capability and performance / Better output / Speed of response / Feedback becomes fast enough for interaction": [
+      "Lower response latency enables live use",
+      "Faster computation permits interactive design"
+    ],
+    "Capability and performance / Better output / Speed of response / Completion fits inside a previously missed window": [
+      "Rapid setting makes a new repair feasible"
+    ],
+    "Capability and performance / Breaking trade-offs / Simultaneous properties / Previously conflicting qualities become compatible": [
+      "Strength with flexibility",
+      "Protection with breathability",
+      "Transparency with privacy"
+    ],
+    "Capability and performance / Breaking trade-offs / Simultaneous properties / Mobility no longer sacrifices function": [
+      "Portability without loss of function",
+      "Portable versions retain full content"
+    ],
+    "Capability and performance / Breaking trade-offs / Versatility / One approach adapts to several tasks": [
+      "One device handles several functions",
+      "Configuration changes without rebuilding"
+    ],
+    "Capability and performance / Breaking trade-offs / Versatility / Useful performance survives changes of scale or input": [
+      "The same design scales across sizes",
+      "A single process accepts several feedstocks"
+    ],
+    "Capability and performance / Breaking trade-offs / Tight resource limits / Performance survives a tighter resource limit": [
+      "High precision on limited power",
+      "Longer operation between charges"
+    ],
+    "Capability and performance / Breaking trade-offs / Tight resource limits / Dependence on a problematic input falls away": [
+      "Useful performance with less hazardous inputs",
+      "Equivalent function without a scarce ingredient"
+    ],
+    "Bottlenecks and scarce capacity / Workforce constraints / Specialist availability / Routine work consumes scarce expertise": [
+      "Specialist time absorbed by routine tasks"
+    ],
+    "Bottlenecks and scarce capacity / Workforce constraints / Specialist availability / Too few people can authorize or supervise completion": [
+      "Too few experienced supervisors",
+      "All releases depend on one reviewer"
+    ],
+    "Bottlenecks and scarce capacity / Workforce constraints / Specialist availability / Building competence takes longer than demand allows": [
+      "Training places limit new entrants"
+    ],
+    "Bottlenecks and scarce capacity / Workforce constraints / Staff coverage / Qualified people are absent where needed": [
+      "A shift lacks qualified cover",
+      "Remote locations lack on-site staff"
+    ],
+    "Bottlenecks and scarce capacity / Workforce constraints / Staff coverage / Staffing cannot absorb variation": [
+      "Seasonal peaks exceed available crews",
+      "Unpredictable absences stop a service"
+    ],
+    "Bottlenecks and scarce capacity / Capacity limits / Capacity at a critical step / One saturated step caps completion": [
+      "One machine limits the line",
+      "Test equipment limits product release"
+    ],
+    "Bottlenecks and scarce capacity / Capacity limits / Capacity at a critical step / Interruptions consume time at the limiting step": [
+      "Setup occupies the critical station",
+      "Maintenance closes the only production line"
+    ],
+    "Bottlenecks and scarce capacity / Capacity limits / Fixed limits on simultaneous work / Work in progress has nowhere to wait": [
+      "Lack of buffer space blocks production",
+      "Cold storage fills before dispatch"
+    ],
+    "Bottlenecks and scarce capacity / Capacity limits / Fixed limits on simultaneous work / Every available place is occupied": [
+      "Limited beds block new admissions",
+      "Sites run out of connection points"
+    ],
+    "Bottlenecks and scarce capacity / Capacity limits / Flow constraints / Transfers tie up the limiting resource": [
+      "Loading ties up vehicles"
+    ],
+    "Bottlenecks and scarce capacity / Capacity limits / Flow constraints / A shared route caps total flow": [
+      "A corridor limits movement",
+      "Local grids cannot accept additional flows"
+    ],
+    "Bottlenecks and scarce capacity / Capacity limits / Flow constraints / Final access slots cap completion": [
+      "Last-mile routes run out of slots"
+    ],
+    "Bottlenecks and scarce capacity / Critical inputs / Essential inputs / A scarce input holds up otherwise ready work": [
+      "One part holds up finished products",
+      "A key material is rationed"
+    ],
+    "Bottlenecks and scarce capacity / Critical inputs / Essential inputs / Peak needs outrun available inputs": [
+      "Utilities cannot meet peak load",
+      "A seasonal harvest lacks transport"
+    ],
+    "Bottlenecks and scarce capacity / Critical inputs / External dependencies / Outside lead times postpone the start": [
+      "Supplier lead times delay project starts"
+    ],
+    "Bottlenecks and scarce capacity / Critical inputs / External dependencies / External clearance limits completion": [
+      "Laboratories cannot clear submitted samples",
+      "Permitting queues hold up ready projects",
+      "Payment clearance delays dispatch"
+    ],
+    "Bottlenecks and scarce capacity / Variable load / Temporary shortfalls / Synchronized demand exceeds normal capacity": [
+      "Order surges exceed normal supply",
+      "A shared deadline creates a peak in orders"
+    ],
+    "Bottlenecks and scarce capacity / Variable load / Temporary shortfalls / A disruption concentrates work elsewhere": [
+      "An outage diverts demand to remaining sites"
+    ],
+    "Bottlenecks and scarce capacity / Variable load / Scheduling losses / Poor sequencing leaves effective capacity unused": [
+      "Uneven arrivals overload a shared step",
+      "Mismatched batch sizes starve a key machine"
+    ],
+    "Bottlenecks and scarce capacity / Variable load / Scheduling losses / Scarce time goes to the wrong task or goes unused": [
+      "Missed appointments strand scarce slots",
+      "Priority errors delay critical jobs"
+    ],
+    "Cost and productivity / Work organization / Repetitive work / Repetition absorbs avoidable effort": [
+      "Automation replaces repetitive handling",
+      "Routine exceptions need fewer manual reviews"
+    ],
+    "Cost and productivity / Work organization / Repetitive work / Separate steps can be combined": [
+      "A single pass combines several operations"
+    ],
+    "Cost and productivity / Work organization / Repetitive work / Preparation repeats across similar tasks": [
+      "Standard templates reduce preparation"
+    ],
+    "Cost and productivity / Work organization / Organization of work / Changes in task allocation reduce wasted effort": [
+      "Specialization reduces task switching",
+      "Moving work to each station saves labor"
+    ],
+    "Cost and productivity / Work organization / Organization of work / Fewer intermediaries reduce total work": [
+      "Fewer management layers reduce overhead",
+      "Self-service reduces total labor per order"
+    ],
+    "Cost and productivity / Work organization / Learning and reuse / Experience shortens subsequent work": [
+      "Instructions reduce training time",
+      "Practice reduces time per unit"
+    ],
+    "Cost and productivity / Work organization / Learning and reuse / Prior work can be reused across cases": [
+      "Reusable designs save engineering effort",
+      "Captured knowledge avoids repeated investigation"
+    ],
+    "Cost and productivity / Input requirements / Conversion efficiency / The same result takes fewer resources": [
+      "A new production route reduces conversion cost",
+      "Lower temperatures reduce heat demand",
+      "Less force or friction saves power"
+    ],
+    "Cost and productivity / Input requirements / Conversion efficiency / Relative input costs favor a different approach": [
+      "A substitute input reduces unit cost",
+      "Falling input prices make a known route economical"
+    ],
+    "Cost and productivity / Input requirements / Yield and quality / Better yield reduces waste per accepted result": [
+      "Cutting patterns create less scrap",
+      "More product passes on the first attempt"
+    ],
+    "Cost and productivity / Input requirements / Yield and quality / Excess input adds no useful quality": [
+      "Better dosing reduces overuse",
+      "Lighter packaging uses less material"
+    ],
+    "Cost and productivity / Input requirements / Operating intensity / Avoidable overhead persists between uses": [
+      "Idle draw can be reduced",
+      "Maintenance intervals can be extended"
+    ],
+    "Cost and productivity / Input requirements / Operating intensity / Flexible timing lowers operating costs": [
+      "Loads can move to cheaper hours"
+    ],
+    "Cost and productivity / Input requirements / Operating intensity / Inputs remain useful for more cycles": [
+      "Consumables can last longer"
+    ],
+    "Cost and productivity / Scale and scope / Shared overhead / More activity spreads fixed costs": [
+      "Independent customers share plant costs",
+      "Joint purchasing reduces order costs",
+      "Back office costs spread across sites",
+      "Combined businesses can share facilities",
+      "Production scale lowers cost per unit of capacity"
+    ],
+    "Cost and productivity / Scale and scope / Shared overhead / Related variants share a common base": [
+      "A common platform supports many variants"
+    ],
+    "Cost and productivity / Scale and scope / Structure of production / Fewer distinct steps or parts lower complexity": [
+      "Standard parts reduce variety costs",
+      "Modular assembly cuts site work"
+    ],
+    "Cost and productivity / Scale and scope / Structure of production / A different batch size changes unit cost": [
+      "Smaller viable batches reduce overproduction",
+      "Dedicated tooling pays off at higher volume"
+    ],
+    "Cost and productivity / Movement and storage / Movement costs / Greater density lowers the cost per movement": [
+      "Compact packing reduces freight volume",
+      "Denser routes cut distance per stop"
+    ],
+    "Cost and productivity / Movement and storage / Movement costs / A different location or route lowers the cost of movement": [
+      "A cheaper transport mode becomes viable",
+      "Local production avoids long shipments"
+    ],
+    "Cost and productivity / Movement and storage / Inventory costs / Later commitments reduce excess reserves": [
+      "Faster replenishment reduces safety stock",
+      "Production follows orders more closely",
+      "Postponed customization reduces unsold stock"
+    ],
+    "Cost and productivity / Movement and storage / Inventory costs / Fewer handovers reduce handling effort": [
+      "Fewer transfers reduce handling costs"
+    ],
+    "Waste and idle resources / Residual flows / Residual outputs / A discarded output substitutes for new inputs": [
+      "Offcuts become feedstock",
+      "Biological residues find another use",
+      "A waste stream replaces virgin material"
+    ],
+    "Waste and idle resources / Residual flows / Residual outputs / A valuable fraction remains in the residue": [
+      "Secondary constituents can be extracted"
+    ],
+    "Waste and idle resources / Residual flows / Unused flows / A dissipating flow retains useful potential": [
+      "Rejected heat finds a nearby load",
+      "Released pressure can perform work",
+      "Waste gas can supply energy"
+    ],
+    "Waste and idle resources / Residual flows / Unused flows / Lower requirements allow a second use of the same flow": [
+      "Used water meets a second quality requirement"
+    ],
+    "Waste and idle resources / Residual flows / Surplus production / Excess output suits a different buyer": [
+      "Rejected grades suit a different buyer",
+      "Unsold inventory has a secondary use"
+    ],
+    "Waste and idle resources / Residual flows / Surplus production / Unused output loses value unless consumed soon": [
+      "Short-dated stock can still be consumed",
+      "Curtailed generation finds flexible demand"
+    ],
+    "Waste and idle resources / Extending useful life / Further use of the whole / Restoring function opens another cycle of use": [
+      "Repair restores discarded goods",
+      "Refurbishment opens a second market"
+    ],
+    "Waste and idle resources / Extending useful life / Further use of the whole / Reduced performance is adequate elsewhere": [
+      "Retired equipment suits less demanding work"
+    ],
+    "Waste and idle resources / Extending useful life / Further use of the whole / Repeated use displaces repeated replacement": [
+      "Reusable packaging displaces single-use items"
+    ],
+    "Waste and idle resources / Extending useful life / Partial recovery / Intact elements retain value after the whole fails": [
+      "Working components can be harvested",
+      "Demolition materials can be installed elsewhere"
+    ],
+    "Waste and idle resources / Extending useful life / Partial recovery / Recovery restores value to degraded inputs": [
+      "Worn parts can be remanufactured",
+      "Separated materials regain usable purity"
+    ],
+    "Waste and idle resources / Idle capacity / Idle assets / Outside users can occupy spare capacity": [
+      "Empty rooms have intermittent users",
+      "Idle equipment can serve outside customers"
+    ],
+    "Waste and idle resources / Idle capacity / Idle assets / A different use fills a temporary vacancy": [
+      "Grounded vehicles can carry other loads",
+      "Unused land supports a temporary use"
+    ],
+    "Waste and idle resources / Idle capacity / Gaps in utilization / Unused capacity accompanies a required activity": [
+      "Empty return trips can carry freight"
+    ],
+    "Waste and idle resources / Idle capacity / Gaps in utilization / Demand peaks at complementary times": [
+      "Off-peak hours suit flexible users",
+      "Seasonal assets have an off-season use"
+    ],
+    "Waste and idle resources / Idle capacity / Gaps in utilization / Released capacity expires without rapid reassignment": [
+      "Cancelled bookings can be resold"
+    ],
+    "Waste and idle resources / Untapped knowledge and skills / Dormant knowledge / Unused discoveries suit a new purpose": [
+      "A dormant patent has another application",
+      "A shelved prototype suits a different task",
+      "A laboratory side effect has commercial value elsewhere"
+    ],
+    "Waste and idle resources / Untapped knowledge and skills / Dormant knowledge / Existing information has a permitted second audience": [
+      "An overlooked archive serves a new audience",
+      "Internal operating data has a permitted second use"
+    ],
+    "Waste and idle resources / Untapped knowledge and skills / Latent skills / Underused expertise can meet intermittent needs": [
+      "Underused skills can serve external clients",
+      "Retired specialists can handle occasional tasks"
+    ],
+    "Waste and idle resources / Untapped knowledge and skills / Latent skills / Rare knowledge gains value when passed on": [
+      "An unused craft tradition can support training"
+    ],
+    "Information and decisions / Observation / Missing observations / Relevant conditions escape detection": [
+      "Hidden conditions need direct measurement",
+      "Intermittent checks miss brief events"
+    ],
+    "Information and decisions / Observation / Missing observations / Coverage gaps conceal important differences": [
+      "Geographic coverage leaves blind spots",
+      "Records omit important populations"
+    ],
+    "Information and decisions / Observation / Usable evidence / Existing records cannot be combined reliably": [
+      "Old records are inaccessible",
+      "Inconsistent units prevent comparison",
+      "Duplicated entities distort totals"
+    ],
+    "Information and decisions / Observation / Usable evidence / Information arrives after the decision": [
+      "Changes arrive too late for action"
+    ],
+    "Information and decisions / Interpretation / Diagnosis / Competing causes imply different actions": [
+      "Several causes produce the same symptoms",
+      "The contribution of a single intervention is unknown"
+    ],
+    "Information and decisions / Interpretation / Diagnosis / Averages or noise conceal a material change": [
+      "Variation hides a process change",
+      "An aggregate conceals local losses"
+    ],
+    "Information and decisions / Interpretation / Comparison / Alternatives are described on different terms": [
+      "Prices exclude different costs",
+      "Options have incompatible specifications"
+    ],
+    "Information and decisions / Interpretation / Comparison / A common benchmark is missing": [
+      "Performance lacks a relevant benchmark",
+      "Investors lack comparable research on holdings"
+    ],
+    "Information and decisions / Foresight / Predictable variation / Expected demand or prices change a commitment": [
+      "Future demand determines an order",
+      "A price forecast changes a commitment"
+    ],
+    "Information and decisions / Foresight / Predictable variation / Upcoming conditions change the best time to act": [
+      "Weather changes the operating plan",
+      "A failure forecast changes maintenance timing"
+    ],
+    "Information and decisions / Foresight / Uncertain outcomes / Interdependent or extreme outcomes dominate losses": [
+      "Extreme events dominate losses",
+      "Interdependent risks defeat simple projections"
+    ],
+    "Information and decisions / Foresight / Uncertain outcomes / Plausible futures require different preparations": [
+      "Uncertain lead times affect buffers",
+      "Decisions depend on several plausible futures"
+    ],
+    "Information and decisions / Choice and feedback / Constrained choices / Allocation changes the value of scarce resources": [
+      "Many feasible schedules differ in value",
+      "Competing uses need resource allocation",
+      "Location determines service coverage"
+    ],
+    "Information and decisions / Choice and feedback / Constrained choices / Competing objectives obscure the best available choice": [
+      "A design must balance conflicting objectives"
+    ],
+    "Information and decisions / Choice and feedback / Learning from action / Smaller trials can resolve an expensive uncertainty": [
+      "A small trial can avoid full rollout",
+      "Experiments waste limited samples"
+    ],
+    "Information and decisions / Choice and feedback / Learning from action / Decision makers overlook the results of past choices": [
+      "Delayed outcomes hinder improvement",
+      "Prior decisions are never checked against results"
+    ],
+    "Information and decisions / Choice and feedback / Learning from action / Unexpected behavior reveals an unrecognized need": [
+      "Unexpected uses reveal an unmeasured customer need"
+    ],
+    "Trust and accountability / Hidden attributes / Hidden quality / Buyers cannot assess condition before commitment": [
+      "Condition is hard to judge before purchase",
+      "Purity is hard to verify at a distance"
+    ],
+    "Trust and accountability / Hidden attributes / Hidden quality / Buyers cannot substantiate a claimed distinction": [
+      "Authenticity is disputed",
+      "Performance claims lack independent tests"
+    ],
+    "Trust and accountability / Hidden attributes / Origin and conduct / An incomplete history casts doubt on legitimacy": [
+      "Custody changes obscure provenance",
+      "Consent for reuse cannot be demonstrated"
+    ],
+    "Trust and accountability / Hidden attributes / Origin and conduct / Important conduct is invisible to the buyer": [
+      "Environmental claims lack evidence",
+      "Labor practices are hard to observe"
+    ],
+    "Trust and accountability / Hidden attributes / Counterparty identity / Identity or competence is uncertain": [
+      "Remote identities are uncertain",
+      "Qualifications are unverifiable",
+      "Buyers need a way to distinguish people from automated accounts"
+    ],
+    "Trust and accountability / Hidden attributes / Counterparty identity / A counterparty lacks credible independence or history": [
+      "A new supplier lacks a track record",
+      "Conflicts of interest are undisclosed"
+    ],
+    "Trust and accountability / Performance of promises / Exchange safeguards / Each side fears performing first": [
+      "Buyer fears paying before delivery",
+      "Seller doubts eventual payment"
+    ],
+    "Trust and accountability / Performance of promises / Exchange safeguards / The parties cannot agree whether performance occurred": [
+      "Neither party trusts the handover record",
+      "A milestone is open to dispute"
+    ],
+    "Trust and accountability / Performance of promises / Continuing duties / Delegated actions cannot be observed": [
+      "An agent's effort is hard to observe",
+      "Custodians cannot demonstrate proper handling"
+    ],
+    "Trust and accountability / Performance of promises / Continuing duties / Shared resources cannot be accounted for": [
+      "Reported spending cannot be reconciled",
+      "Shared funds lack transparent oversight"
+    ],
+    "Trust and accountability / Redress and confidence / Remedies / The cost of redress deters participation": [
+      "Small claims cost too much to pursue",
+      "Buyers lack a workable return route"
+    ],
+    "Trust and accountability / Redress and confidence / Remedies / Disputed responsibility undermines confidence": [
+      "Responsibility for a defect is disputed",
+      "Unfair disputes deter participation"
+    ],
+    "Trust and accountability / Redress and confidence / Credible representation / Conflicted recommendations lose credibility": [
+      "Advice is tied to a sales commission",
+      "Ratings can be bought"
+    ],
+    "Trust and accountability / Redress and confidence / Credible representation / Delegation lacks independent oversight": [
+      "Individuals lack an independent advocate",
+      "Organizations cannot verify delegated decisions"
+    ],
+    "Matching and trade / Counterparty search / Fragmented supply / Dispersed suppliers are hard to find": [
+      "Specialists are hard to locate",
+      "Buyers cannot compare many local sellers"
+    ],
+    "Matching and trade / Counterparty search / Fragmented supply / Small providers lack direct access to buyers": [
+      "Small producers lack contact with large buyers",
+      "Artists lack access to distant collectors"
+    ],
+    "Matching and trade / Counterparty search / Specific matches / Availability must coincide in time or place": [
+      "Available carriers and loads are hard to pair",
+      "Rare components lack a searchable market"
+    ],
+    "Matching and trade / Counterparty search / Specific matches / A narrow combination of attributes must match": [
+      "Skills and vacancies rarely coincide",
+      "Preferences make each pairing unusual"
+    ],
+    "Matching and trade / Counterparty search / New market formation / Participants wait for others to move first": [
+      "Buyers wait for enough sellers to join",
+      "Sellers lack a first reference customer"
+    ],
+    "Matching and trade / Counterparty search / New market formation / Dispersed interest fails to form an active market": [
+      "A niche audience is dispersed",
+      "A product lacks a resale market",
+      "Local producers cannot signal availability to spot buyers"
+    ],
+    "Matching and trade / Separation across markets / Spatial gaps / Conditions differ enough to justify moving supply": [
+      "Regional price gaps exceed delivered cost",
+      "A local shortage coexists with distant surplus"
+    ],
+    "Matching and trade / Separation across markets / Spatial gaps / Exchange stops at a boundary despite demand beyond it": [
+      "Buyers need imports unavailable locally",
+      "Exporters cannot reach foreign buyers"
+    ],
+    "Matching and trade / Separation across markets / Time gaps / Supply and demand occur in different periods": [
+      "Harvest supply precedes consumption",
+      "Seasonal needs differ between regions"
+    ],
+    "Matching and trade / Separation across markets / Time gaps / An opportunity to trade expires quickly": [
+      "Stock is unavailable when trade resumes",
+      "Perishable supply needs immediate buyers"
+    ],
+    "Matching and trade / Transaction size / Aggregation / Small supplies fall below a viable volume": [
+      "Small collections fall below industrial lot sizes",
+      "Small consignments cannot fill a load"
+    ],
+    "Matching and trade / Transaction size / Aggregation / Small demands fall below a viable commitment": [
+      "Small orders cannot meet a supplier minimum",
+      "Scattered demand cannot justify a production run"
+    ],
+    "Matching and trade / Transaction size / Subdivision / An indivisible quantity exceeds individual needs": [
+      "Wholesale lots exceed local merchant needs",
+      "A whole property is too large for one user"
+    ],
+    "Matching and trade / Transaction size / Subdivision / Different buyers value different parts": [
+      "A bundle contains separately valuable parts"
+    ],
+    "Matching and trade / Price discovery / Uncertainty about value / A thin market obscures what others would pay": [
+      "Unique lots lack a reference price",
+      "Too few bidders depress resale proceeds"
+    ],
+    "Matching and trade / Price discovery / Uncertainty about value / Negotiation costs prevent agreement": [
+      "Repeated bargaining deters small trades",
+      "Complex bids prevent fair comparison"
+    ],
+    "Matching and trade / Price discovery / Balancing commitments / One side lacks a credible future commitment": [
+      "Supply needs advance purchase commitments",
+      "Buyers need a guaranteed outlet for surplus"
+    ],
+    "Matching and trade / Price discovery / Balancing commitments / The timing of offers prevents a market from clearing": [
+      "Sellers lack a regular market date",
+      "Short-term imbalances lack a clearing venue"
+    ],
+    "Coordination and compatibility / Interfaces / Physical compatibility / Adjacent parts cannot connect": [
+      "Components lack compatible connections",
+      "Existing equipment cannot use new consumables"
+    ],
+    "Coordination and compatibility / Interfaces / Physical compatibility / Movement or substitution breaks compatibility": [
+      "Containers cannot move between modes",
+      "Spare parts are not interchangeable"
+    ],
+    "Coordination and compatibility / Interfaces / Information exchange / Inconsistent records obstruct joint action": [
+      "Systems disagree on record formats",
+      "Organizations use different identifiers",
+      "Updates fail to propagate between records"
+    ],
+    "Coordination and compatibility / Interfaces / Information exchange / One participant rejects another’s credentials": [
+      "Separate networks reject each other's credentials"
+    ],
+    "Coordination and compatibility / Interfaces / Common rules / Inconsistent definitions prevent agreement": [
+      "Parties use incompatible grading conventions",
+      "Providers cannot settle shared charges"
+    ],
+    "Coordination and compatibility / Interfaces / Common rules / Complementary contributions lack a common framework": [
+      "Teaching materials depend on a common platform",
+      "Multiple owners must clear complementary rights"
+    ],
+    "Coordination and compatibility / Work across boundaries / Handoffs / Responsibility falls between participants": [
+      "No one owns the complete care plan",
+      "Returns cross several organizations"
+    ],
+    "Coordination and compatibility / Work across boundaries / Handoffs / Context is lost when work changes hands": [
+      "Orders lose context between teams",
+      "Changes fail to reach subcontractors"
+    ],
+    "Coordination and compatibility / Work across boundaries / Synchronization / Interdependent schedules conflict": [
+      "Supplies arrive out of sequence",
+      "Production and maintenance plans conflict"
+    ],
+    "Coordination and compatibility / Work across boundaries / Synchronization / Several parties require access at the same time": [
+      "Teams compete for shared appointment times",
+      "Projects require simultaneous site access"
+    ],
+    "Coordination and compatibility / Work across boundaries / Integration / No participant takes responsibility for the whole": [
+      "Separate components lack a system designer",
+      "Multiple vendors leave gaps in responsibility"
+    ],
+    "Coordination and compatibility / Work across boundaries / Integration / Complementary actions must succeed together": [
+      "A sale depends on several contracts closing together",
+      "Complementary services fail to launch together"
+    ],
+    "Coordination and compatibility / Collective action / Collective strength / Acting alone weakens participants’ bargaining position": [
+      "Small producers lack bargaining power",
+      "Separate sellers cannot promote a region alone"
+    ],
+    "Coordination and compatibility / Collective action / Collective strength / Separate efforts cannot deliver a common standard or scale": [
+      "Dispersed producers need a shared processing site",
+      "Home producers need consistent quality across sites"
+    ],
+    "Coordination and compatibility / Collective action / Shared investment / Each party waits for others to commit": [
+      "A network needs anchor participants",
+      "Investment on each side depends on the other"
+    ],
+    "Coordination and compatibility / Collective action / Shared investment / The benefits of investment spill beyond the investor": [
+      "Neighbors must agree on shared infrastructure",
+      "Joint research benefits competing firms"
+    ],
+    "Coordination and compatibility / Collective action / Governance / A shared dependency lacks effective oversight": [
+      "Suppliers depend on one local processor",
+      "Users cannot govern a shared resource"
+    ],
+    "Coordination and compatibility / Collective action / Governance / Participants lack a way to make binding joint decisions": [
+      "Benefits cross administrative borders",
+      "Participants need common rules for scarce slots",
+      "Participants need a trusted way to change shared rules"
+    ],
+    "Reliability and protection / Preventing damage / Direct harm / Recurring exposure damages assets": [
+      "Recurrent infestations damage buildings",
+      "Theft threatens valuable equipment"
+    ],
+    "Reliability and protection / Preventing damage / Direct harm / Avoidable exposure puts people at risk": [
+      "Dangerous exposure harms workers",
+      "Unsafe surroundings cause avoidable injuries"
+    ],
+    "Reliability and protection / Preventing damage / Wider exposure / Harm spreads beyond the originating activity": [
+      "Escaping pollutants damage nearby communities",
+      "Runoff degrades downstream water",
+      "Habitats are fragmented by operations"
+    ],
+    "Reliability and protection / Preventing damage / Wider exposure / Changing external conditions threaten future output": [
+      "Soil loss reduces future yields",
+      "Temporary flooding destroys crops",
+      "New climate conditions threaten existing infrastructure"
+    ],
+    "Reliability and protection / Preventing damage / Loss of integrity / Normal conditions degrade valuable output": [
+      "Goods spoil in ordinary storage",
+      "Vibration damages delicate freight"
+    ],
+    "Reliability and protection / Preventing damage / Loss of integrity / Errors propagate through successive steps": [
+      "Contamination can spread across batches",
+      "Handling errors damage finished goods"
+    ],
+    "Reliability and protection / Continuity / Operating failures / Routine actions or wear cause interruptions": [
+      "Wear causes unscheduled stoppages",
+      "Operator mistakes interrupt service"
+    ],
+    "Reliability and protection / Continuity / Operating failures / A single internal dependency threatens continuity": [
+      "A single component can disable a system",
+      "Lost records interrupt routine work"
+    ],
+    "Reliability and protection / Continuity / External shocks / Essential outside support can fail": [
+      "A single source can interrupt production",
+      "Energy interruptions stop critical functions"
+    ],
+    "Reliability and protection / Continuity / External shocks / Disruption removes access to local capabilities": [
+      "Extreme weather cuts off sites",
+      "Key staff departures erase know-how"
+    ],
+    "Reliability and protection / Continuity / Compounding damage / Small failures become irreversible if left untreated": [
+      "Small defects compound between visits",
+      "A repair arrives after irreversible damage"
+    ],
+    "Reliability and protection / Continuity / Compounding damage / Preventive action is mistimed or omitted": [
+      "Users skip essential upkeep",
+      "Complex assets lack condition-based care"
+    ],
+    "Reliability and protection / Recovery / Speed of restoration / Returning to normal takes longer than expected": [
+      "Critical repairs wait for parts",
+      "Recovery plans fail in practice"
+    ],
+    "Reliability and protection / Recovery / Speed of restoration / A temporary substitute is missing during recovery": [
+      "Emergency replacement capacity is unavailable",
+      "Service users need temporary alternatives"
+    ],
+    "Reliability and protection / Recovery / Limiting lasting harm / Initial damage triggers further losses": [
+      "Damage spreads beyond the initial site",
+      "Downtime causes cascading failures"
+    ],
+    "Reliability and protection / Recovery / Limiting lasting harm / A short interruption can cause permanent loss": [
+      "A disrupted routine causes lasting exclusion",
+      "Loss of unique records is irreversible"
+    ],
+    "Funding and risk transfer / Gaps in funding / Working capital / Work must start before cash is available": [
+      "Orders arrive before materials can be funded",
+      "Seasonal production precedes receipts"
+    ],
+    "Funding and risk transfer / Gaps in funding / Working capital / Payment arrives too late to sustain operations": [
+      "Receivables tie up operating cash",
+      "Exporters cannot finance goods in transit"
+    ],
+    "Funding and risk transfer / Gaps in funding / Investment funding / Returns arrive too late to cover initial outlays": [
+      "Long-lived equipment exceeds available cash",
+      "New sites lack construction finance",
+      "Payback starts after a long development period"
+    ],
+    "Funding and risk transfer / Gaps in funding / Investment funding / Funding needs fall below an economic minimum": [
+      "Small improvements fall below lender thresholds"
+    ],
+    "Funding and risk transfer / Gaps in funding / Access to capital / Conventional evidence of repayment ability is missing": [
+      "Informal businesses lack standard records",
+      "Conventional collateral is unavailable"
+    ],
+    "Funding and risk transfer / Gaps in funding / Access to capital / Uneven receipts conflict with rigid obligations": [
+      "Irregular earnings conflict with fixed repayment"
+    ],
+    "Funding and risk transfer / Loss concentration / Pooling exposures / Occasional large losses overwhelm individuals": [
+      "Property owners face rare large losses",
+      "Large unexpected expenses threaten households",
+      "Rainfall shortfalls threaten farm revenues"
+    ],
+    "Funding and risk transfer / Loss concentration / Pooling exposures / Shared exposure defeats local diversification": [
+      "Local insurers face correlated claims",
+      "Small groups cannot diversify interruptions"
+    ],
+    "Funding and risk transfer / Loss concentration / Guarantees / Required assurances immobilize resources": [
+      "Performance security ties up scarce funds",
+      "Trade requires a third-party credit guarantee"
+    ],
+    "Funding and risk transfer / Loss concentration / Guarantees / Uncertain residual losses deter commitment": [
+      "A first deployment needs a loss backstop",
+      "Residual asset value is uncertain"
+    ],
+    "Funding and risk transfer / Sharing variability / Market exposures / Price movements between commitments threaten margins": [
+      "Input price swings overwhelm thin margins",
+      "Output prices vary before delivery"
+    ],
+    "Funding and risk transfer / Sharing variability / Market exposures / Currency or rate movements threaten future obligations": [
+      "Receipts and expenses use different currencies",
+      "Financing rates change before completion"
+    ],
+    "Funding and risk transfer / Sharing variability / Joint upside and downside / An uncertain outcome requires several risk bearers": [
+      "Suppliers must share development risk",
+      "Creators need funding before audience demand is known"
+    ],
+    "Funding and risk transfer / Sharing variability / Joint upside and downside / The timing of returns requires contingent commitments": [
+      "Returns arrive too late for fixed repayments",
+      "Participants need capital contingent on milestones"
+    ],
+    "Payment and incentives / Commitment and affordability / Minimum commitment / Minimum commitments exceed expected use": [
+      "Occasional users need to pay per use",
+      "Minimum contracts exceed likely use"
+    ],
+    "Payment and incentives / Commitment and affordability / Minimum commitment / A price threshold excludes willing buyers": [
+      "A stripped-down option can serve smaller budgets",
+      "The asking price excludes otherwise ready buyers"
+    ],
+    "Payment and incentives / Commitment and affordability / Payment timing / Payment dates conflict with available income": [
+      "Instalments match household cash flow",
+      "Seasonal billing aligns with receipts"
+    ],
+    "Payment and incentives / Commitment and affordability / Payment timing / Changing when payment occurs reduces collection costs": [
+      "Immediate payment avoids collection costs",
+      "A prepaid balance simplifies frequent purchases"
+    ],
+    "Payment and incentives / Commitment and affordability / Price uncertainty / Exposure to unexpected charges deters use": [
+      "Unpredictable penalties deter use",
+      "A spending ceiling enables commitment"
+    ],
+    "Payment and incentives / Commitment and affordability / Price uncertainty / Uncertain requirements impede advance agreement": [
+      "Uncertain quantities deter advance orders",
+      "One fixed price replaces repeated estimates"
+    ],
+    "Payment and incentives / Differences in willingness to pay / Differences between groups / Some groups can sustain access for others": [
+      "Different admission rates sustain local access",
+      "Higher service levels can fund basic access"
+    ],
+    "Payment and incentives / Differences in willingness to pay / Differences between groups / Higher combined volume changes acceptable terms": [
+      "Large users need volume discounts",
+      "Group purchasing changes affordability"
+    ],
+    "Payment and incentives / Differences in willingness to pay / Timing and intensity / Different urgency supports different terms": [
+      "Some customers pay for early access",
+      "Off-peak prices move flexible demand"
+    ],
+    "Payment and incentives / Differences in willingness to pay / Timing and intensity / Frequency changes the preferred commitment": [
+      "Frequent buyers favor a membership fee",
+      "Occasional needs favor a short pass"
+    ],
+    "Payment and incentives / Changing the payer / Indirect beneficiaries / Someone other than the user captures most of the benefit": [
+      "An employer benefits from employee access",
+      "A landlord benefits from tenant services",
+      "An insurer saves when damage is avoided",
+      "A downstream buyer gains from supplier improvement"
+    ],
+    "Payment and incentives / Changing the payer / Indirect beneficiaries / No single beneficiary gains enough to pay alone": [
+      "Multiple beneficiaries could split a common cost"
+    ],
+    "Payment and incentives / Changing the payer / Participation subsidies / A third party values wider participation": [
+      "An audience attracts a paying advertiser",
+      "A patron funds public access"
+    ],
+    "Payment and incentives / Changing the payer / Participation subsidies / Participation raises returns on a complementary activity": [
+      "One side of a market benefits from free participation",
+      "Complement sales can cover initial access"
+    ],
+    "Payment and incentives / Aligning rewards / Results and participation / Rewards favor effort over useful outcomes": [
+      "Payment for activity rewards unnecessary work",
+      "Shared savings align operator and owner"
+    ],
+    "Payment and incentives / Aligning rewards / Results and participation / Contributors lack a share in the gains": [
+      "Members benefit from rebates on purchases",
+      "Contributors lack a share in the upside"
+    ],
+    "Payment and incentives / Aligning rewards / Investment incentives / The person who incurs a cost does not reap the saving": [
+      "Tenants pay for improvements owners retain",
+      "Builders avoid costs users bear later",
+      "Prevention saves another department money"
+    ],
+    "Payment and incentives / Aligning rewards / Investment incentives / Obligations end before the benefits arrive": [
+      "Long-term upkeep is missing from short contracts"
+    ],
+    "Rules and entitlements / New obligations / Evidence and reporting / A new or recurring obligation requires evidence": [
+      "Periodic filings require specialist preparation",
+      "New disclosures require underlying records"
+    ],
+    "Rules and entitlements / New obligations / Evidence and reporting / Proof of compliance must be independently checkable": [
+      "Traceability becomes compulsory",
+      "Independent certification becomes mandatory"
+    ],
+    "Rules and entitlements / New obligations / Required changes / Existing arrangements no longer meet required standards": [
+      "Existing buildings must meet new standards",
+      "Product designs must accommodate repair"
+    ],
+    "Rules and entitlements / New obligations / Required changes / Previously allowed inputs or impacts become restricted": [
+      "An input is phased out",
+      "Sites must reduce measured emissions"
+    ],
+    "Rules and entitlements / New obligations / Responsibility for outcomes / Duties extend beyond the original transaction": [
+      "Producers must take back used goods",
+      "Operators inherit cleanup obligations",
+      "Suppliers become responsible for downstream conduct"
+    ],
+    "Rules and entitlements / New obligations / Responsibility for outcomes / A previously optional benefit becomes mandatory": [
+      "Employers must provide a benefit"
+    ],
+    "Rules and entitlements / Market access / Permission to compete / An exclusive position opens to outsiders": [
+      "A trading monopoly is relaxed",
+      "A public network opens to outside suppliers"
+    ],
+    "Rules and entitlements / Market access / Permission to compete / Restrictions on a valuable activity are lifted": [
+      "Previously restricted uses become lawful"
+    ],
+    "Rules and entitlements / Market access / Qualification / A new eligibility window opens": [
+      "New entrants must demonstrate eligibility",
+      "An approved supplier list is reopened"
+    ],
+    "Rules and entitlements / Market access / Qualification / Recognition in another jurisdiction expands access": [
+      "Foreign credentials gain recognition",
+      "A common standard opens another jurisdiction"
+    ],
+    "Rules and entitlements / Market access / Control of rights / A newly assignable permission gains value": [
+      "New rights need administration"
+    ],
+    "Rules and entitlements / Market access / Control of rights / Existing restrictions cease to bind": [
+      "A patent expires",
+      "A work enters the public domain",
+      "An open licence permits commercial adaptation"
+    ],
+    "Rules and entitlements / Public demand and price signals / Funded purchases / Collective funding creates a new paying customer": [
+      "A budget finances a new service",
+      "Public provision moves to external suppliers"
+    ],
+    "Rules and entitlements / Public demand and price signals / Funded purchases / Existing spending becomes open to new entrants": [
+      "Procurement splits into smaller lots",
+      "A concession comes up for renewal"
+    ],
+    "Rules and entitlements / Public demand and price signals / Financial incentives / An expiring incentive moves commitments forward": [
+      "A temporary tax incentive advances purchases"
+    ],
+    "Rules and entitlements / Public demand and price signals / Financial incentives / Public support changes the minimum viable return": [
+      "Reimbursement covers a new activity",
+      "A grant closes an investment gap",
+      "A tariff creates a buyer for output"
+    ],
+    "Rules and entitlements / Public demand and price signals / Liability and charges / A newly priced impact changes behavior": [
+      "Disposal fees change recovery economics",
+      "Pollution charges reward avoidance"
+    ],
+    "Rules and entitlements / Public demand and price signals / Liability and charges / New obligations reward measured improvements": [
+      "New liability shifts prevention budgets",
+      "Tradable entitlements create demand for verified units"
+    ],
+    "Supplier gaps and competitive entry / Vacated positions / Supplier withdrawal / Failure leaves existing users without support": [
+      "A failed maker leaves an installed base unsupported"
+    ],
+    "Supplier gaps and competitive entry / Vacated positions / Supplier withdrawal / A voluntary exit leaves demand behind": [
+      "A chain closes a viable local outlet",
+      "A provider withdraws from a route or territory",
+      "A distributor drops a product line"
+    ],
+    "Supplier gaps and competitive entry / Vacated positions / Support gaps / Support stops before the need expires": [
+      "Vendor support ends before equipment life",
+      "Replacement parts are discontinued"
+    ],
+    "Supplier gaps and competitive entry / Vacated positions / Support gaps / Consolidation abandons part of the customer base": [
+      "A platform stops serving specialist users",
+      "Consolidation removes a local service team"
+    ],
+    "Supplier gaps and competitive entry / Neglected demand / Neglected accounts / Existing providers overlook small but viable customers": [
+      "Small orders fall below sales targets",
+      "A mature niche grows too slowly for a large firm",
+      "A dominant buyer crowds out smaller accounts"
+    ],
+    "Supplier gaps and competitive entry / Neglected demand / Neglected accounts / Routine rules exclude valuable exceptions": [
+      "Special cases do not fit standard contracts",
+      "Slow responses leave profitable urgent work unclaimed"
+    ],
+    "Supplier gaps and competitive entry / Neglected demand / Conflicting interests / Protecting existing income discourages a useful change": [
+      "A supplier avoids competing with its customers",
+      "An incumbent protects a profitable legacy line"
+    ],
+    "Supplier gaps and competitive entry / Neglected demand / Conflicting interests / Existing relationships prevent independent provision": [
+      "A channel partner cannot carry competing brands",
+      "An integrated seller refuses standalone service"
+    ],
+    "Supplier gaps and competitive entry / Alternative supply / Buyer diversification / Dependence on a single source becomes costly": [
+      "Purchasers need a second qualified source",
+      "A merger leaves too few bids"
+    ],
+    "Supplier gaps and competitive entry / Alternative supply / Buyer diversification / Buyers seek independence from bundled obligations": [
+      "A buyer wants an independent repair option",
+      "Customers want an alternative to exclusive terms"
+    ],
+    "Supplier gaps and competitive entry / Alternative supply / Replication / A proven approach has yet to reach another place": [
+      "A proven local service lacks a nearby operator",
+      "A successful format has not reached a region"
+    ],
+    "Supplier gaps and competitive entry / Alternative supply / Replication / An established practice has yet to cross into another field": [
+      "A mature practice is absent in an adjacent trade"
+    ],
+    "Supplier gaps and competitive entry / Alternative supply / Replication / Existing demand can sustain another provider": [
+      "A specialist business can support another entrant"
+    ],
+    "Supplier gaps and competitive entry / Alternative supply / Changes in distribution / Established providers lag a new channel": [
+      "A new channel lacks experienced suppliers"
+    ],
+    "Supplier gaps and competitive entry / Alternative supply / Changes in distribution / A change in the chain opens direct access": [
+      "Direct supply can bypass a costly intermediary",
+      "A wholesaler opens access to smaller retailers"
+    ],
+    "Ownership and succession / Business continuity / Succession / A departing owner needs someone to take over": [
+      "An owner lacks a family successor",
+      "Partners need to buy out a retiring member"
+    ],
+    "Ownership and succession / Business continuity / Succession / Insiders can preserve relationships during succession": [
+      "Employees can take over from a departing owner",
+      "A professional practice needs continuity of care"
+    ],
+    "Ownership and succession / Business continuity / Changes in control / A viable activity can stand apart from its parent": [
+      "A parent divests a noncore division",
+      "A viable unit can survive a wider closure"
+    ],
+    "Ownership and succession / Business continuity / Changes in control / Responsibility can pass to an existing operator": [
+      "A founder wants to withdraw from management",
+      "A licensee can take over local operations"
+    ],
+    "Ownership and succession / Persistence of value / Continuing use / Existing commitments outlast a change in control": [
+      "Occupied property yields recurring rent",
+      "Reserved infrastructure capacity earns a standing fee",
+      "Contracted generation yields operating cash flow"
+    ],
+    "Ownership and succession / Persistence of value / Continuing use / Recurring use can support the cost of retaining control": [
+      "A leased fleet earns usage income"
+    ],
+    "Ownership and succession / Persistence of value / Transferable claims / An established right continues to generate income": [
+      "Existing works earn transferable royalties",
+      "An established franchise conveys territory income"
+    ],
+    "Ownership and succession / Persistence of value / Transferable claims / Future proceeds can be separated from operations": [
+      "A portfolio offers distributed earnings",
+      "A contractual revenue share can be acquired"
+    ],
+    "Ownership and succession / Differences in valuation / Changes of use / A different purpose raises attainable value": [
+      "An alternative site use raises value",
+      "A right becomes more valuable in a new field of use"
+    ],
+    "Ownership and succession / Differences in valuation / Changes of use / Joint control unlocks value unavailable separately": [
+      "Combined parcels allow a more valuable use"
+    ],
+    "Ownership and succession / Differences in valuation / Differences in holding period / The current holder must exit before value matures": [
+      "A seller needs an earlier exit",
+      "A long-lived asset outlasts its current fund"
+    ],
+    "Ownership and succession / Differences in valuation / Differences in holding period / A longer horizon changes the attainable return": [
+      "A buyer can bear a longer maturation period",
+      "A neglected asset may gain value as local demand grows"
+    ],
+    "Ownership and succession / Differences in valuation / Stewardship / Deferred action depresses current returns": [
+      "Deferred upkeep depresses income",
+      "Poor leasing leaves viable space empty"
+    ],
+    "Ownership and succession / Differences in valuation / Stewardship / Unclear responsibility prevents productive use": [
+      "Unclear title obstructs legitimate transfer",
+      "An estate lacks an active manager"
+    ],
+    "Rules and entitlements / Market access / Control of rights / Exclusivity protects an investment in serving a market": [
+      "Exclusive distribution rights become available"
+    ]
+  }
+}
